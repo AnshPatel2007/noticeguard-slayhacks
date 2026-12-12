@@ -6,6 +6,7 @@ from starlette.types import ASGIApp, Receive, Scope, Send
 
 from app.api.audits import router as pilot_router
 from app.api.custom import router as custom_router
+from app.api.diagnostics import router as diagnostics_router
 from app.api.review import router
 
 MAX_BODY_BYTES = 512_000
@@ -54,6 +55,7 @@ app = FastAPI(
 )
 app.include_router(router)
 app.include_router(custom_router)
+app.include_router(diagnostics_router)
 # The frozen v1 pilot (contract 1.0.0) stays reachable for evaluation reproduction.
 app.include_router(pilot_router, prefix="/v1")
 

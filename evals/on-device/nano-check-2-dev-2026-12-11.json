@@ -1,0 +1,954 @@
+{
+ "tool": "noticeguard nano-check 2",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+ "model": "Gemini Nano (Chrome built-in AI)",
+ "configuration": "860617f663ac28d3ae5423802acdc361229eed28e126b6ffdb9b93b0ebe478f4",
+ "before": "available",
+ "createMs": 12457,
+ "rows": [
+  {
+   "key": "F1-v1",
+   "label": "Marlowe Ridge County: Original template",
+   "ms": 3809,
+   "checkMs": {
+    "P02": 1779,
+    "QA01": 1091,
+    "QA02": 939
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[12, 13, 14], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[12, 13], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[10, 12], \"answer\":\"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F1-v2",
+   "label": "Marlowe Ridge County: Reason section removed",
+   "ms": 2694,
+   "checkMs": {
+    "P02": 817,
+    "QA01": 1059,
+    "QA02": 818
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[10], \"answer\":\"unsure\"}",
+    "QA01": "{\"sentences\": [2, 10], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[8, 10],\"answer\":\"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 1,
+   "deferred": 0,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F1-v3",
+   "label": "Marlowe Ridge County: Rights page deadline edited",
+   "ms": 3221,
+   "checkMs": {
+    "P02": 1198,
+    "QA01": 1120,
+    "QA02": 903
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[12, 13, 14], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[12, 12], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[10, 12], \"answer\":\"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F1-v4",
+   "label": "Marlowe Ridge County: Reason line replaced",
+   "ms": 3088,
+   "checkMs": {
+    "P02": 1005,
+    "QA01": 1006,
+    "QA02": 1077
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\": [12], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\": [12], \"answer\": \"different\"}",
+    "QA02": "{\"sentences\": [10, 12], \"answer\": \"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F1-v5",
+   "label": "Marlowe Ridge County: Questions section revised",
+   "ms": 4133,
+   "checkMs": {
+    "P02": 1122,
+    "P06": 886,
+    "QA01": 1123,
+    "QA02": 1002
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[12, 14], \"answer\": \"specific\"}",
+    "P06": "{\"sentences\":[20],\"answer\":\"given\"}",
+    "QA01": "{\"sentences\":[12, 12], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[10, 12], \"answer\": \"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 4,
+   "used": 1,
+   "rejected": 1,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F1-v6",
+   "label": "Marlowe Ridge County: Extra sentence about the verification request",
+   "ms": 3530,
+   "checkMs": {
+    "P02": 1351,
+    "QA01": 1174,
+    "QA02": 1005
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[12, 13, 14, 15], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[12, 13], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [10, 12], \"answer\": \"none\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F1-v7",
+   "label": "Marlowe Ridge County: Conference paragraph and time limit trimmed",
+   "ms": 3494,
+   "checkMs": {
+    "P02": 1240,
+    "QA01": 1145,
+    "QA02": 1109
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[12, 13, 14], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[12, 12], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [10, 12], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F1-v8",
+   "label": "Marlowe Ridge County: Reorganized and reworded revision",
+   "ms": 3841,
+   "checkMs": {
+    "P02": 1399,
+    "QA01": 1520,
+    "QA02": 922
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15, 16, 17, 18], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[15, 16, 17, 18], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[12, 13], \"answer\":\"none\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F2-v1",
+   "label": "Tamarack Valley County: Original template",
+   "ms": 4146,
+   "checkMs": {
+    "P02": 1615,
+    "QA01": 1364,
+    "QA02": 1167
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\": [13, 14, 15, 16], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[14, 15], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[13, 16], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F2-v2",
+   "label": "Tamarack Valley County: Shortened options list",
+   "ms": 4153,
+   "checkMs": {
+    "P02": 1406,
+    "QA01": 1580,
+    "QA02": 1167
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[14, 15, 16], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[13, 14, 15, 16], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [13, 16], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F2-v3",
+   "label": "Tamarack Valley County: Hearing deadline updated",
+   "ms": 3975,
+   "checkMs": {
+    "P02": 1286,
+    "QA01": 1548,
+    "QA02": 1141
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[14, 15], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[13, 14, 15, 16], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\": [13, 16], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F2-v4",
+   "label": "Tamarack Valley County: Reason paragraph replaced",
+   "ms": 3540,
+   "checkMs": {
+    "P02": 1221,
+    "QA01": 1300,
+    "QA02": 1019
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[14], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[13, 14], \"answer\":\"different\"}",
+    "QA02": "{\"sentences\":[13, 64], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 1,
+   "deferred": 0,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F2-v5",
+   "label": "Tamarack Valley County: Hearing paragraph reworded, rights page removed",
+   "ms": 5558,
+   "checkMs": {
+    "P02": 1283,
+    "P05": 879,
+    "P08": 825,
+    "QA01": 1528,
+    "QA02": 1043
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15, 16], \"answer\": \"specific\"}",
+    "P05": "{\"sentences\":[23],\"answer\":\"offered\"}",
+    "P08": "{\"sentences\":[26],\"answer\":\"missing\"}",
+    "QA01": "{\"sentences\":[13, 14, 15, 16], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\": [13, 16], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 5,
+   "used": 4,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F2-v6",
+   "label": "Tamarack Valley County: Rights page refreshed",
+   "ms": 4527,
+   "checkMs": {
+    "P02": 1469,
+    "P08": 1472,
+    "QA01": 1586
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\": [14, 15, 16], \"answer\": \"specific\"}",
+    "P08": "{\"sentences\":[27],\"answer\":\"90_days\"}",
+    "QA01": "{\"sentences\":[13,\t\t\t\t\t\t\t\t\t\t\t\t14,\t\t\t\t\t\t\t\t\t\t\t\t15,\t\t\t\t\t\t\t\t\t\t\t\t16], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F2-v7",
+   "label": "Tamarack Valley County: Streamlined letter and worksheet",
+   "ms": 4412,
+   "checkMs": {
+    "P02": 997,
+    "P06": 1164,
+    "QA01": 1280,
+    "QA02": 971
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[14],\"answer\":\"specific\"}",
+    "P06": "{\"sentences\":[47], \"answer\":\"given\"}",
+    "QA01": "{\"sentences\":[13, 14], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[13, 14], \"answer\":\"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 4,
+   "used": 1,
+   "rejected": 1,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F2-v8",
+   "label": "Tamarack Valley County: Reorganized and reworded revision",
+   "ms": 4079,
+   "checkMs": {
+    "P02": 1462,
+    "QA01": 1442,
+    "QA02": 1175
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[14, 15, 16], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[14, 15, 16], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[5, 60], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F3-v1",
+   "label": "Ketterwick County: Original template",
+   "ms": 3380,
+   "checkMs": {
+    "P02": 1297,
+    "QA01": 1154,
+    "QA02": 929
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\": [15], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[13, 15], \"answer\":\"none\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F3-v2",
+   "label": "Ketterwick County: Fair hearing section revised",
+   "ms": 3111,
+   "checkMs": {
+    "P02": 998,
+    "QA01": 1142,
+    "QA02": 971
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15],\"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[13, 15], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F3-v3",
+   "label": "Ketterwick County: Reason row updated",
+   "ms": 3275,
+   "checkMs": {
+    "P02": 1111,
+    "QA01": 1144,
+    "QA02": 1020
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15],\"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[15], \"answer\":\"different\"}",
+    "QA02": "{\"sentences\": [13, 15], \"answer\": \"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F3-v4",
+   "label": "Ketterwick County: Hearing deadline sentence edited",
+   "ms": 3204,
+   "checkMs": {
+    "P02": 1028,
+    "QA01": 1152,
+    "QA02": 1024
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15],\"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\": [13, 15], \"answer\": \"none\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F3-v5",
+   "label": "Ketterwick County: Rights page with one section removed",
+   "ms": 3078,
+   "checkMs": {
+    "P02": 1011,
+    "QA01": 1134,
+    "QA02": 933
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15],\"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[13, 15], \"answer\":\"none\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F3-v6",
+   "label": "Ketterwick County: Notice page with added benefits paragraph",
+   "ms": 3274,
+   "checkMs": {
+    "P02": 1118,
+    "QA01": 1162,
+    "QA02": 994
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15],\"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\": [13, 15], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F3-v7",
+   "label": "Ketterwick County: Generic reason and trimmed contact panel",
+   "ms": 4107,
+   "checkMs": {
+    "P02": 1021,
+    "P06": 1031,
+    "QA01": 1124,
+    "QA02": 931
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15],\"answer\":\"specific\"}",
+    "P06": "{\"sentences\":[45],\"answer\":\"given\"}",
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[13, 15], \"answer\":\"none\"}"
+   },
+   "status": "validated",
+   "asked": 4,
+   "used": 1,
+   "rejected": 1,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F3-v8",
+   "label": "Ketterwick County: Reorganized letter-style revision",
+   "ms": 3672,
+   "checkMs": {
+    "P02": 1323,
+    "QA01": 1283,
+    "QA02": 1066
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[13, 14], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[13, 14], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[10, 14], \"answer\":\"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F4-v1",
+   "label": "Marlow Ridge County (legal): Original template",
+   "ms": 4347,
+   "checkMs": {
+    "P02": 1624,
+    "QA01": 1396,
+    "QA02": 1327
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[19, 20], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[19, 20], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [15, 16], \"answer\": \"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F4-v2",
+   "label": "Marlow Ridge County (legal): Rights enclosure time-limit paragraph retyped",
+   "ms": 4147,
+   "checkMs": {
+    "P02": 1383,
+    "QA01": 1523,
+    "QA02": 1241
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[19, 20], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[18, 19, 20], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [15, 16], \"answer\": \"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F4-v3",
+   "label": "Marlow Ridge County (legal): Rights enclosure shortened",
+   "ms": 4033,
+   "checkMs": {
+    "P02": 1450,
+    "QA01": 1438,
+    "QA02": 1145
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\": [19, 20], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\": [19, 20], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[15, 16], \"answer\":\"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F4-v4",
+   "label": "Marlow Ridge County (legal): Reason paragraph replaced",
+   "ms": 3892,
+   "checkMs": {
+    "P02": 1405,
+    "QA01": 1370,
+    "QA02": 1117
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[18, 19], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[18, 19], \"answer\":\"different\"}",
+    "QA02": "{\"sentences\":[15, 16], \"answer\":\"none\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F4-v5",
+   "label": "Marlow Ridge County (legal): Contact details revised",
+   "ms": 5613,
+   "checkMs": {
+    "P02": 1404,
+    "P06": 1675,
+    "QA01": 1375,
+    "QA02": 1159
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[18, 19], \"answer\": \"specific\"}",
+    "P06": "{\"sentences\":[32, 52], \"answer\":\"given\"}",
+    "QA01": "{\"sentences\":[18, 19], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[14, 15], \"answer\":\"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 4,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F4-v6",
+   "label": "Marlow Ridge County (legal): Packet assembled without Enclosure A",
+   "ms": 7174,
+   "checkMs": {
+    "P02": 1524,
+    "P04": 1038,
+    "P05": 1030,
+    "P08": 988,
+    "QA01": 1413,
+    "QA02": 1181
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[18, 19, 20], \"answer\": \"specific\"}",
+    "P04": "{\"sentences\":[28, 29], \"answer\":\"offered\"}",
+    "P05": "{\"sentences\":[28, 29], \"answer\":\"offered\"}",
+    "P08": "{\"sentences\":[28, 29], \"answer\":\"missing\"}",
+    "QA01": "{\"sentences\":[19, 20], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [15, 16], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 6,
+   "used": 3,
+   "rejected": 2,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F4-v7",
+   "label": "Marlow Ridge County (legal): Rights enclosure and contact details revised",
+   "ms": 6621,
+   "checkMs": {
+    "P02": 1405,
+    "P06": 1474,
+    "P08": 1211,
+    "QA01": 1399,
+    "QA02": 1132
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[18, 19], \"answer\": \"specific\"}",
+    "P06": "{\"sentences\":[32, 54], \"answer\":\"given\"}",
+    "P08": "{\"sentences\":[45], \"answer\":\"missing\"}",
+    "QA01": "{\"sentences\":[18, 19], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\":[14, 15], \"answer\":\"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 5,
+   "used": 4,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F4-v8",
+   "label": "Marlow Ridge County (legal): Revised plain-structure notice",
+   "ms": 4413,
+   "checkMs": {
+    "P02": 1662,
+    "QA01": 1562,
+    "QA02": 1189
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\": [14, 15], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[14, 15], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [14, 55], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F5-v1",
+   "label": "Marlow Ridge County (portal): Original template",
+   "ms": 3218,
+   "checkMs": {
+    "P02": 1146,
+    "QA01": 1030,
+    "QA02": 1042
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\": [11], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[11], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\":[10, 11], \"answer\": \"unsure\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F5-v2",
+   "label": "Marlow Ridge County (portal): Notice with shortened body",
+   "ms": 3191,
+   "checkMs": {
+    "P02": 1042,
+    "QA01": 1137,
+    "QA02": 1012
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[10], \"answer\": \"unsure\"}",
+    "QA01": "{\"sentences\":[1, 10], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [9, 10], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F5-v3",
+   "label": "Marlow Ridge County (portal): Rights document with updated time limit text",
+   "ms": 3088,
+   "checkMs": {
+    "P02": 1007,
+    "QA01": 1033,
+    "QA02": 1048
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[11],\"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[11], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\": [10, 12], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F5-v4",
+   "label": "Marlow Ridge County (portal): Notice with different reason text",
+   "ms": 2978,
+   "checkMs": {
+    "P02": 997,
+    "QA01": 1031,
+    "QA02": 950
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[11],\"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[11], \"answer\":\"different\"}",
+    "QA02": "{\"sentences\":[9, 10], \"answer\":\"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 3,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F5-v5",
+   "label": "Marlow Ridge County (portal): Contact section revised",
+   "ms": 4325,
+   "checkMs": {
+    "P02": 966,
+    "P06": 1279,
+    "QA01": 1029,
+    "QA02": 1051
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[11],\"answer\":\"specific\"}",
+    "P06": "{\"sentences\":[18],\"answer\":\"given\"}",
+    "QA01": "{\"sentences\":[11], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\": [10, 12], \"answer\": \"none\"}"
+   },
+   "status": "validated",
+   "asked": 4,
+   "used": 1,
+   "rejected": 1,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F5-v6",
+   "label": "Marlow Ridge County (portal): Notice with added deadline sentence",
+   "ms": 3557,
+   "checkMs": {
+    "P02": 1000,
+    "P08": 1518,
+    "QA01": 1039
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[11],\"answer\":\"specific\"}",
+    "P08": "{\"sentences\": [33, 34], \"answer\": \"90_days\"}",
+    "QA01": "{\"sentences\":[11], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 2,
+   "compared": 3
+  },
+  {
+   "key": "F5-v7",
+   "label": "Marlow Ridge County (portal): Generalized reason and trimmed appeal options",
+   "ms": 3046,
+   "checkMs": {
+    "P02": 993,
+    "QA01": 1013,
+    "QA02": 1040
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[11], \"answer\":\"specific\"}",
+    "QA01": "{\"sentences\":[11], \"answer\":\"same\"}",
+    "QA02": "{\"sentences\": [10, 12], \"answer\": \"none\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 2,
+   "same": 1,
+   "compared": 3
+  },
+  {
+   "key": "F5-v8",
+   "label": "Marlow Ridge County (portal): Reorganized revision",
+   "ms": 3459,
+   "checkMs": {
+    "P02": 1216,
+    "QA01": 1191,
+    "QA02": 1052
+   },
+   "error": null,
+   "raw": {
+    "P02": "{\"sentences\":[15, 16], \"answer\": \"specific\"}",
+    "QA01": "{\"sentences\":[15, 16], \"answer\": \"same\"}",
+    "QA02": "{\"sentences\": [10, 16], \"answer\": \"conflict\"}"
+   },
+   "status": "validated",
+   "asked": 3,
+   "used": 2,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 1,
+   "compared": 3
+  }
+ ]
+}

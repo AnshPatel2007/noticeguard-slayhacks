@@ -270,21 +270,23 @@ test("announces a pending run and recovers after a comparison failure", async ({
   await expect(page.getByRole("main").getByRole("alert")).toHaveCount(0);
 });
 
+// Answers the case-record question the way Gemini Nano did in development testing: "different"
+// when the stated reason is about income (the case record says missing pay stubs), otherwise
+// "same", which no text can confirm, so it must go to a person.
 const STAND_IN_MODEL = `
 globalThis.LanguageModel = {
   async availability() { return "available"; },
   async create() {
     const session = {
-      async prompt(payload) {
-        const body = JSON.parse(payload);
-        const find = (re) => body.passages.find((p) => re.test(p.text))?.id;
-        const reason = find(/because|did not provide/i), decision = find(/denied/i);
-        return JSON.stringify({ rows: [
-          { check: "P02", result: "clear", passages: [reason], note: "Specific." },
-          { check: "QA01", result: "clear", passages: [reason], note: "Matches." },
-          { check: "QA02", result: "clear", passages: [decision], note: "Consistent." },
-          { check: "P04", result: "omission", passages: [], note: "A false claim." },
-        ] });
+      async prompt(text, options) {
+        const choices = options.responseConstraint.properties.answer.enum;
+        const lines = text.split(String.fromCharCode(10)).map((l) => l.match(/^\\[(\\d+)\\] (.*)$/)).filter(Boolean);
+        const find = (re) => Number(lines.find((m) => re.test(m[2]))?.[1]);
+        const reason = find(/because|did not provide/i), decision = find(/^Your application is denied\\.$/);
+        const income = lines.some((m) => Number(m[1]) === reason && /over the limit/.test(m[2]));
+        if (!choices.includes("same")) throw new Error("NoticeGuard asks the on-device model only about the case record");
+        // Like Nano, it lists the decision sentence before the reason.
+        return JSON.stringify({ sentences: [decision, reason], answer: income ? "different" : "same" });
       },
       async clone() { return session; },
       destroy() {},
@@ -293,7 +295,7 @@ globalThis.LanguageModel = {
   },
 };`;
 
-async function ownNoticeFromExample(page: Page) {
+async function ownNoticeFromExample(page: Page, from = "90 days", to = "60 days") {
   await page.goto("/");
   await page.getByRole("button", { name: "Check your own notice" }).click();
   await page.getByLabel("Start from").selectOption({ index: 1 });
@@ -301,7 +303,7 @@ async function ownNoticeFromExample(page: Page) {
   await expect(revision.first()).not.toHaveValue("");
   for (const box of await revision.all()) {
     const text = await box.inputValue();
-    if (text.includes("90 days")) await box.fill(text.replace("90 days", "60 days"));
+    if (text.includes(from)) await box.fill(text.replace(from, to));
   }
   await page.getByRole("button", { name: "Compare original and revision" }).click();
   await expect(page.locator("#result-title")).toContainText("Your revision");
@@ -316,18 +318,46 @@ test("checks a visitor's own notices with the rules", async ({ page }) => {
   await expect(page.locator(".device-ai-off")).toContainText("This browser can't run it");
 });
 
-test("verifies AI judgments made on the visitor's device and shows what it rejected", async ({ page }) => {
+test("an on-device match with the case record goes to a person, not into the result", async ({ page }) => {
   await page.addInitScript(STAND_IN_MODEL);
   await ownNoticeFromExample(page);
-  await page.getByRole("button", { name: "Run AI checks on this device" }).click();
+  await page.getByRole("button", { name: "Check the reason on this device" }).click();
   await expect(page.locator(".ai-line")).toContainText("Gemini Nano");
   await expect(page.locator("#result-title")).toBeFocused();
   await expect(page.locator(".device-run")).toContainText("Measured in this browser");
+  await expect(page.locator(".device-run")).toContainText("Reason matches the case decision");
   const verifier = page.locator(".verifier-summary");
-  await expect(verifier).toHaveAttribute("open", "");
-  await expect(verifier).toContainText("2 rejected");
-  await expect(verifier).toContainText("Claimed omission contradicted");
-  await expect(page.locator(".result-summary")).toContainText("0need a person");
+  await expect(verifier).toContainText("2 AI judgments checked against the text, 0 rejected, 0 used");
+  await expect(verifier).toContainText("2 left to a person");
+  await expect(page.locator(".result-summary")).toContainText("1new problem");
+  await expect(page.locator(".result-summary")).toContainText("3need a person");
+  await expect(page.locator(".queue-panel")).toContainText("cannot confirm a match");
+});
+
+test("on-device AI flags a reason that no longer matches the case record", async ({ page }) => {
+  await page.addInitScript(STAND_IN_MODEL);
+  await ownNoticeFromExample(page, "you did not provide the verification of earned income",
+    "your household's gross monthly income is over the limit, not the verification of earned income");
+  await page.getByRole("button", { name: "Check the reason on this device" }).click();
+  await expect(findings(page).getByRole("button", { name: /does not match the case decision/ })).toBeVisible();
+  // The original's match cannot be confirmed, so the problem is shown but not counted as new.
+  await expect(page.locator(".result-summary")).toContainText("+1 in the revision; original unsettled");
+  await expect(findings(page)).toContainText("In revision; original unsettled");
+  // The finding cites the reason sentence, not the decision sentence listed before it.
+  await expect(findings(page).locator(".finding-inspector")).toContainText("gross monthly income is over the limit");
+});
+
+test("the on-device check runs real verification over the development notices", async ({ page }) => {
+  await page.addInitScript(STAND_IN_MODEL);
+  await page.goto("/nano-check");
+  await expect(page.locator(".device-ai strong")).toHaveText("available");
+  // The sealed tier is offered only when the local backend enables the diagnostic.
+  await expect(page.getByLabel("Notices").locator("option", { hasText: "Sealed" })).toHaveCount(0);
+  await page.getByLabel("Notices").selectOption({ label: "Marlowe Ridge County (8)" });
+  await page.getByRole("button", { name: "Run the check" }).click();
+  await expect(page.locator(".nano-summary")).toContainText("8 notices", { timeout: 30_000 });
+  await expect(page.locator(".suite-table tbody tr")).toHaveCount(8);
+  await expect(page.locator(".nano-summary")).toContainText("0 failed");
 });
 
 test("the on-device check runs nothing when the browser has no model", async ({ page }) => {

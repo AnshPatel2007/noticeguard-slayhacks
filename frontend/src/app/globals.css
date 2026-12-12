@@ -212,7 +212,8 @@
   display: grid; grid-template-columns: repeat(auto-fit, minmax(7.25rem, 1fr)); gap: 1px;
   background: var(--border); border: 1px solid var(--border); border-radius: .625rem; overflow: hidden;
 }
-.result-summary > div { background: white; padding: .625rem .875rem; display: flex; align-items: baseline; gap: .5rem; }
+.result-summary > div { background: white; padding: .625rem .875rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; }
+.result-summary small { flex-basis: 100%; font-size: .72rem; color: #9e382d; }
 .result-summary strong { font-size: 1.15rem; font-weight: 650; font-variant-numeric: tabular-nums; }
 .result-summary span { font-size: .8rem; text-transform: capitalize; color: var(--muted-foreground); }
 .summary-introduced strong { color: #9e382d; }
@@ -406,6 +407,8 @@
 .later-list li span { color: var(--muted-foreground); }
 
 .workspace-footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .78rem; color: var(--muted-foreground); max-width: 60rem; }
+.workspace-footer p + p { margin-top: .4rem; }
+.workspace-footer a { color: var(--foreground); text-decoration: underline; text-underline-offset: 2px; }
 
 @media (max-width: 52rem) {
   .how-it-works { grid-template-columns: minmax(0, 1fr); }
@@ -494,6 +497,9 @@
 .device-run summary { cursor: pointer; color: var(--muted-foreground); }
 .device-run-output { margin-top: .5rem; }
 .device-run-output h4 { font-size: .78rem; font-weight: 600; }
+.device-run-output dt { margin-top: .35rem; font-size: .75rem; font-weight: 600; }
+.device-run-output dt small { font-weight: 400; color: var(--muted-foreground); }
+.device-run-output dd { margin: 0; }
 .device-run-output pre { max-height: 14rem; overflow: auto; padding: .5rem .6rem; border: 1px solid var(--border); border-radius: .4rem; background: var(--card); font-family: var(--workspace-mono); font-size: .72rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .nano-check { max-width: 72rem; margin: 0 auto; padding: 2rem 1rem; display: grid; gap: 1rem; }
 .nano-check h1 { font-size: 1.6rem; font-weight: 700; }

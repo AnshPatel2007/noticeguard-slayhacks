@@ -77,6 +77,8 @@ class ReviewRun(InputRecord):
     semantic: Status
     semantic_outcomes: tuple[Outcome, ...]
     semantic_rejections: tuple[Rejection, ...]
+    # Answers an unevaluated model gave that no text can confirm; the check stays with a person.
+    semantic_deferred: tuple[Rejection, ...] = ()
     semantic_checks_used: tuple[str, ...]
     semantic_configuration: str
 
@@ -162,10 +164,18 @@ def review_with(packet_: Packet, selection: Selection, provider, label: str | No
     """Rules, then the provider's AI judgments, each verified before use. `label` names the
     AI source on the run ("gemini_replay" or "on_device_ai"); None means rules only."""
     base = pipeline.audit(packet_)
-    receipt, rows, rejected = semantic.assess(base, provider)
+    if hasattr(provider, "assess"):  # on-device answers have their own verification flow
+        receipt, rows, rejected, deferred = provider.assess(base)
+        source, version = provider.identity(), provider.version
+    else:
+        receipt, rows, rejected = semantic.assess(base, provider)
+        deferred = {}
+        source = (
+            semantic.request_identity() if label == "gemini_replay" else f"{label}:{receipt.model}"
+        )
+        version = semantic.VERSION
     outcomes = semantic.combine(base, rows)
     used = tuple(n.check for n, o in zip(outcomes, base.outcomes, strict=True) if n is not o)
-    source = semantic.request_identity() if label == "gemini_replay" else f"{label}:{receipt.model}"
     configuration = object_hash([base.configuration_hash, source])
     run = base.model_copy(
         update={"outcomes": outcomes}
@@ -173,8 +183,7 @@ def review_with(packet_: Packet, selection: Selection, provider, label: str | No
             {
                 "provider": label,
                 "configuration_hash": configuration,
-                "engine": f"{base.engine}+{semantic.VERSION}"
-                + ("" if label == "gemini_replay" else "-on-device"),
+                "engine": f"{base.engine}+{version}",
             }
             if label
             else {}
@@ -186,6 +195,7 @@ def review_with(packet_: Packet, selection: Selection, provider, label: str | No
         semantic=Status(**receipt.model_dump(include={"provider", "status", "model", "note"})),
         semantic_outcomes=tuple(rows.values()),
         semantic_rejections=tuple(Rejection(check=c, reason=r) for c, r in rejected.items()),
+        semantic_deferred=tuple(Rejection(check=c, reason=r) for c, r in deferred.items()),
         semantic_checks_used=used,
         semantic_configuration=configuration,
     )

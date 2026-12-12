@@ -270,9 +270,12 @@ export function ReviewerWorkspace() {
   }, {}) ?? {};
   const needsPerson = result ? new Set(result.runs.flatMap((r) => r.audit.run.outcomes
     .filter((row) => isPilotCheck(row.check) && unresolved.has(row.status)).map((row) => row.check))).size : 0;
+  // Verified problems in the revision whose check the original could not settle: real, maybe not new.
+  const unsettled = result?.rows.filter((row) => row.status === "unassessed" && row.revised.length > 0).length ?? 0;
+  const alsoInRevision = unsettled ? ` (and ${unsettled} more in the revision; the original's check needs a person)` : "";
   const resultKey = result ? JSON.stringify([requestKey(result.request), result.runs.map((r) => r.audit.run.configuration_hash)]) : "";
   const announcement = busy ? "Running NoticeGuard…" : result ? compare
-    ? `Comparison complete. ${counts.introduced ?? 0} new problems, ${counts.resolved ?? 0} fixed, ${needsPerson} checks need a person.`
+    ? `Comparison complete. ${counts.introduced ?? 0} new problems${alsoInRevision}, ${counts.resolved ?? 0} fixed, ${needsPerson} checks need a person.`
     : `Check complete. ${result.rows.length} problems found, ${needsPerson} checks need a person.` : "";
 
   return <>
@@ -445,7 +448,8 @@ export function ReviewerWorkspace() {
 
         <section className="result-summary" aria-label="Summary">
           {compare ? <>
-            <div className="summary-introduced"><strong>{counts.introduced ?? 0}</strong><span>new problem{counts.introduced === 1 ? "" : "s"}</span></div>
+            <div className="summary-introduced"><strong>{counts.introduced ?? 0}</strong><span>new problem{counts.introduced === 1 ? "" : "s"}</span>
+              {unsettled > 0 && <small>+{unsettled} in the revision; original unsettled</small>}</div>
             <div className="summary-resolved"><strong>{counts.resolved ?? 0}</strong><span>fixed</span></div>
             <div className="summary-persistent"><strong>{counts.persistent ?? 0}</strong><span>in both versions</span></div>
           </> : <div className="summary-introduced"><strong>{result.rows.length}</strong><span>problem{result.rows.length === 1 ? "" : "s"} found</span></div>}
@@ -476,6 +480,8 @@ export function ReviewerWorkspace() {
 
       <footer className="workspace-footer">
         <p>NoticeGuard is a hackathon prototype. Every notice and case record here is synthetic. Findings are advisory: a person makes every decision, and NoticeGuard never decides eligibility.</p>
+        <p><a href="https://github.com/AnshPatel2007/noticeguard-slayhacks#evaluation-what-the-evidence-does-and-does-not-show">How
+          it was evaluated, and its limits</a> · <a href="https://github.com/AnshPatel2007/noticeguard-slayhacks">Source code (MIT)</a></p>
       </footer>
     </main>
   </>;

@@ -6,9 +6,10 @@ services:
     name: noticeguard-api
     runtime: python
     plan: free
-    rootDir: backend
-    buildCommand: pip install -r requirements.txt
-    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    # No rootDir: the API reads the catalog, recorded judgments and policies from data/, evals/
+    # and policies/ at the repository root, and Render reads .python-version (3.13) there.
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     autoDeploy: false
     envVars:

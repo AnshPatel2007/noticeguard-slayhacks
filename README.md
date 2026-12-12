@@ -12,20 +12,22 @@ It is built for the people who own notice templates: agency quality and policy s
 - **Test a whole template.** Run every revision of a template against every check, like a test suite. "New" marks a problem the original did not have.
 - **Edit a revision and recheck it.** Change any revision's text, for example "90 days" to "60 days", and the rules re-check it immediately.
 - **Check your own notice.** Write or paste a synthetic notice, or start from a template's original. Edit the original, the revision and the case record, then compare the two versions or check one.
-- **Run the AI checks on your own device.** In desktop Chrome 148 or later, Chrome's built-in Gemini Nano judges your notice inside your browser. NoticeGuard's server verifies every judgment before using it, and shows which it rejected and why. Your text is never sent to an AI service.
+- **Check the reason on your own device.** In desktop Chrome 148 or later, Chrome's built-in Gemini Nano compares your notice's stated reason with the case record inside your browser, in about a second. Rules cannot make that comparison. A different reason becomes a finding that cites the sentence. A match still goes to a person. Your text is never sent to an AI service.
 - **Turn AI off** to see what the deterministic rules find on their own.
 
 ## How it works
 
 1. **Rules** check required content deterministically: the hearing and conference rights, the 90-day hearing deadline and the SNAP office phone. They can prove something is *absent*, because they search every page of a complete packet. When the text is ambiguous they route the check to a person instead of guessing.
 2. **AI** (Gemini 3.1 Flash-Lite) judges what rules cannot: whether the stated reason is specific, whether it matches the case record, and whether two statements contradict each other. It sees numbered sentences and may cite only sentence numbers.
-3. **Verification** checks every AI judgment before use. Cited sentences must carry the claimed content, a claimed omission must survive a full search, and judgments must be mutually consistent. Rejected or uncertain judgments go to a **"Needs a person"** queue with the reason.
+3. **Verification** checks every AI judgment before use. Cited sentences must carry the claimed content, a claimed omission must survive a full search, and judgments must be mutually consistent. Rejected or uncertain judgments go to a **"Needs a person"** queue with the reason. Some judgments can be checked only for form. For a claimed contradiction, the verifier can confirm only that two different sentences are cited, not that they conflict. For "this reason is specific", it can confirm only that a reason sentence is cited.
 
 Every AI result shows a **verifier summary**: how many judgments were checked, rejected (with the reason) and used. In the example "The letter is streamlined", Gemini called a vague reason a match for the case record, and the verifier rejected that.
 
 There are two AI sources, and both are treated as untrusted:
 - **Examples** play back **recorded** Gemini 3.1 Flash-Lite judgments, keyed to the exact request and re-verified on every run, so no API key is needed.
-- **Your own text** can be judged only by Chrome's on-device model. It is a smaller model and was not part of the evaluation below. Live inference is off by default. Every live request must pass one transmission boundary, which enforces an operator-opened batch, a hard cumulative cap, pacing and stop-on-failure.
+- **Your own text** can be judged only by Chrome's on-device Gemini Nano, a much smaller model. It answers one question: does the notice give the same reason as the case record? Asked everything else, it hurt more than it helped (see [below](#on-device-check-gemini-nano)).
+
+Live Gemini inference is off by default. Every live request must pass one transmission boundary, which enforces an operator-opened batch, a hard cumulative cap, pacing and stop-on-failure.
 
 ## Evaluation: what the evidence does and does not show
 
@@ -54,6 +56,26 @@ The value NoticeGuard adds over a single prompt is the workflow, not better AI:
 - citations verified against the exact text
 - an explicit queue of uncertain checks for a person
 - revision-to-revision testing that shows what a change newly broke
+
+### On-device check (Gemini Nano)
+
+This is a separate measurement of a different, much smaller model. It is not a comparison with the Gemini results above.
+
+- **Development testing (40 development notices).** Asked everything Gemini is asked, Nano made NoticeGuard worse than its rules alone:
+  - It called a decision and its own explanation a "contradiction" on 18 correct notices.
+  - It called every vague reason "specific".
+  - It said a phone number was given on all 6 notices whose phone had been removed.
+- **The one question it answered well:** does the stated reason match the case record? On that, it separated the development notices perfectly. That is now the only question it is asked. A "match" still goes to a person, because no text can confirm it.
+- **Sealed tier.** That configuration was frozen with a decision rule and then run once on the 40 sealed notices:
+
+| Sealed tier, 35 labeled defects | Rules alone | Rules + on-device check |
+|---|---:|---:|
+| Defects found | 15 | **20** |
+| False problems / defects hidden as "met" | 0 / 0 | **0 / 0** |
+| Text sent to an AI service | none | **none** |
+
+- **Results:** it found all 5 swapped reasons, each citing the right sentence. It raised no false mismatch on the 27 notices whose reason is correct. It took about 1.3 s per notice after a one-time model load of about 12 s.
+- **Limits:** the sample is small (5 mismatches), and the swapped reasons were clear-cut. Nano had never seen the sealed notices, but the operator had inspected some sealed cells earlier for the Gemini error analysis. See [the on-device record](docs/EVALUATION.md#sealed-tier-the-pre-registered-run-of-configuration-3-2026-12-12).
 
 Full method, results and every post-freeze change: [docs/EVALUATION.md](docs/EVALUATION.md). The decisions and incidents are in [docs/DECISIONS.md](docs/DECISIONS.md).
 
@@ -104,10 +126,11 @@ Use synthetic text only. Do not paste a real person's notice.
 
 | Path | Contents |
 |---|---|
-| `backend/app/services/review` | Contract 2.0.0 rules, the AI judgment and verification pipeline (`semantic.py`) and the comparison |
+| `backend/app/services/review` | Contract 2.0.0 rules, the AI judgment and verification pipeline (`semantic.py`), and the on-device question and its checks (`ondevice.py`) |
 | `backend/app/services/audit/gemini.py` | The single live transmission boundary and its ledger |
 | `backend/evaluation` | Corpus loaders, the scorer, the plain-prompt baseline and the evaluation runner |
 | `evals/v2` | The independently authored corpus, frozen runs, receipts and post-hoc re-scores |
+| `evals/on-device` | Every real Gemini Nano run, exported raw from the browser, with its as-run analysis |
 | `frontend/src/components/reviewer` | The reviewer workspace |
 | `policies/ny-snap` | Policy source registry and contract |
 | `docs` | Evaluation, decisions, architecture, constraints and progress |

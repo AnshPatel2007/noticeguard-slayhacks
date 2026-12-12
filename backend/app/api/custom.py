@@ -2,15 +2,16 @@
 
 Visitor text is processed in memory and never stored. It is never sent to an AI provider.
 AI judgments for it can come only from a model running in the visitor's own browser (Chrome's
-built-in Gemini Nano). Such a reply is untrusted input: it is parsed, and every judgment is
-verified against the text here, exactly like recorded Gemini judgments, before it is used.
+built-in Gemini Nano). The server plans focused questions for the checks the rules left open
+(on-device configuration 2, `app/services/review/ondevice.py`); the browser runs them and returns
+the raw answers, which are untrusted input: each is parsed and verified against the text here
+before it is used.
 """
 
-import json
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, HTTPException
-from pydantic import Field, ValidationError
+from pydantic import Field
 
 from app.api.review import (
     MAX_EDIT_CHARS,
@@ -20,68 +21,29 @@ from app.api.review import (
     Selection,
     review_with,
 )
+from app.models.audit import AuditRun
 from app.models.synthetic_notice import InputRecord, NoticeInput
 from app.services.audit.comparison import compare
 from app.services.documents.packet import from_notice
-from app.services.review import pipeline, semantic
+from app.services.review import ondevice, pipeline, semantic
 
 router = APIRouter(prefix="/custom")
 
 MAX_BASIS_CHARS = 1_000
-MAX_REPLY_CHARS = 32_000
 MAX_DOCUMENTS = 3
 MAX_PAGES = 5
 LABEL = "on_device_ai"
 
-# A plain schema for the on-device model. Which result each check may take, and how many
-# sentences it must cite, are enforced by the verifier rather than by the schema.
-ON_DEVICE_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "rows": {
-            "type": "array",
-            "minItems": 1,
-            "maxItems": len(semantic.CHECKS),
-            "items": {
-                "type": "object",
-                "properties": {
-                    "check": {"type": "string", "enum": list(semantic.CHECKS)},
-                    "result": {
-                        "type": "string",
-                        "enum": [
-                            "clear",
-                            "review",
-                            "omission",
-                            "vague_basis",
-                            "denied_right",
-                            "incorrect_deadline",
-                            "case_mismatch",
-                            "contradiction",
-                        ],
-                    },
-                    "passages": {
-                        "type": "array",
-                        "items": {"type": "integer", "minimum": 1},
-                        "maxItems": 4,
-                    },
-                    "note": {"type": "string"},
-                },
-                "required": ["check", "result", "passages", "note"],
-                "additionalProperties": False,
-            },
-        }
-    },
-    "required": ["rows"],
-    "additionalProperties": False,
-}
+Check = Literal["P02", "P04", "P05", "P06", "P08", "QA01", "QA02"]
+RawAnswer = Annotated[str, Field(max_length=ondevice.MAX_REPLY_CHARS)]
 
 
 class OnDeviceReplies(InputRecord):
-    """Raw replies produced in the visitor's browser, one per notice version."""
+    """Raw answers produced in the visitor's browser: per notice version, one per check asked."""
 
     model: Annotated[str, Field(min_length=1, max_length=80)]
-    original: Annotated[str, Field(max_length=MAX_REPLY_CHARS)] | None = None
-    revision: Annotated[str, Field(max_length=MAX_REPLY_CHARS)] | None = None
+    original: dict[Check, RawAnswer] | None = None
+    revision: dict[Check, RawAnswer] | None = None
 
 
 class CustomRequest(InputRecord):
@@ -95,9 +57,10 @@ class PrepareRequest(InputRecord):
 
 
 class Prepared(InputRecord):
+    configuration: str
     prompt: str
-    response_schema: dict
-    payloads: tuple[str | None, ...]
+    # Per notice: the questions to ask, or None when AI review would not be reliable.
+    notices: tuple[tuple[ondevice.Question, ...] | None, ...]
 
 
 def bounded(notice: NoticeInput) -> NoticeInput:
@@ -126,29 +89,19 @@ def bounded(notice: NoticeInput) -> NoticeInput:
 
 
 class OnDevice:
-    """Hands the browser's raw reply to the verifier. It never transmits anything."""
+    """Hands the browser's raw answers to the verifier. It never transmits anything."""
 
     name = "on_device"
+    version = ondevice.VERSION
 
-    def __init__(self, model: str, raw: str | None):
-        self.model, self.raw = model, raw
+    def __init__(self, model: str, replies: dict[str, str] | None):
+        self.model, self.replies = model, replies
 
-    def generate(self, _packet_hash, _payload):
-        def receipt(status, note=None, reply=None):
-            return semantic.Receipt(
-                provider="on_device", status=status, model=self.model, note=note, reply=reply
-            )
+    def identity(self) -> str:
+        return f"{LABEL}:{self.model}:{ondevice.configuration()}"
 
-        if self.raw is None:
-            return receipt("unavailable", "The on-device model was not run for this version.")
-        try:
-            data = json.loads(self.raw)
-            for row in data.get("rows", []) if isinstance(data, dict) else []:
-                if isinstance(row, dict) and isinstance(row.get("note"), str):
-                    row["note"] = row["note"][:400]  # explanatory only; keep the judgment
-            return receipt("validated", reply=semantic.Reply.model_validate(data))
-        except (ValueError, ValidationError):
-            return receipt("invalid", "The on-device model's reply did not match the format.")
+    def assess(self, run: AuditRun):
+        return ondevice.assess(run, self.model, self.replies)
 
 
 def run(notice: NoticeInput, name: str, ai: OnDeviceReplies | None) -> ReviewRun:
@@ -184,15 +137,12 @@ def compare_custom(request: CustomRequest) -> Comparison:
 
 @router.post("/prepare")
 def prepare_custom(request: PrepareRequest) -> Prepared:
-    """What the visitor's browser needs to run the AI checks on its own device.
-
-    Each payload is the same numbered-sentence request the Gemini pipeline uses; None means
-    AI review would not be reliable for that notice (out of scope, unreadable or empty).
-    """
-    payloads = []
-    for notice in request.notices:
-        prepared = semantic.prepare(pipeline.audit(from_notice(bounded(notice))))
-        payloads.append(prepared[1] if prepared else None)
+    """What the visitor's browser needs to run the AI checks on its own device: a system prompt
+    and, per notice, one focused question for each check the rules left open."""
     return Prepared(
-        prompt=semantic.PROMPT, response_schema=ON_DEVICE_SCHEMA, payloads=tuple(payloads)
+        configuration=ondevice.configuration(),
+        prompt=ondevice.SYSTEM,
+        notices=tuple(
+            ondevice.plan(pipeline.audit(from_notice(bounded(n)))) for n in request.notices
+        ),
     )

@@ -1,4 +1,8 @@
+# -SealedDiagnostic lets /nano-check load the sealed corpus v2 notices (local use only).
+param([switch]$SealedDiagnostic)
+
 $ErrorActionPreference = "Stop"
+if ($SealedDiagnostic) { $env:NOTICEGUARD_SEALED_DIAGNOSTIC = "1" }
 
 $root = Split-Path -Parent $PSScriptRoot
 $backend = Join-Path $root "backend"

@@ -269,7 +269,12 @@ def judge(j: Judgment, run: AuditRun, text: PacketText) -> Outcome:
         ("P05", "clear"): any(
             rules.CONFERENCE.search(q) or rules.INFORMAL_REVIEW.search(q) for q in quotes
         ),
-        ("P06", "clear"): any(rules.PHONE.search(q) for q in quotes),
+        # As in the rules, a hearing-line, fax or legal-aid number is not the SNAP office's.
+        # Added 2026-12-11 after Gemini Nano cited such numbers; no recorded Gemini outcome
+        # changes on either corpus v2 tier.
+        ("P06", "clear"): any(
+            rules.PHONE.search(q) and not rules.OTHER_NUMBER.search(q) for q in quotes
+        ),
         ("P08", "clear"): any(90 in rules.days(q) for q in quotes),
         # Spec rule 4: two different limits are a contradiction, not a wrong deadline.
         ("P08", "incorrect_deadline"): any(v != 90 for q in quotes for v in rules.days(q))

@@ -52,6 +52,8 @@ const audit = z.object({
     note: z.string().nullable().optional(),
   }),
   semantic_rejections: z.array(z.object({ check: z.string(), reason: z.string() })),
+  /** Answers from the unevaluated on-device model that no text can confirm; a person decides. */
+  semantic_deferred: z.array(z.object({ check: z.string(), reason: z.string() })).default([]),
   semantic_checks_used: z.array(z.string()),
   semantic_outcomes: z.array(outcome),
   run: z.object({
@@ -184,12 +186,20 @@ export type NoticeBody = {
   complete_inventory: boolean | null;
   artifacts: { role: "notice" | "rights" | "budget"; pages: (string | null)[] }[];
 };
-export type OnDeviceReplies = { model: string; original?: string | null; revision?: string | null };
+/** Raw on-device answers for one notice version: check -> the model's raw JSON answer. */
+export type DeviceAnswers = Record<string, string>;
+export type OnDeviceReplies = { model: string; original?: DeviceAnswers | null; revision?: DeviceAnswers | null };
 
-const prepared = z.object({
+const question = z.object({
+  check: z.string(),
   prompt: z.string(),
   response_schema: z.record(z.string(), z.unknown()),
-  payloads: z.array(z.string().nullable()),
+});
+const prepared = z.object({
+  configuration: z.string(),
+  prompt: z.string(),
+  /** Per notice: one focused question per check the rules left open, or null when AI is not reliable. */
+  notices: z.array(z.array(question).nullable()),
 });
 export type Prepared = z.infer<typeof prepared>;
 
@@ -203,7 +213,22 @@ export function customCompare(original: NoticeBody, revision: NoticeBody, ai?: O
   return request("/custom/compare", comparison, { body: { original, revision, ai } });
 }
 
-/** The prompt, schema and numbered-sentence payloads for running AI on this device. */
+const sealedNotices = z.array(z.object({ key: z.string(), notice: z.record(z.string(), z.unknown()) }));
+
+/**
+ * The sealed corpus v2 notices for a local on-device diagnostic run, or null when the backend
+ * was not started with the sealed diagnostic enabled (the default, and always when deployed).
+ */
+export async function getSealedNotices(): Promise<{ key: string; notice: NoticeBody }[] | null> {
+  try {
+    const rows = await request("/diagnostics/sealed-notices", sealedNotices);
+    return rows.map((row) => ({ key: row.key, notice: row.notice as unknown as NoticeBody }));
+  } catch {
+    return null;
+  }
+}
+
+/** The system prompt and the focused questions for running the AI checks on this device. */
 export function customPrepare(notices: NoticeBody[]) {
   return request("/custom/prepare", prepared, { body: { notices } });
 }

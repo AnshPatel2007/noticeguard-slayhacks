@@ -1,8 +1,8 @@
 # Deployment
 
-**Not deployed yet.** Public deployment and repository publication need the owner's approval.
+**Not deployed yet; deployment needs the owner's approval.** The source is public at https://github.com/AnshPatel2007/noticeguard-slayhacks, and both services deploy from that repository.
 
-The frontend is a static Next.js site on **Vercel Hobby**. The API is a FastAPI service on **Render's free web service**. This configuration was prepared and tested locally on 2026-12-11; see "Verified locally" below.
+The frontend is a static Next.js site on **Vercel Hobby**. The API is a FastAPI service on **Render's free web service**. This configuration was prepared and tested locally on 2026-12-11 and again on 2026-12-12 (see "Verified locally" below).
 
 ## What the public deployment can and cannot do
 
@@ -31,7 +31,7 @@ These were checked against the official docs on 2026-12-11.
 ## Steps
 
 1. **Render (API).** Create a new Blueprint from the repository; Render reads `render.yaml`.
-   - The service builds from `backend/` with Python 3.13, pinned by `.python-version`.
+   - The service runs from the repository root, because the API reads `data/`, `evals/replays/` and `policies/` there. It installs `backend/requirements.txt`, starts from `backend/`, and uses Python 3.13, pinned by the root `.python-version`. Render's default is now 3.14, so check that the build log shows 3.13.
    - Leave `ALLOWED_ORIGINS` empty for now. Deploy and note the URL, for example `https://noticeguard-api.onrender.com`.
    - Check that `https://<render-url>/health` returns `{"status":"healthy",...}`.
 2. **Vercel (frontend).** Import the repository.
@@ -46,7 +46,8 @@ These were checked against the official docs on 2026-12-11.
    - Test a whole template.
    - Edit a revision, change "90 days" to "60 days", and recheck.
    - Check your own notice: start from an example and compare.
-   - In desktop Chrome 148 or later, the on-device AI panel offers a run. Elsewhere it says the browser cannot run it.
+   - On-device check: in desktop Chrome 148 or later, with the model already downloaded, check your own notice after replacing the reason with an income reason, then click **Check the reason on this device**. It should report that the stated reason does not match the case record. This also confirms that Chrome allows the on-device model on the deployed origin, which local testing could not show. In other browsers the panel says the browser cannot run it.
+5. **Link it.** Put the production URL at the top of the README (`**Live demo:** <url>`) and in the Devpost submission.
 
 `autoDeploy` is off, so deployments happen only when started deliberately.
 
@@ -64,3 +65,17 @@ The API ran with the deployment environment on a separate port, with `ALLOWED_OR
   - an eight-version suite 41 ms
   - a worst-case 60,000-character comparison 129 ms
 - **Not yet observed:** behavior on Render's actual 0.1 CPU, and the real cold start.
+
+## Verified locally again (2026-12-12), from the public repository
+
+The public snapshot was set up from scratch:
+- A new Python 3.13 virtual environment was created from `backend/requirements.txt`, and `npm ci` was run.
+- `scripts/check.ps1` passed: 168 backend tests at 91% coverage, lint, a production build, the type-check and 22 browser tests.
+
+The API was then started exactly as `render.yaml` starts it, with no `.env` and no Gemini key, and a production frontend was built against it from another origin:
+- **Health:** `/health` responds.
+- **CORS:** the configured origin is accepted and other origins are refused.
+- **Sealed diagnostic:** returns 404.
+- **Security headers:** present.
+- **Recorded judgments:** all 40 catalog versions play back verified Gemini judgments from committed files alone.
+- **Walkthrough:** a curated example, the template suite and a visitor's own comparison all completed, at 1440 and 390 px, with no console errors and no horizontal scrolling.

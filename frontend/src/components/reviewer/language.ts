@@ -87,7 +87,7 @@ export const aiStatus: Record<CatalogRun["semantic"]["status"], string> = {
 
 /** Status wording when the AI judgments came from the visitor's own device. */
 export const onDeviceStatus: Record<string, string> = {
-  validated: "AI checks ran on this device with Chrome's built-in Gemini Nano. NoticeGuard verified every judgment before using it. This model was not part of the evaluation.",
+  validated: "Chrome's built-in Gemini Nano compared the stated reason with the case record on this device. NoticeGuard verified its answer before using it. This model was tested only on development notices, not in the evaluation.",
   invalid: "The on-device model's reply was not in the expected format, so it was not used. Rules engine only.",
   unavailable: "The on-device model did not run for this notice. Rules engine only.",
   skipped: "AI review skipped. The packet is incomplete, unreadable or out of scope, so AI judgments would not be reliable.",

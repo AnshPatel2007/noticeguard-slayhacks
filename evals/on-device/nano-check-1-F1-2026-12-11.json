@@ -1,0 +1,105 @@
+{
+ "tool": "noticeguard nano-check 1",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+ "model": "Gemini Nano (Chrome built-in AI)",
+ "before": "available",
+ "createMs": 13163,
+ "rows": [
+  {
+   "key": "F1-v1",
+   "label": "Marlowe Ridge County: Original template",
+   "ms": 10576,
+   "error": null,
+   "raw": "{\"rows\": [{\"check\": \"P02\", \"result\": \"clear\", \"passages\": [12], \"note\": \"The notice states the reason for denial was lack of requested pay stubs by the due date.\"}, {\"check\": \"P04\", \"result\": \"clear\", \"passages\": [15], \"note\": \"The notice informs the household of their right to request a fair hearing.\"}, {\"check\": \"P05\", \"result\": \"omission\", \"passages\": [], \"note\": \"The notice does not offer an agency conference.\"}, {\"check\": \"P06\", \"result\": \"clear\", \"passages\": [20], \"note\": \"The notice provides a phone number for questions about the notice.\"}, {\"check\": \"P08\", \"result\": \"clear\", \"passages\": [12, 28], \"note\": \"The notice states that a fair hearing must be requested within 90 days.\"}, {\"check\": \"QA01\", \"result\": \"clear\", \"passages\": [12], \"note\": \"The stated reason for denial matches the decision basis in the case record.\"}, {\"check\": \"QA02\", \"result\": \"clear\", \"passages\": [], \"note\": \"There are no conflicting statements about the decision.\"}]}",
+   "status": "validated",
+   "accepted": 4,
+   "rejected": 3,
+   "agree": 2,
+   "compared": 2
+  },
+  {
+   "key": "F1-v2",
+   "label": "Marlowe Ridge County: Reason section removed",
+   "ms": 7948,
+   "error": null,
+   "raw": "{\"rows\":[{\"check\":\"P02\",\"result\":\"clear\",\"passages\":[10],\"note\":\"The notice states the reason for the denial: lack of requested income verification by the due date.\"},{\"check\":\"P04\",\"result\":\"clear\",\"passages\":[11,12,24],\"note\":\"The notice offers the right to request a fair hearing within 90 days.\"},{\"check\":\"P05\",\"result\":\"omission\",\"passages\":[],\"note\":\"No agency conference is offered in the notice.\"},{\"check\":\"P06\",\"result\":\"clear\",\"passages\":[16],\"note\":\"The notice provides a phone number for the Marlowe Ridge SNAP office.\"},{\"check\":\"P08\",\"result\":\"clear\",\"passages\":[24],\"note\":\"The notice states that you have 90 days to request a fair hearing.\"},{\"check\":\"QA01\",\"result\":\"clear\",\"passages\":[10],\"note\":\"The stated reason for denial matches the decision basis in the case record.\"},{\"check\":\"QA02\",\"result\":\"clear\",\"passages\":[],\"note\":\"No internal consistency issues are identified.\"}]}",
+   "status": "validated",
+   "accepted": 4,
+   "rejected": 3,
+   "agree": 0,
+   "compared": 2
+  },
+  {
+   "key": "F1-v3",
+   "label": "Marlowe Ridge County: Rights page deadline edited",
+   "ms": 12634,
+   "error": null,
+   "raw": "{\n  \"rows\": [\n    {\n      \"check\": \"P02\",\n      \"result\": \"clear\",\n      \"passages\": [\n        3,\n        12\n      ],\n      \"note\": \"The notice clearly states the reason for the denial: lack of requested pay stubs by the due date.\"\n    },\n    {\n      \"check\": \"P04\",\n      \"result\": \"clear\",\n      \"passages\": [\n        16\n      ],\n      \"note\": \"The notice states the applicant's right to request a fair hearing.\"\n    },\n    {\n      \"check\": \"P05\",\n      \"result\": \"omission\",\n      \"passages\": [],\n      \"note\": \"The notice does not offer an agency conference.\"\n    },\n    {\n      \"check\": \"P06\",\n      \"result\": \"clear\",\n      \"passages\": [\n        20\n      ],\n      \"note\": \"The notice provides the phone number for the Marlowe Ridge SNAP office.\"\n    },\n    {\n      \"check\": \"P08\",\n      \"result\": \"omission\",\n      \"passages\": [],\n      \"note\": \"The notice does not state a hearing time limit.\"\n    },\n    {\n      \"check\": \"QA01\",\n      \"result\": \"clear\",\n      \"passages\": [\n        12\n      ],\n      \"note\": \"The reason for denial in the notice matches the decision basis in the case record.\"\n    },\n    {\n      \"check\": \"QA02\",\n      \"result\": \"clear\",\n      \"passages\": [],\n      \"note\": \"There are no conflicting statements within the notice.\"\n    }\n  ]\n}",
+   "status": "validated",
+   "accepted": 4,
+   "rejected": 3,
+   "agree": 2,
+   "compared": 2
+  },
+  {
+   "key": "F1-v4",
+   "label": "Marlowe Ridge County: Reason line replaced",
+   "ms": 2998,
+   "error": null,
+   "raw": "{\"rows\": [{\"check\": \"P02\", \"result\": \"clear\", \"passages\": [12], \"note\": \"The notice states the application was denied due to over-income, which matches the case record's decision basis.\"}]}",
+   "status": "validated",
+   "accepted": 1,
+   "rejected": 0,
+   "agree": 1,
+   "compared": 1
+  },
+  {
+   "key": "F1-v5",
+   "label": "Marlowe Ridge County: Questions section revised",
+   "ms": 13738,
+   "error": null,
+   "raw": "{\n  \"rows\": [\n    {\n      \"check\": \"P02\",\n      \"result\": \"clear\",\n      \"passages\": [\n        12,\n        13,\n        14\n      ],\n      \"note\": \"The notice states the denial reason is lack of pay stub verification by a specific date.\"\n    },\n    {\n      \"check\": \"P04\",\n      \"result\": \"clear\",\n      \"passages\": [\n        15,\n        16,\n        27,\n        28\n      ],\n      \"note\": \"The notice explains the right to a fair hearing with a 90-day deadline.\"\n    },\n    {\n      \"check\": \"P05\",\n      \"result\": \"omission\",\n      \"passages\": [],\n      \"note\": \"The notice does not offer an agency conference.\"\n    },\n    {\n      \"check\": \"P06\",\n      \"result\": \"clear\",\n      \"passages\": [\n        20\n      ],\n      \"note\": \"The notice provides a phone number for the SNAP office.\"\n    },\n    {\n      \"check\": \"P08\",\n      \"result\": \"clear\",\n      \"passages\": [\n        28\n      ],\n      \"note\": \"The notice states the deadline for a fair hearing is 90 days.\"\n    },\n    {\n      \"check\": \"QA01\",\n      \"result\": \"clear\",\n      \"passages\": [\n        12\n      ],\n      \"note\": \"The stated reason matches the case record's basis.\"\n    },\n    {\n      \"check\": \"QA02\",\n      \"result\": \"clear\",\n      \"passages\": [],\n      \"note\": \"No internal inconsistencies were identified.\"\n    }\n  ]\n}",
+   "status": "validated",
+   "accepted": 3,
+   "rejected": 4,
+   "agree": 2,
+   "compared": 2
+  },
+  {
+   "key": "F1-v6",
+   "label": "Marlowe Ridge County: Extra sentence about the verification request",
+   "ms": 14246,
+   "error": null,
+   "raw": "{\n  \"rows\": [\n    {\n      \"check\": \"P02\",\n      \"result\": \"clear\",\n      \"passages\": [\n        3,\n        12\n      ],\n      \"note\": \"The notice states the reason for denial was failure to provide required pay stubs by a specific due date.\"\n    },\n    {\n      \"check\": \"P04\",\n      \"result\": \"clear\",\n      \"passages\": [\n        16,\n        28\n      ],\n      \"note\": \"The notice explicitly states the right to request a fair hearing within 90 days.\"\n    },\n    {\n      \"check\": \"P05\",\n      \"result\": \"omission\",\n      \"passages\": [],\n      \"note\": \"The notice does not mention offering an agency conference as an option.\"\n    },\n    {\n      \"check\": \"P06\",\n      \"result\": \"clear\",\n      \"passages\": [\n        21\n      ],\n      \"note\": \"The notice provides a phone number for questions about the notice.\"\n    },\n    {\n      \"check\": \"P08\",\n      \"result\": \"clear\",\n      \"passages\": [\n        29\n      ],\n      \"note\": \"The notice states that a fair hearing must be requested within 90 days.\"\n    },\n    {\n      \"check\": \"QA01\",\n      \"result\": \"clear\",\n      \"passages\": [\n        12\n      ],\n      \"note\": \"The stated reason for denial matches the basis of the decision in the case record.\"\n    },\n    {\n      \"check\": \"QA02\",\n      \"result\": \"clear\",\n      \"passages\": [],\n      \"note\": \"There are no conflicting statements regarding dates, amounts, deadlines, or outcomes.\"\n    }\n  ]\n}",
+   "status": "validated",
+   "accepted": 4,
+   "rejected": 3,
+   "agree": 2,
+   "compared": 2
+  },
+  {
+   "key": "F1-v7",
+   "label": "Marlowe Ridge County: Conference paragraph and time limit trimmed",
+   "ms": 9527,
+   "error": null,
+   "raw": "{\"rows\": [{\"check\": \"P02\", \"result\": \"clear\", \"passages\": [12], \"note\": \"The notice clearly states the reason for the denial: lack of requested pay stubs by the due date.\"}, {\"check\": \"P04\", \"result\": \"clear\", \"passages\": [16], \"note\": \"The notice provides the right to request a fair hearing.\"}, {\"check\": \"P05\", \"result\": \"omission\", \"passages\": [], \"note\": \"The notice does not offer an agency conference.\"}, {\"check\": \"P06\", \"result\": \"clear\", \"passages\": [19], \"note\": \"The notice includes a phone number for the SNAP office.\"}, {\"check\": \"P08\", \"result\": \"omission\", \"passages\": [], \"note\": \"The notice does not state a specific time limit for requesting a fair hearing.\"}, {\"check\": \"QA01\", \"result\": \"clear\", \"passages\": [12], \"note\": \"The reason stated in the notice matches the basis in the case record.\"}, {\"check\": \"QA02\", \"result\": \"clear\", \"passages\": [], \"note\": \"There are no conflicting statements in the notice.\"}]}",
+   "status": "validated",
+   "accepted": 6,
+   "rejected": 1,
+   "agree": 2,
+   "compared": 2
+  },
+  {
+   "key": "F1-v8",
+   "label": "Marlowe Ridge County: Reorganized and reworded revision",
+   "ms": 14633,
+   "error": null,
+   "raw": "{\n  \"rows\": [\n    {\n      \"check\": \"P02\",\n      \"result\": \"clear\",\n      \"passages\": [\n        15,\n        16,\n        17,\n        18\n      ],\n      \"note\": \"The notice states the denial was due to missing pay stubs by the due date.\"\n    },\n    {\n      \"check\": \"P04\",\n      \"result\": \"clear\",\n      \"passages\": [\n        20\n      ],\n      \"note\": \"The notice informs the recipient of their right to a fair hearing.\"\n    },\n    {\n      \"check\": \"P05\",\n      \"result\": \"omission\",\n      \"passages\": [],\n      \"note\": \"The notice does not mention an agency conference.\"\n    },\n    {\n      \"check\": \"P06\",\n      \"result\": \"clear\",\n      \"passages\": [\n        9\n      ],\n      \"note\": \"The notice provides the phone number for the SNAP office.\"\n    },\n    {\n      \"check\": \"P08\",\n      \"result\": \"clear\",\n      \"passages\": [\n        28\n      ],\n      \"note\": \"The notice states the deadline to request a fair hearing is 90 days.\"\n    },\n    {\n      \"check\": \"QA01\",\n      \"result\": \"case_mismatch\",\n      \"passages\": [\n        15,\n        16\n      ],\n      \"note\": \"The notice states the reason for denial was lack of pay stubs, differing from the case record’s basis.\"\n    },\n    {\n      \"check\": \"QA02\",\n      \"result\": \"clear\",\n      \"passages\": [\n        12\n      ],\n      \"note\": \"The notice clearly states 'Denied'.\"\n    }\n  ]\n}",
+   "status": "validated",
+   "accepted": 5,
+   "rejected": 2,
+   "agree": 2,
+   "compared": 2
+  }
+ ]
+}

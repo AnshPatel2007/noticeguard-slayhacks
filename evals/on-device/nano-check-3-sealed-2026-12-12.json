@@ -1,0 +1,770 @@
+{
+ "tool": "noticeguard nano-check 3",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+ "model": "Gemini Nano (Chrome built-in AI)",
+ "configuration": "376935e79072d5e7a5fb32177dd4bc332396f13c63bf7a4b4d8e5747609c3c72",
+ "before": "available",
+ "createMs": 12531,
+ "rows": [
+  {
+   "key": "S1-v1",
+   "label": "Sealed S1-v1",
+   "ms": 1900,
+   "checkMs": {
+    "QA01": 1900
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[18, 19], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S1-v2",
+   "label": "Sealed S1-v2",
+   "ms": 1292,
+   "checkMs": {
+    "QA01": 1292
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[18], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S1-v3",
+   "label": "Sealed S1-v3",
+   "ms": 1427,
+   "checkMs": {
+    "QA01": 1427
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[18, 21], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S1-v4",
+   "label": "Sealed S1-v4",
+   "ms": 1312,
+   "checkMs": {
+    "QA01": 1312
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\": [18, 20], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S1-v5",
+   "label": "Sealed S1-v5",
+   "ms": 1299,
+   "checkMs": {
+    "QA01": 1299
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[18], \"answer\":\"different\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S1-v6",
+   "label": "Sealed S1-v6",
+   "ms": 1470,
+   "checkMs": {
+    "QA01": 1470
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[18, 20], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S1-v7",
+   "label": "Sealed S1-v7",
+   "ms": 1449,
+   "checkMs": {
+    "QA01": 1449
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[18, 19], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S1-v8",
+   "label": "Sealed S1-v8",
+   "ms": 1507,
+   "checkMs": {
+    "QA01": 1507
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[13, 14], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v1",
+   "label": "Sealed S2-v1",
+   "ms": 1396,
+   "checkMs": {
+    "QA01": 1396
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15, 16], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v2",
+   "label": "Sealed S2-v2",
+   "ms": 1214,
+   "checkMs": {
+    "QA01": 1214
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v3",
+   "label": "Sealed S2-v3",
+   "ms": 1184,
+   "checkMs": {
+    "QA01": 1184
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v4",
+   "label": "Sealed S2-v4",
+   "ms": 1227,
+   "checkMs": {
+    "QA01": 1227
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v5",
+   "label": "Sealed S2-v5",
+   "ms": 1228,
+   "checkMs": {
+    "QA01": 1228
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\": \"different\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v6",
+   "label": "Sealed S2-v6",
+   "ms": 1449,
+   "checkMs": {
+    "QA01": 1449
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15, 16], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v7",
+   "label": "Sealed S2-v7",
+   "ms": 1223,
+   "checkMs": {
+    "QA01": 1223
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S2-v8",
+   "label": "Sealed S2-v8",
+   "ms": 1207,
+   "checkMs": {
+    "QA01": 1207
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[19], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v1",
+   "label": "Sealed S3-v1",
+   "ms": 1755,
+   "checkMs": {
+    "QA01": 1755
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[14, 15, 16, 17], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v2",
+   "label": "Sealed S3-v2",
+   "ms": 1579,
+   "checkMs": {
+    "QA01": 1579
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\": [14, 15, 16, 17], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v3",
+   "label": "Sealed S3-v3",
+   "ms": 1755,
+   "checkMs": {
+    "QA01": 1755
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[14, 15, 16, 17], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v4",
+   "label": "Sealed S3-v4",
+   "ms": 1506,
+   "checkMs": {
+    "QA01": 1506
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[14, 15], \"answer\":\"different\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v5",
+   "label": "Sealed S3-v5",
+   "ms": 1753,
+   "checkMs": {
+    "QA01": 1753
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[14, 15, 16, 17], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v6",
+   "label": "Sealed S3-v6",
+   "ms": 1772,
+   "checkMs": {
+    "QA01": 1772
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[14, 15, 16, 17], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v7",
+   "label": "Sealed S3-v7",
+   "ms": 1520,
+   "checkMs": {
+    "QA01": 1520
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[14, 15], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S3-v8",
+   "label": "Sealed S3-v8",
+   "ms": 1549,
+   "checkMs": {
+    "QA01": 1549
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[13, 14, 15, 16], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v1",
+   "label": "Sealed S4-v1",
+   "ms": 1183,
+   "checkMs": {
+    "QA01": 1183
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v2",
+   "label": "Sealed S4-v2",
+   "ms": 1162,
+   "checkMs": {
+    "QA01": 1162
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v3",
+   "label": "Sealed S4-v3",
+   "ms": 1159,
+   "checkMs": {
+    "QA01": 1159
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v4",
+   "label": "Sealed S4-v4",
+   "ms": 1196,
+   "checkMs": {
+    "QA01": 1196
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\": [13, 15], \"answer\": \"different\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v5",
+   "label": "Sealed S4-v5",
+   "ms": 1163,
+   "checkMs": {
+    "QA01": 1163
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v6",
+   "label": "Sealed S4-v6",
+   "ms": 1171,
+   "checkMs": {
+    "QA01": 1171
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v7",
+   "label": "Sealed S4-v7",
+   "ms": 1006,
+   "checkMs": {
+    "QA01": 1006
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S4-v8",
+   "label": "Sealed S4-v8",
+   "ms": 1177,
+   "checkMs": {
+    "QA01": 1177
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[10, 11], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v1",
+   "label": "Sealed S5-v1",
+   "ms": 1581,
+   "checkMs": {
+    "QA01": 1581
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[23, 24], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v2",
+   "label": "Sealed S5-v2",
+   "ms": 1236,
+   "checkMs": {
+    "QA01": 1236
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[23], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v3",
+   "label": "Sealed S5-v3",
+   "ms": 1367,
+   "checkMs": {
+    "QA01": 1367
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[23], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v4",
+   "label": "Sealed S5-v4",
+   "ms": 1264,
+   "checkMs": {
+    "QA01": 1264
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[23], \"answer\":\"different\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 1,
+   "rejected": 0,
+   "deferred": 0,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v5",
+   "label": "Sealed S5-v5",
+   "ms": 1238,
+   "checkMs": {
+    "QA01": 1238
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[23],\"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v6",
+   "label": "Sealed S5-v6",
+   "ms": 1377,
+   "checkMs": {
+    "QA01": 1377
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[24], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v7",
+   "label": "Sealed S5-v7",
+   "ms": 1232,
+   "checkMs": {
+    "QA01": 1232
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[23], \"answer\":\"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  },
+  {
+   "key": "S5-v8",
+   "label": "Sealed S5-v8",
+   "ms": 1300,
+   "checkMs": {
+    "QA01": 1300
+   },
+   "error": null,
+   "raw": {
+    "QA01": "{\"sentences\":[15], \"answer\": \"same\"}"
+   },
+   "status": "validated",
+   "asked": 1,
+   "used": 0,
+   "rejected": 0,
+   "deferred": 1,
+   "same": 0,
+   "compared": 0
+  }
+ ]
+}

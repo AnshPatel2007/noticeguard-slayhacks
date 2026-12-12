@@ -55,6 +55,9 @@ def test_rules_never_claim_absence_in_an_incomplete_packet():
         ("P04", "denied_right", "right to request a fair hearing", False),  # an offer, not a denial
         ("P02", "vague_basis", "Free legal help", False),  # not the notice itself
         ("QA02", "contradiction", "90 days", False),  # one passage only
+        ("P06", "clear", "Marlowe Ridge SNAP office at (315) 555-0147", True),
+        ("P06", "clear", "Northern Hollow Legal Aid at (315) 555-0188", False),  # legal aid's
+        ("P06", "clear", "state hearing office toll-free", False),  # the hearing line
     ],
 )
 def test_verifier_checks_claimed_content(check, result, fragment, accepted):

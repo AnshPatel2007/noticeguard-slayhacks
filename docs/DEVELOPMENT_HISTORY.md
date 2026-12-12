@@ -1,6 +1,6 @@
 # Development history
 
-NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-11. This public repository is a snapshot of that repository at commit `e8b7d28`, exported on 2026-12-11. The private repository and its full history are kept unchanged.
+NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-12. This public repository is a snapshot of that repository at commit `dfd1d6a`, exported on 2026-12-12. The private repository and its full history are kept unchanged.
 
 ## What this snapshot leaves out
 
@@ -20,7 +20,7 @@ The decisions, incidents and post-freeze changes are in [DECISIONS.md](DECISIONS
 
 The author directed and reviewed the work. AI coding agents (Anthropic's Claude, used through Claude Code) wrote most of the code, tests and documentation, and the commits below carry `Co-Authored-By` lines. Separate, isolated AI agents wrote the evaluation corpus v2, as described in [EVALUATION.md](EVALUATION.md).
 
-## Every development commit (45, oldest first)
+## Every development commit (53, oldest first)
 
 | Date | Commit | Summary |
 |---|---|---|
@@ -69,3 +69,11 @@ The author directed and reviewed the work. AI coding agents (Anthropic's Claude,
 | 2026-12-11 | `d9fef99` | chore: exporter no longer flags the generic .claude directory name |
 | 2026-12-11 | `bd6fbfe` | fix(a11y): keep focus in the results after on-device AI verification |
 | 2026-12-11 | `e8b7d28` | feat(nano-check): show the one-time model download progress |
+| 2026-12-11 | `97c96c0` | feat(on-device): focused Gemini Nano questions after its first real run |
+| 2026-12-11 | `16d6ab2` | docs: private Devpost submission draft, kept out of the public export |
+| 2026-12-11 | `f7c06fd` | eval: preserve Gemini Nano run 2 (configuration 2, 40 development notices) and as-run analyses |
+| 2026-12-11 | `8cf6658` | feat(on-device): Nano checks only the case-record match; configuration 3 frozen for a sealed run |
+| 2026-12-12 | `a5c5313` | eval: preserve the pre-registered sealed Gemini Nano run (configuration 3) and its as-run analysis |
+| 2026-12-12 | `8cf0bed` | docs+deploy: record the sealed on-device result; run the Render service from the repo root |
+| 2026-12-12 | `a6f0dcd` | fix(eval): on-device scorer reads Gemini's committed receipts, never the local ledger |
+| 2026-12-12 | `dfd1d6a` | release: footer links to the evaluation and source; deploy, demo and submission docs final |

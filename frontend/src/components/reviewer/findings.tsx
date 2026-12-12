@@ -21,6 +21,13 @@ export type RunSide = { side: Side; audit: CatalogRun; label: string; version: s
 type Jump = (target: EvidenceTarget) => void;
 
 const unresolved = new Set(["needs_review", "skipped", "validation_error"]);
+
+/**
+ * A comparison row is listed when it compares two settled checks, or when one version has a
+ * verified problem although the other version's check needs a person: that problem is real even
+ * though NoticeGuard cannot say whether it is new.
+ */
+const shown = (row: ReviewRow) => row.status !== "unassessed" || row.original.length + row.revised.length > 0;
 const notCovered = new Set(["deferred", "unsupported"]);
 
 function outcomeOf(audit: CatalogRun, check: string) {
@@ -94,9 +101,9 @@ export function FindingsPanel({ rows, runs, jump, notes, save }: {
   notes: Record<number, ReviewNote>;
   save: (index: number, note: ReviewNote) => void;
 }) {
-  const [expanded, setExpanded] = useState<number | null>(rows.findIndex((row) => row.status !== "unassessed"));
+  const [expanded, setExpanded] = useState<number | null>(rows.findIndex(shown));
   const comparing = runs.length > 1;
-  const findings = rows.map((row, index) => ({ row, index })).filter(({ row }) => row.status !== "unassessed");
+  const findings = rows.map((row, index) => ({ row, index })).filter(({ row }) => shown(row));
   return <section className="review-panel findings-panel" aria-labelledby="findings-title">
     <header className="panel-header">
       <ClipboardCheck size={18} aria-hidden="true" />
@@ -110,10 +117,11 @@ export function FindingsPanel({ rows, runs, jump, notes, save }: {
       return <li key={index} className="finding-row">
         <button type="button" className="finding-toggle" aria-expanded={open} onClick={() => setExpanded(open ? null : index)}>
           <span className="finding-meta">
-            <span className={`result-tag result-${row.status}`}>{statusNames[row.status]}</span>
+            <span className={`result-tag result-${row.status}`}>{row.status !== "unassessed" ? statusNames[row.status]
+              : row.revised.length ? "In revision; original unsettled" : "In original; revision unsettled"}</span>
             <span>{ai ? "Found by AI" : "Found by rules"}</span>
           </span>
-          <span className="finding-title">{findingName(row.check, row.defect)} <ChevronDown size={15} aria-hidden="true" /></span>
+          <span className="finding-title">{findingName(row.check, row.defect ?? row.revised[0]?.defect ?? row.original[0]?.defect)} <ChevronDown size={15} aria-hidden="true" /></span>
           {notes[index] && <span className="saved-note">{notes[index].disposition} · decision saved</span>}
         </button>
         {open && <div className="finding-inspector">
@@ -134,6 +142,7 @@ export function ReviewQueue({ runs }: { runs: RunSide[] }) {
     .map((row) => ({
       run, row,
       rejection: run.audit.semantic_rejections.find((r) => r.check === row.check),
+      deferred: run.audit.semantic_deferred.find((r) => r.check === row.check),
       abstained: run.audit.semantic_outcomes.some((r) => r.check === row.check && r.status === "needs_review"),
     })));
   if (!items.length) return null;
@@ -145,11 +154,12 @@ export function ReviewQueue({ runs }: { runs: RunSide[] }) {
     </header>
     <p className="panel-intro">NoticeGuard does not guess. These checks lacked enough reliable evidence for an automatic conclusion.</p>
     <ul className="queue-list">
-      {items.map(({ run, row, rejection, abstained }) => <li key={`${run.side}-${row.check}`}>
+      {items.map(({ run, row, rejection, deferred, abstained }) => <li key={`${run.side}-${row.check}`}>
         <strong>{checkName(row.check)}</strong>
         {runs.length > 1 && <span className="queue-side">{run.label}</span>}
         <p>{row.reason}</p>
         {rejection && <p className="queue-ai"><Bot size={13} aria-hidden="true" /> The AI answer was rejected: {rejection.reason}</p>}
+        {deferred && <p className="queue-ai"><Bot size={13} aria-hidden="true" /> {deferred.reason}</p>}
         {abstained && <p className="queue-ai"><Bot size={13} aria-hidden="true" /> The AI reviewer also found the evidence insufficient.</p>}
       </li>)}
     </ul>
@@ -194,12 +204,14 @@ export function ChecklistPanel({ runs, jump }: { runs: RunSide[]; jump: Jump }) 
             if (!row) return null;
             const ai = run.audit.semantic_outcomes.find((s) => s.check === check);
             const rejection = run.audit.semantic_rejections.find((r) => r.check === check);
+            const deferred = run.audit.semantic_deferred.find((r) => r.check === check);
             return <div key={run.side} className="coverage-side">
               {runs.length > 1 && <h4>{run.label}</h4>}
               <Explanation text={row.reason} />
               <EvidenceList items={[...row.evidence, ...row.findings.flatMap((f) => f.evidence)]} audit={run.audit} side={run.side} jump={jump} />
               {ai && decidedBy(run.audit, check) !== "ai" && <p className="coverage-ai"><Bot size={13} aria-hidden="true" /> AI judgment: {ai.reason} The rules engine result was kept.</p>}
               {rejection && <p className="coverage-ai"><Bot size={13} aria-hidden="true" /> AI answer rejected by the validator: {rejection.reason}</p>}
+              {deferred && <p className="coverage-ai"><Bot size={13} aria-hidden="true" /> {deferred.reason}</p>}
               <SourceReferences references={row.references} audit={run.audit} />
             </div>;
           })}
@@ -232,14 +244,16 @@ export function VerifierSummary({ runs }: { runs: RunSide[] }) {
   // The validator also records checks the AI did not answer; those are not judgments.
   const missing = all.filter((r) => r.reason.startsWith("No judgment was returned"));
   const rejected = all.filter((r) => !missing.includes(r));
+  const deferred = ran.reduce((n, run) => n + run.audit.semantic_deferred.length, 0);
   return <details className="verifier-summary" open={rejected.length > 0}>
     <summary>
-      <ShieldCheck size={14} aria-hidden="true" /> Verifier: {accepted + rejected.length} AI judgments checked against the text,{" "}
+      <ShieldCheck size={14} aria-hidden="true" /> Verifier: {accepted + rejected.length + deferred} AI judgments checked against the text,{" "}
       {rejected.length} rejected, {used} used where the rules could not decide
+      {deferred > 0 && `, ${deferred} left to a person because no text can confirm ${deferred === 1 ? "it" : "them"}`}
       {missing.length > 0 && `; ${missing.length} check${missing.length === 1 ? "" : "s"} got no AI answer`}
     </summary>
     <p>Each AI judgment must cite sentences that actually say what it claims, and a claimed omission must survive a
-      search of the whole packet. Rejected judgments are never used.</p>
+      search of the whole packet. Rejected judgments are never used.{deferred > 0 && " The on-device model is small and was not part of the evaluation, so its view that a reason matches the case record is shown to a person instead of being used."}</p>
     {rejected.length > 0 && <ul>
       {rejected.map((r, index) => <li key={index}>
         {runs.length > 1 && <span className="verifier-side">{r.side}: </span>}<strong>{checkName(r.check)}</strong>: {r.reason}

@@ -233,6 +233,20 @@ export function customPrepare(notices: NoticeBody[]) {
   return request("/custom/prepare", prepared, { body: { notices } });
 }
 
+const extracted = z.object({
+  format: z.enum(["pdf", "docx", "text"]),
+  pages: z.array(z.string()),
+  warnings: z.array(z.string()),
+});
+export type ExtractedDocument = z.infer<typeof extracted>;
+
+/** Read the text of an uploaded PDF, Word or text file. The server keeps nothing. */
+export function extractDocument(file: File) {
+  const form = new FormData();
+  form.append("file", file);
+  return request("/custom/extract", extracted, { form });
+}
+
 /** Rebuild the request body for a notice the server already returned in a run. */
 export function noticeBody(run: CatalogRun): NoticeBody {
   const { facts, complete_inventory, artifacts } = run.run.packet;

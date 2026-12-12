@@ -97,21 +97,27 @@ def test_run_2_answers_under_configuration_3_post_hoc():
     assert found_by_ai == ["F1-v4", "F2-v4", "F3-v3", "F4-v4", "F5-v4"]
 
 
-def test_the_shipped_on_device_configuration_is_the_one_measured_on_the_sealed_tier():
+MEASURED = "376935e79072d5e7a5fb32177dd4bc332396f13c63bf7a4b4d8e5747609c3c72"
+# Since the sealed measurement, only rules.py changed: which sentence is cited when a hearing or
+# conference right is met (2026-12-12). No verification decision depends on it; the next test
+# reproduces the sealed analysis cell for cell under the shipped code.
+SHIPPED = "30e187230cebe33660b3b5408eeeb5594e8608e55e6caa36b4d581727977d1dc"
+
+
+def test_the_shipped_on_device_configuration_is_known():
     """Frozen before any on-device model saw a sealed notice, then measured once (2026-12-12).
-    Changing the on-device code, the verifier, the rules or the text reader makes a new
-    configuration that the sealed result no longer describes (docs/DECISIONS.md)."""
-    assert ondevice.configuration() == (
-        "376935e79072d5e7a5fb32177dd4bc332396f13c63bf7a4b4d8e5747609c3c72"
-    )
+    Any further change to the on-device code, the verifier, the rules or the text reader must be
+    recorded here and shown not to change the measured behaviour (docs/DECISIONS.md)."""
+    assert ondevice.configuration() == SHIPPED
 
 
 def test_the_pre_registered_sealed_run_is_preserved_and_meets_its_criterion():
     run = export("nano-check-3-sealed-2026-12-12.json")
     report = export("nano-check-3-sealed-2026-12-12.report.json")
-    assert report["verified_with"] == report["configuration"] == run["configuration"]
+    assert report["verified_with"] == report["configuration"] == run["configuration"] == MEASURED
     assert report["tiers"] == ["sealed"] and report["notices"] == 40
-    assert report == analyse(run)  # reproducible from the raw export
+    now = analyse(run)  # reproducible from the raw export under the shipped code, cell for cell
+    assert {**now, "verified_with": MEASURED} == report
     qa01 = [c for c in report["cells"] if c["check"] == "QA01"]
     mismatches = [c for c in qa01 if c["label"] == "case_mismatch"]
     # Decision rule: at least half found, and no case-mismatch finding on a clean QA01 cell.

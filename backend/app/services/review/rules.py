@@ -118,6 +118,15 @@ def can_prove_absence(t: PacketText) -> bool:
     return t.complete and t.readable and not t.ambiguous_selection
 
 
+def cited_offer(candidates: list[Sentence], offered: list[Sentence], subject: str) -> Sentence:
+    """The sentence to cite for an offered right: one that asks for or requests the right itself
+    ("You may ask for an agency conference") rather than one that only mentions it ("A conference
+    does not take away your right to a fair hearing"). It changes the citation, never the result.
+    """
+    direct = re.compile(rf"\b(?:ask|request)\b[^.]{{0,40}}?\b{subject}", re.I)
+    return next((s for s in candidates if direct.search(s.text)), offered[0])
+
+
 def unproven(check: str, t: PacketText, item: str) -> Outcome:
     """Explain why an absence cannot be shown. The status is always needs_review."""
     if not t.complete:
@@ -190,7 +199,9 @@ def check_p04(t, packet, clauses):
             tuple(d.span for d in denied[:3]),
         )
     if offered:
-        return passed("P04", "The packet offers a fair hearing.", offered[0].span)
+        candidates = [s for s in t.sentences if HEARING.search(s.text) and s not in denied]
+        cited = cited_offer(candidates, offered, "hearing")
+        return passed("P04", "The packet offers a fair hearing.", cited.span)
     if not can_prove_absence(t):
         return unproven("P04", t, "a fair hearing right")
     if mention:
@@ -211,7 +222,8 @@ def check_p05(t, packet, clauses):
     if refused:
         return review("P05", "The packet suggests a conference is not available.")
     if offered:
-        return passed("P05", "The packet offers an agency conference.", offered[0].span)
+        cited = cited_offer(mentions, offered, "conference")
+        return passed("P05", "The packet offers an agency conference.", cited.span)
     if not can_prove_absence(t):
         return unproven("P05", t, "an agency conference")
     if mentions or any(INFORMAL_REVIEW.search(s.text) for s in t.sentences):

@@ -1,97 +1,91 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, Bot, CircleAlert, FilePen, FileSearch, GitCompareArrows, LoaderCircle, PencilLine, Scale, ShieldCheck, UserCheck } from "lucide-react";
+import Link from "next/link";
+import { CircleAlert, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
-  auditNotice, compareEdited, compareNotices, customAudit, customCompare, getCatalog, getSuite, noticeBody,
-  type AiMode, type CaseEntry, type CatalogRun, type CatalogView, type Comparison, type OnDeviceReplies, type Suite,
+  auditNotice, compareNotices, customAudit, customCompare, getCatalog, getSuite, noticeBody,
+  type AiMode, type CatalogView, type OnDeviceReplies, type Suite,
 } from "@/lib/api/reviewer";
-import { changedLines, focusEvidence, NoticeViewer, sideLabels, type EvidenceTarget } from "./evidence";
-import { RevisionEditor, type EditDocument } from "./editor";
-import { ChecklistPanel, FindingsPanel, ReviewQueue, VerifierSummary, type ReviewNote, type ReviewRow, type RunSide } from "./findings";
-import { aiStatus, isPilotCheck, onDeviceStatus } from "./language";
-import { DeviceRunDetails, OnDeviceAi, type DeviceRun } from "./ondevice";
-import { Workbench, type WorkbenchInput } from "./workbench";
-import { SuiteMatrix } from "./suite";
+import { Checker, emptyInput, fromBody, toBody, type CheckInput } from "./checker";
+import { changedLines, sideLabels } from "./evidence";
+import { ExamplesView, type Pick } from "./examples";
+import type { DeviceRun } from "./ondevice";
+import { buildReport, verdict, type RunSide } from "./report";
+import { ResultsView, type Result } from "./results";
 
-type Request = {
-  mode: "compare" | "audit" | "custom"; caseId: string; baseline: string; candidate?: string;
-  pages?: string[][]; custom?: WorkbenchInput;
-};
-type Result = {
-  request: Request;
-  entry: CaseEntry;
-  note?: string;
-  edited?: boolean;
-  /** Present when AI judgments came from the visitor's device in this browser. */
-  device?: DeviceRun;
-  runs: RunSide[];
-  rows: ReviewRow[];
-  changed?: { original: Set<string>; revised: Set<string> };
-};
+type View = "check" | "examples" | "results";
+type Origin = { kind: "own" } | { kind: "example"; pick: Pick; title: string; note?: string };
+
+const REPO = "https://github.com/AnshPatel2007/noticeguard-slayhacks";
+// A sample with problems the fixed rules can find: the conference and the hearing deadline were cut.
+const SAMPLE = { caseId: "F1", version: "v7" };
 
 function failureMessage(error: unknown) {
-  if (error instanceof Error && error.name === "TimeoutError") return "The review service took too long to respond.";
-  if (error instanceof TypeError) return "The review service could not be reached.";
+  if (error instanceof Error && error.name === "TimeoutError") return "NoticeGuard's server took too long to respond.";
+  if (error instanceof TypeError) return "NoticeGuard's server could not be reached. Check your connection and try again.";
   if (error instanceof Error && (error.name === "ZodError" || error instanceof SyntaxError)) {
-    return "The review service returned an unexpected response.";
+    return "NoticeGuard's server returned an unexpected response.";
   }
   return error instanceof Error ? error.message : "The request could not be completed.";
 }
 
-const unresolved = new Set(["needs_review", "skipped", "validation_error"]);
-
-/** Short, stable key for a request, so edited text (up to 60,000 characters) never becomes a React key. */
-function requestKey(request: Request) {
-  const text = request.custom ? JSON.stringify(request.custom) : request.pages?.flat().join("\u0000") ?? "";
-  let hash = 5381;
-  for (let i = 0; i < text.length; i += 1) hash = ((hash << 5) + hash + text.charCodeAt(i)) | 0;
-  return JSON.stringify({ ...request, custom: undefined, pages: text ? `${text.length}:${hash}` : undefined });
-}
-
-function comparisonRows(response: Comparison) {
-  return response.differences.map(({ check, defect, status, baseline, candidate }) => ({
-    check, defect, status, original: baseline, revised: candidate,
-  }));
-}
-
-function auditRows(audit: CatalogRun) {
-  return audit.run.outcomes.flatMap(({ check, findings }) => findings.map((finding) => ({
-    check, defect: finding.defect, status: "finding" as const, original: [finding], revised: [],
-  })));
-}
-
-/** A visitor's own notice has no catalog entry; this gives the result view its context. */
-function customEntry(input: WorkbenchInput): CaseEntry {
-  return {
-    id: "custom", name: "Your notice", template: "Written in NoticeGuard", split: "custom",
-    decision: input.revision.facts.decision_basis, versions: [],
-  };
+function viewFromLocation(): View {
+  if (typeof window === "undefined") return "check";
+  return new URLSearchParams(window.location.search).get("view") === "examples" ? "examples" : "check";
 }
 
 export function ReviewerWorkspace() {
+  const [view, setView] = useState<View>("check");
+  const [input, setInput] = useState<CheckInput>(emptyInput);
+  const [result, setResult] = useState<Result | null>(null);
+  const [origin, setOrigin] = useState<Origin>({ kind: "own" });
+  const [busy, setBusy] = useState(false);
+  const [slow, setSlow] = useState(false);
+  const [runError, setRunError] = useState("");
+  const [retry, setRetry] = useState<(() => void) | null>(null);
+  const [announcement, setAnnouncement] = useState("");
   const [catalog, setCatalog] = useState<CatalogView | null>(null);
   const [catalogError, setCatalogError] = useState("");
   const [attempt, setAttempt] = useState(0);
   const [ai, setAi] = useState(true);
-  const [active, setActive] = useState<string | null>(null);
-  const [view, setView] = useState<"examples" | "suite" | "custom">("examples");
   const [suite, setSuite] = useState<Suite | null>(null);
-  const [custom, setCustom] = useState<Request>({ mode: "compare", caseId: "", baseline: "", candidate: "" });
-  const [busy, setBusy] = useState(false);
-  const [runError, setRunError] = useState("");
-  const [result, setResult] = useState<Result | null>(null);
-  const [lastRequest, setLastRequest] = useState<Request | null>(null);
-  const [target, setTarget] = useState<EvidenceTarget | null>(null);
-  const evidenceControl = useRef<HTMLElement | null>(null);
-  const resultsHeading = useRef<HTMLHeadingElement | null>(null);
-  const focusResults = useRef(false);
-  const [notes, setNotes] = useState<Record<string, Record<number, ReviewNote>>>({});
-  const [edits, setEdits] = useState<{ source: EditDocument[]; documents: EditDocument[] } | null>(null);
-  const editorHeading = useRef<HTMLElement | null>(null);
-  const waiting = busy || (!catalog && !catalogError);
-  const [slow, setSlow] = useState(false);
+  const [active, setActive] = useState<string | null>(null);
+  const heading = useRef<HTMLHeadingElement | null>(null);
+  const errorBox = useRef<HTMLDivElement | null>(null);
+  const moveFocus = useRef(false);
+  const hasResult = useRef(false);
+  useEffect(() => { hasResult.current = !!result; }, [result]);
+  const waiting = busy || (view === "examples" && !catalog && !catalogError);
+
+  // The page opens on the view in its address; Back and Forward move between views.
+  useEffect(() => {
+    const initial = viewFromLocation();
+    window.history.replaceState({ ngView: initial }, "");
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the address is only known in the browser
+    setView(initial);
+    function onPop(event: PopStateEvent) {
+      const next = (event.state?.ngView as View | undefined) ?? viewFromLocation();
+      moveFocus.current = true;
+      setView(next === "results" && !hasResult.current ? "check" : next);
+    }
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
+  useEffect(() => {
+    if (moveFocus.current) {
+      moveFocus.current = false;
+      heading.current?.focus();
+      window.scrollTo({ top: 0 });
+    }
+  }, [view, result]);
+
+  // A failure is shown where the reader is looking, not only at the top of the page.
+  useEffect(() => {
+    if (runError) errorBox.current?.scrollIntoView({ block: "center" });
+  }, [runError]);
 
   // After a few seconds of waiting, say why: the free hosting may be waking up.
   useEffect(() => {
@@ -102,386 +96,218 @@ export function ReviewerWorkspace() {
 
   useEffect(() => {
     const controller = new AbortController();
-    getCatalog(controller.signal).then((view) => {
-      if (!controller.signal.aborted) setCatalog(view);
+    getCatalog(controller.signal).then((next) => {
+      if (!controller.signal.aborted) setCatalog(next);
     }).catch((error: unknown) => {
       if (!controller.signal.aborted) setCatalogError(failureMessage(error));
     });
     return () => controller.abort();
   }, [attempt]);
 
-  useEffect(() => {
-    if (target) focusEvidence(target);
-  }, [target]);
-
-  useEffect(() => {
-    if (result && focusResults.current) {
-      focusResults.current = false;
-      resultsHeading.current?.focus();
+  function navigate(next: View) {
+    if (next !== view) {
+      window.history.pushState({ ngView: next }, "", next === "examples" ? "/?view=examples" : next === "check" ? "/" : window.location.pathname + window.location.search);
     }
-  }, [result]);
-
-  const cases = catalog?.cases ?? [];
-  const customCase = cases.find((entry) => entry.id === custom.caseId);
-  const customReady = !!(custom.caseId && custom.baseline
-    && (custom.mode === "audit" || (custom.candidate && custom.candidate !== custom.baseline)));
-
-  function jump(next: EvidenceTarget) {
-    evidenceControl.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-    setTarget(next);
-  }
-
-  function returnToEvidence() {
-    const control = evidenceControl.current;
-    (control?.isConnected ? control : document.getElementById("findings-title"))?.focus();
-  }
-
-  async function run(request: Request, aiMode: AiMode = ai ? "recorded" : "off", moveFocus = true) {
-    const entry = request.custom ? customEntry(request.custom) : cases.find((item) => item.id === request.caseId);
-    if (!entry || busy) return;
-    setBusy(true);
+    moveFocus.current = true;
     setRunError("");
-    setTarget(null);
-    setLastRequest(request);
-    focusResults.current = moveFocus;
-    const label = (id: string) => entry.versions.find((v) => v.id === id)?.label ?? id;
-    const note = (id: string) => entry.versions.find((v) => v.id === id)?.note ?? "";
-    try {
-      if (request.custom) {
-        const { original, revision } = request.custom;
-        if (original) {
-          const response = await customCompare(original, revision);
-          setResult({
-            request, entry, edited: true, rows: comparisonRows(response),
-            runs: [
-              { side: "original", audit: response.baseline, label: sideLabels.original, version: "Your original" },
-              { side: "revised", audit: response.candidate, label: sideLabels.revised, version: "Your revision" },
-            ],
-            changed: changedLines(response.baseline, response.candidate),
-          });
-        } else {
-          const audit = await customAudit(revision);
-          setResult({ request, entry, edited: true, rows: auditRows(audit),
-            runs: [{ side: "original", audit, label: "Notice", version: "Your notice" }] });
-        }
-      } else if (request.mode === "compare" && request.candidate) {
-        const pair = [{ case_id: entry.id, version_id: request.baseline }, { case_id: entry.id, version_id: request.candidate }] as const;
-        const response = request.pages
-          ? await compareEdited(pair[0], pair[1], request.pages, aiMode)
-          : await compareNotices(pair[0], pair[1], aiMode);
-        setResult({
-          request, entry, edited: response.edited, note: response.edited ? undefined : note(request.candidate),
-          runs: [
-            { side: "original", audit: response.baseline, label: sideLabels.original, version: label(request.baseline) },
-            { side: "revised", audit: response.candidate, label: sideLabels.revised,
-              version: response.edited ? `Your edit of ${label(request.candidate)}` : label(request.candidate) },
-          ],
-          rows: comparisonRows(response),
-          changed: changedLines(response.baseline, response.candidate),
-        });
-      } else {
-        const audit = await auditNotice({ case_id: entry.id, version_id: request.baseline }, aiMode);
-        setResult({
-          request, entry,
-          runs: [{ side: "original", audit, label: "Notice", version: label(request.baseline) }],
-          rows: auditRows(audit),
-        });
-      }
-    } catch (error) {
-      setResult(null);
-      setRunError(failureMessage(error));
-    } finally {
-      setBusy(false);
-    }
+    setView(next);
   }
 
-  async function loadSuite(caseId: string, aiMode: AiMode = ai ? "recorded" : "off") {
+  function show(next: Result, from: Origin) {
+    setResult(next);
+    setOrigin(from);
+    const report = buildReport(next.runs);
+    setAnnouncement(`Check complete. ${verdict(report)}. ${report.review.length} to check yourself, ${report.met.length} look good.`);
+    navigate("results");
+  }
+
+  async function guarded(task: () => Promise<void>) {
     if (busy) return;
     setBusy(true);
     setRunError("");
-    setResult(null);
+    setRetry(() => () => void guarded(task));
     try {
-      setSuite(await getSuite(caseId, aiMode));
+      await task();
     } catch (error) {
-      setSuite(null);
       setRunError(failureMessage(error));
     } finally {
       setBusy(false);
     }
   }
 
-  function startEditing() {
-    const revised = result?.runs[1];
-    if (!revised || result?.edited) return;
-    const documents = revised.audit.run.packet.artifacts.map((a) => ({ role: a.role, pages: a.pages.map((page) => page ?? "") }));
-    setEdits({ source: documents, documents });
-    requestAnimationFrame(() => editorHeading.current?.scrollIntoView({ block: "start" }));
+  function checkOwn(next: CheckInput = input) {
+    void guarded(async () => {
+      const current = toBody(next.current, next);
+      const name = next.current.notice.file ?? "Your notice";
+      if (next.earlier) {
+        const response = await customCompare(toBody(next.earlier, next), current);
+        show({
+          kind: "own", title: name, changed: changedLines(response.baseline, response.candidate),
+          runs: [
+            { side: "original", audit: response.baseline, label: sideLabels.original, version: next.earlier.notice.file ?? "Earlier version" },
+            { side: "revised", audit: response.candidate, label: sideLabels.revised, version: next.current.notice.file ?? "This version" },
+          ],
+        }, { kind: "own" });
+      } else {
+        const audit = await customAudit(current);
+        show({ kind: "own", title: name, runs: [{ side: "revised", audit, label: sideLabels.revised, version: name }] }, { kind: "own" });
+      }
+    });
   }
 
-  function recheck() {
-    if (!result || !edits) return;
-    void run({ ...result.request, pages: edits.documents.map((d) => d.pages) }, ai ? "recorded" : "off", false);
+  function openExample(pick: Pick, meta: { title: string; note?: string }, mode: AiMode = ai ? "recorded" : "off") {
+    const entry = catalog?.cases.find((c) => c.id === pick.caseId);
+    if (!entry) return;
+    const label = (id: string) => entry.versions.find((v) => v.id === id)?.label ?? id;
+    void guarded(async () => {
+      if (pick.mode === "compare") {
+        const pair = [{ case_id: entry.id, version_id: pick.baseline }, { case_id: entry.id, version_id: pick.candidate }] as const;
+        const response = await compareNotices(pair[0], pair[1], mode);
+        show({
+          kind: "example", title: meta.title, note: meta.note,
+          subtitle: `${entry.name} · ${label(pick.baseline)} compared with ${label(pick.candidate)}`,
+          changed: changedLines(response.baseline, response.candidate),
+          runs: [
+            { side: "original", audit: response.baseline, label: sideLabels.original, version: label(pick.baseline) },
+            { side: "revised", audit: response.candidate, label: sideLabels.revised, version: label(pick.candidate) },
+          ],
+        }, { kind: "example", pick, ...meta });
+      } else {
+        const audit = await auditNotice({ case_id: entry.id, version_id: pick.baseline }, mode);
+        show({
+          kind: "example", title: meta.title, subtitle: `${entry.name} · ${label(pick.baseline)}`,
+          runs: [{ side: "revised", audit, label: sideLabels.revised, version: label(pick.baseline) }],
+        }, { kind: "example", pick, ...meta });
+      }
+    });
   }
 
-  function discardEdits() {
-    if (!result) return;
-    setEdits(null);
-    void run({ ...result.request, pages: undefined });
+  function loadSuite(caseId: string, mode: AiMode = ai ? "recorded" : "off") {
+    void guarded(async () => { setSuite(await getSuite(caseId, mode)); });
   }
 
-  /** Verify on-device AI replies for the result on screen and show the combined result. */
+  function toggleAi(next: boolean) {
+    setAi(next);
+    if (suite) loadSuite(suite.family.id, next ? "recorded" : "off");
+  }
+
+  /** Verify answers from Chrome's built-in AI and show the result with them. */
   async function verifyOnDevice(replies: OnDeviceReplies, device: DeviceRun) {
     if (!result) return;
     const current = result;
     const notices = current.runs.map((r) => noticeBody(r.audit));
-    // The "Run" button unmounts once AI results arrive; keep focus in the results.
-    focusResults.current = true;
+    moveFocus.current = true;
     if (notices.length === 2) {
       const response = await customCompare(notices[0], notices[1], replies);
-      setResult({
-        ...current, device, rows: comparisonRows(response),
-        runs: [{ ...current.runs[0], audit: response.baseline }, { ...current.runs[1], audit: response.candidate }],
-      });
+      setResult({ ...current, device, runs: [{ ...current.runs[0], audit: response.baseline }, { ...current.runs[1], audit: response.candidate }] });
     } else {
       const audit = await customAudit(notices[0], replies);
-      setResult({ ...current, device, rows: auditRows(audit), runs: [{ ...current.runs[0], audit }] });
+      setResult({ ...current, device, runs: [{ ...current.runs[0], audit }] });
     }
+    setAnnouncement("The AI's answer was checked. The result is updated.");
   }
 
-  async function loadExample(caseId: string) {
-    const entry = cases.find((item) => item.id === caseId);
-    if (!entry?.versions[0]) return null;
-    return noticeBody(await auditNotice({ case_id: caseId, version_id: entry.versions[0].id }, "off"));
+  function loadSample() {
+    void guarded(async () => {
+      // The examples may still be loading when the button is pressed.
+      const cases = (catalog ?? await getCatalog()).cases;
+      const entry = cases.find((c) => c.id === SAMPLE.caseId) ?? cases[0];
+      const version = entry?.versions.find((v) => v.id === SAMPLE.version) ?? entry?.versions.at(-1);
+      if (!entry || !version) throw new Error("The sample notice is not available right now.");
+      const body = noticeBody(await auditNotice({ case_id: entry.id, version_id: version.id }, "off"));
+      setInput({ current: fromBody(body), earlier: null, reason: body.facts.decision_basis, complete: body.complete_inventory !== false });
+      setAnnouncement(`Sample notice from ${entry.name} filled in. Select Check notice to see the result.`);
+      // On a phone the sample button sits below the form: bring the reader back to it.
+      requestAnimationFrame(() => {
+        const check = document.querySelector<HTMLButtonElement>(".check-actions button[type=submit]");
+        check?.scrollIntoView({ block: "center" });
+        check?.focus();
+      });
+    });
   }
 
-  function toggleAi(next: boolean) {
-    if (busy) return;
-    setAi(next);
-    if (view === "suite" && suite) void loadSuite(suite.family.id, next ? "recorded" : "off");
-    else if (result && !result.request.custom) void run(result.request, next ? "recorded" : "off", false);
+  /** Open an example's notices in the checker, to change them and check again. */
+  function editExample(runs: RunSide[]) {
+    const bodies = runs.map((r) => noticeBody(r.audit));
+    const current = bodies[bodies.length - 1];
+    setInput({
+      current: fromBody(current), earlier: bodies.length === 2 ? fromBody(bodies[0]) : null,
+      reason: current.facts.decision_basis, complete: current.complete_inventory !== false,
+    });
+    setAnnouncement("The example is filled in below. Change it, then check it again.");
+    navigate("check");
   }
 
-  const compare = result?.runs.length === 2;
-  const semanticNow = result?.runs[result.runs.length - 1].audit.semantic;
-  const rulesOnly = !!result?.runs.every((r) => r.audit.semantic.provider === "mock");
-  const counts = result?.rows.reduce<Record<string, number>>((total, { status }) => {
-    total[status] = (total[status] ?? 0) + 1;
-    return total;
-  }, {}) ?? {};
-  const needsPerson = result ? new Set(result.runs.flatMap((r) => r.audit.run.outcomes
-    .filter((row) => isPilotCheck(row.check) && unresolved.has(row.status)).map((row) => row.check))).size : 0;
-  // Verified problems in the revision whose check the original could not settle: real, maybe not new.
-  const unsettled = result?.rows.filter((row) => row.status === "unassessed" && row.revised.length > 0).length ?? 0;
-  const alsoInRevision = unsettled ? ` (and ${unsettled} more in the revision; the original's check needs a person)` : "";
-  const resultKey = result ? JSON.stringify([requestKey(result.request), result.runs.map((r) => r.audit.run.configuration_hash)]) : "";
-  const announcement = busy ? "Running NoticeGuard…" : result ? compare
-    ? `Comparison complete. ${counts.introduced ?? 0} new problems${alsoInRevision}, ${counts.resolved ?? 0} fixed, ${needsPerson} checks need a person.`
-    : `Check complete. ${result.rows.length} problems found, ${needsPerson} checks need a person.` : "";
+  const headingRef = (node: HTMLHeadingElement | null) => { heading.current = node; };
 
   return <>
-    <a href="#workspace" className="skip-link">Skip to workspace</a>
+    <a href="#workspace" className="skip-link">Skip to main content</a>
     <header className="app-header">
       <div className="app-header-inner">
-        <div className="identity">
-          <div className="brand-icon"><ShieldCheck size={22} aria-hidden="true" /></div>
+        <Link className="identity" href="/" onClick={(event) => { event.preventDefault(); navigate("check"); }}>
+          <span className="brand-icon"><ShieldCheck size={20} aria-hidden="true" /></span>
           <span>NoticeGuard</span>
-        </div>
-        <span className="environment"><span aria-hidden="true" /> Synthetic data only · advisory, never decides eligibility</span>
+        </Link>
+        <nav aria-label="Main">
+          <ul className="app-nav">
+            <li><Link href="/" aria-current={view === "check" ? "page" : undefined}
+              onClick={(event) => { event.preventDefault(); navigate("check"); }}>Check a notice</Link></li>
+            <li><Link href="/?view=examples" aria-current={view === "examples" ? "page" : undefined}
+              onClick={(event) => { event.preventDefault(); navigate("examples"); }}>Examples</Link></li>
+          </ul>
+        </nav>
       </div>
     </header>
 
     <main id="workspace" className="workspace" tabIndex={-1}>
-      <section className="hero" aria-labelledby="hero-title">
-        <p className="eyebrow">Regression testing for benefit denial notices · New York SNAP pilot</p>
-        <h1 id="hero-title">See what a notice revision breaks before it reaches families.</h1>
-        <p className="hero-lede">
-          A denial notice must tell people why they were denied and how to appeal. When an agency revises a notice
-          template, that information can quietly disappear or stop matching the decision. NoticeGuard tests each
-          revision against the case decision behind it, then shows what changed, with the exact text and regulation
-          for every finding.
-        </p>
-        <ol className="how-it-works">
-          <li><Scale size={18} aria-hidden="true" /><span><strong>Rules</strong> check required content: hearing and conference rights, the 90-day deadline, the office phone.</span></li>
-          <li><Bot size={18} aria-hidden="true" /><span><strong>AI</strong> judges meaning that rules can&apos;t: vague reasons, reasons that don&apos;t match the case, statements that contradict each other.</span></li>
-          <li><UserCheck size={18} aria-hidden="true" /><span><strong>Verification</strong> checks every AI citation against the exact text. Anything uncertain goes to a person.</span></li>
-        </ol>
-      </section>
-
-      <section className="review-panel scenario-panel" aria-labelledby="scenarios-title">
-        <div className="scenario-heading">
-          <div>
-            <h2 id="scenarios-title">{{ examples: "Try a template revision", suite: "Test a whole template", custom: "Check your own notice" }[view]}</h2>
-            <p>{{
-              examples: "Each example compares two versions of one notice for the same denial. The notices were written by an independent author, not by the people who built the checks.",
-              suite: "Run every revision of a template at once, like a test suite. See which revisions broke which requirement.",
-              custom: "Write a notice, or start from an example and change it. Compare two versions or check one.",
-            }[view]}</p>
-            <div className="mode-switch view-switch" role="group" aria-label="View">
-              <Button variant="ghost" aria-pressed={view === "examples"} disabled={busy} onClick={() => { setView("examples"); if (result?.request.custom) setResult(null); }}>
-                <GitCompareArrows size={16} aria-hidden="true" /> Example revisions
-              </Button>
-              <Button variant="ghost" aria-pressed={view === "suite"} disabled={busy} onClick={() => { setView("suite"); setResult(null); setEdits(null); }}>
-                <FileSearch size={16} aria-hidden="true" /> Test a whole template
-              </Button>
-              <Button variant="ghost" aria-pressed={view === "custom"} disabled={busy} onClick={() => { setView("custom"); setResult(null); setEdits(null); }}>
-                <FilePen size={16} aria-hidden="true" /> Check your own notice
-              </Button>
-            </div>
-          </div>
-          {view !== "custom" && <label className="ai-switch">
-            <input type="checkbox" role="switch" checked={ai} aria-disabled={busy} onChange={(event) => toggleAi(event.target.checked)} />
-            <span className="ai-switch-track" aria-hidden="true"><span /></span>
-            <span><strong>AI review {ai ? "on" : "off"}</strong><small>Recorded Gemini judgments, re-verified on every run</small></span>
-          </label>}
-        </div>
-        {catalogError ? <div className="workspace-error">
-          <div role="alert"><CircleAlert size={19} aria-hidden="true" /><div><strong>Examples unavailable</strong><p>{catalogError}</p></div></div>
-          <Button variant="outline" onClick={() => { setCatalogError(""); setAttempt(attempt + 1); }}>Retry</Button>
-        </div> : !catalog ? <p className="panel-empty" role="status">Loading examples…{slow && <> The review service runs on free hosting that sleeps when idle; waking it takes up to a minute.</>}</p> : view === "custom" ? <Workbench
-          cases={cases} busy={busy} load={loadExample}
-          run={(input) => { setActive(null); setEdits(null); void run({ mode: "custom", caseId: "custom", baseline: "", custom: input }); }} />
-        : view === "suite" ? <ul className="scenario-grid">
-          {cases.map((entry) => <li key={entry.id}>
-            <button type="button" className="scenario-card" aria-pressed={suite?.family.id === entry.id} disabled={busy}
-              onClick={() => void loadSuite(entry.id)}>
-              <span className="scenario-meta">{entry.versions.length} versions</span>
-              <span className="scenario-title">{entry.name}</span>
-              <span className="scenario-question">{entry.template}. Case record: {entry.decision}</span>
-              <span className="scenario-run">{busy && suite?.family.id !== entry.id ? "Run test suite" : "Run test suite"} <ArrowRight size={14} aria-hidden="true" /></span>
-            </button>
-          </li>)}
-        </ul> : <ul className="scenario-grid">
-          {catalog.scenarios.map((scenario) => {
-            const entry = cases.find((c) => c.id === scenario.case_id);
-            return <li key={scenario.id}>
-              <button type="button" className="scenario-card" aria-pressed={active === scenario.id} disabled={busy}
-                onClick={() => {
-                  setActive(scenario.id);
-                  setEdits(null);
-                  void run({ mode: "compare", caseId: scenario.case_id, baseline: scenario.baseline, candidate: scenario.candidate });
-                }}>
-                <span className="scenario-meta">{entry?.name} · {entry?.template}</span>
-                <span className="scenario-title">{scenario.title}</span>
-                <span className="scenario-question">{scenario.question}</span>
-                <span className="scenario-run">{busy && active === scenario.id ? "Running…" : "Run comparison"} <ArrowRight size={14} aria-hidden="true" /></span>
-              </button>
-            </li>;
-          })}
-        </ul>}
-
-        {catalog && view === "examples" && <details className="custom-picker">
-          <summary>Choose any versions</summary>
-          <div className="mode-switch" role="group" aria-label="Review mode">
-            <Button variant="ghost" aria-pressed={custom.mode === "compare"} disabled={busy} onClick={() => setCustom({ ...custom, mode: "compare" })}>
-              <GitCompareArrows size={16} aria-hidden="true" /> Compare two versions
-            </Button>
-            <Button variant="ghost" aria-pressed={custom.mode === "audit"} disabled={busy} onClick={() => setCustom({ ...custom, mode: "audit" })}>
-              <FileSearch size={16} aria-hidden="true" /> Check one version
-            </Button>
-          </div>
-          <form className={`selection-form ${custom.mode === "compare" ? "compare-form" : ""}`} onSubmit={(event) => {
-            event.preventDefault();
-            if (customReady) { setActive(null); setEdits(null); void run(custom); }
-          }}>
-            <label>Notice template
-              <select value={custom.caseId} disabled={busy} onChange={(event) => setCustom({ ...custom, caseId: event.target.value, baseline: "", candidate: "" })}>
-                <option value="">Select a template</option>
-                {cases.map((entry) => <option key={entry.id} value={entry.id}>{entry.name}: {entry.template}</option>)}
-              </select>
-            </label>
-            <label>{custom.mode === "compare" ? "Original version" : "Version"}
-              <select value={custom.baseline} disabled={busy || !customCase} onChange={(event) => setCustom({ ...custom, baseline: event.target.value })}>
-                <option value="">Select a version</option>
-                {customCase?.versions.map((v) => <option key={v.id} value={v.id}>{v.label}</option>)}
-              </select>
-            </label>
-            {custom.mode === "compare" && <label>Revision
-              <select value={custom.candidate} disabled={busy || !customCase} onChange={(event) => setCustom({ ...custom, candidate: event.target.value })}>
-                <option value="">Select a version</option>
-                {customCase?.versions.map((v) => <option key={v.id} value={v.id}>{v.label}</option>)}
-              </select>
-            </label>}
-            <Button type="submit" disabled={!customReady} aria-disabled={busy} className="run-button">
-              {busy && <LoaderCircle className="animate-spin motion-reduce:animate-none" aria-hidden="true" />}
-              {custom.mode === "compare" ? "Run comparison" : "Run check"}
-            </Button>
-          </form>
-          {custom.mode === "compare" && !!custom.baseline && custom.baseline === custom.candidate &&
-            <p className="form-hint" role="status">Choose a different revision.</p>}
-          {customCase && <p className="form-hint-neutral">Case record: {customCase.decision}.</p>}
-        </details>}
-      </section>
-
-      <p className="sr-only" role="status">{announcement}</p>
-      {busy && slow && <p className="waking-note" role="status">Still working. The review service runs on free hosting that sleeps when idle; waking it takes up to a minute.</p>}
-      {view === "suite" && suite && !result && <SuiteMatrix suite={suite} open={(version) => {
-        setEdits(null);
-        void run({ mode: "compare", caseId: suite.family.id, baseline: suite.rows[0].version.id, candidate: version });
-      }} />}
-      {view === "suite" && result && <Button variant="outline" className="back-to-suite" onClick={() => { setResult(null); setEdits(null); }}>Back to the test suite</Button>}
-      {runError && <div className="workspace-error">
-        <div role="alert"><CircleAlert size={19} aria-hidden="true" /><div><strong>NoticeGuard could not run</strong><p>{runError}</p></div></div>
-        {lastRequest && <Button variant="outline" onClick={() => void run(lastRequest)}>Try again</Button>}
+      <p className="sr-only" role="status">{busy ? "Checking…" : announcement}</p>
+      {busy && slow && <p className="waking-note" role="status">Still working. NoticeGuard&apos;s server sleeps when idle; waking
+        it can take up to a minute the first time.</p>}
+      {runError && <div ref={errorBox} className="workspace-error">
+        <div role="alert"><CircleAlert size={19} aria-hidden="true" /><div><strong>NoticeGuard could not finish</strong><p>{runError}</p></div></div>
+        {retry && <Button variant="outline" onClick={retry}>Try again</Button>}
       </div>}
 
-      {result && edits && <div ref={(node) => { editorHeading.current = node; }} className="edit-anchor">
-        <RevisionEditor documents={edits.documents} source={edits.source} busy={busy}
-          onChange={(documents) => setEdits({ ...edits, documents })} onRecheck={recheck} onDiscard={discardEdits} />
-      </div>}
+      {view === "check" && <Checker input={input} onChange={setInput} onCheck={() => checkOwn()} busy={busy}
+        onSample={loadSample} onExamples={() => navigate("examples")} headingRef={headingRef} />}
 
-      {result && <div key={resultKey} className={`review-results ${busy ? "is-stale" : ""}`} aria-busy={busy}>
-        <section className="result-context" aria-labelledby="result-title">
-          <p className="eyebrow">{result.entry.name} · {result.entry.template}</p>
-          <h2 id="result-title" ref={resultsHeading} tabIndex={-1}>
-            {compare ? <>{result.runs[0].version} <ArrowRight size={18} aria-label="to" /> {result.runs[1].version}</> : result.runs[0].version}
-          </h2>
-          {result.note && <p className="edit-note"><strong>What the editor changed:</strong> {result.note}</p>}
-          {result.edited && <p className="edit-note"><strong>{result.request.custom ? "Your notice." : "Your edit."}</strong> {rulesOnly
-            ? "Checked by rules only." : "Checked by rules, then AI on your device, with every AI judgment verified."} Your text was not sent to an AI service.</p>}
-          <p><strong>Case record:</strong> {result.entry.decision.replace(/\.$/, "")}.</p>
-          <p className="ai-line"><Bot size={14} aria-hidden="true" /> {semanticNow?.provider === "on_device"
-            ? onDeviceStatus[semanticNow.status] : aiStatus[semanticNow?.status ?? "mock"]}</p>
-          <VerifierSummary runs={result.runs} />
-          {result.device && <DeviceRunDetails run={result.device} labels={result.runs.map((r) => r.label)} />}
-          {result.edited && rulesOnly && <OnDeviceAi key={resultKey} notices={result.runs.map((r) => noticeBody(r.audit))} verify={verifyOnDevice} />}
-        </section>
+      {view === "examples" && <ExamplesView catalog={catalog} catalogError={catalogError} slow={slow} busy={busy}
+        retry={() => { setCatalogError(""); setAttempt(attempt + 1); }}
+        ai={ai} onAi={toggleAi} suite={suite} onSuite={(id) => loadSuite(id)} active={active}
+        onSuiteVersion={(version) => {
+          if (!suite) return;
+          const label = suite.rows.find((r) => r.version.id === version)?.version;
+          setActive(null);
+          openExample({ mode: "compare", caseId: suite.family.id, baseline: suite.rows[0].version.id, candidate: version },
+            { title: `${suite.family.name}: ${label?.label ?? version}`, note: label?.note });
+        }}
+        onScenario={(scenario) => {
+          setActive(scenario.id);
+          const entry = catalog?.cases.find((c) => c.id === scenario.case_id);
+          openExample({ mode: "compare", caseId: scenario.case_id, baseline: scenario.baseline, candidate: scenario.candidate },
+            { title: scenario.title, note: entry?.versions.find((v) => v.id === scenario.candidate)?.note });
+        }}
+        onPick={(pick) => {
+          setActive(null);
+          const entry = catalog?.cases.find((c) => c.id === pick.caseId);
+          const label = (id: string) => entry?.versions.find((v) => v.id === id)?.label ?? id;
+          openExample(pick, { title: pick.mode === "compare" ? `${label(pick.baseline)} compared with ${label(pick.candidate)}` : label(pick.baseline) });
+        }}
+        headingRef={headingRef} />}
 
-        <section className="result-summary" aria-label="Summary">
-          {compare ? <>
-            <div className="summary-introduced"><strong>{counts.introduced ?? 0}</strong><span>new problem{counts.introduced === 1 ? "" : "s"}</span>
-              {unsettled > 0 && <small>+{unsettled} in the revision; original unsettled</small>}</div>
-            <div className="summary-resolved"><strong>{counts.resolved ?? 0}</strong><span>fixed</span></div>
-            <div className="summary-persistent"><strong>{counts.persistent ?? 0}</strong><span>in both versions</span></div>
-          </> : <div className="summary-introduced"><strong>{result.rows.length}</strong><span>problem{result.rows.length === 1 ? "" : "s"} found</span></div>}
-          <div className="summary-review"><strong>{needsPerson}</strong><span>need{needsPerson === 1 ? "s" : ""} a person</span></div>
-        </section>
-
-        <div className="inspection-grid">
-          <div className="inspection-side">
-            <FindingsPanel rows={result.rows} runs={result.runs} jump={jump} notes={notes[resultKey] ?? {}}
-              save={(index, note) => setNotes((current) => ({ ...current, [resultKey]: { ...current[resultKey], [index]: note } }))} />
-            <ReviewQueue runs={result.runs} />
-          </div>
-          <section className="notice-workspace" aria-labelledby="notices-title">
-            <header className="notice-workspace-heading">
-              <div><h2 id="notices-title">Notice text</h2><p>{compare ? "Removed and added lines are marked. Evidence buttons highlight the exact passage." : "Evidence buttons highlight the exact passage."}</p></div>
-              {compare && !edits && !result.request.custom && <Button variant="outline" onClick={startEditing} disabled={busy}>
-                <PencilLine size={15} aria-hidden="true" /> Edit the revision
-              </Button>}
-            </header>
-            <div className={`notice-grid ${compare ? "two-versions" : ""}`}>
-              {result.runs.map((run) => <NoticeViewer key={run.side} audit={run.audit} side={run.side} label={run.label}
-                versionLabel={run.version} target={target} changed={result.changed?.[run.side]} returnToEvidence={returnToEvidence} />)}
-            </div>
-          </section>
-        </div>
-        <ChecklistPanel runs={result.runs} jump={jump} />
-      </div>}
+      {view === "results" && result && <ResultsView result={result} busy={busy} headingRef={headingRef}
+        backLabel={origin.kind === "own" ? "Back to your notice" : "Back to the examples"}
+        onBack={() => window.history.back()}
+        onEdit={origin.kind === "own" ? () => navigate("check") : () => editExample(result.runs)}
+        editLabel={origin.kind === "own" ? "Edit and check again" : "Change this example yourself"}
+        onNew={origin.kind === "own" ? () => { setInput(emptyInput()); navigate("check"); } : undefined}
+        verifyOnDevice={origin.kind === "own" ? verifyOnDevice : undefined} />}
 
       <footer className="workspace-footer">
-        <p>NoticeGuard is a hackathon prototype. Every notice and case record here is synthetic. Findings are advisory: a person makes every decision, and NoticeGuard never decides eligibility.</p>
-        <p><a href="https://github.com/AnshPatel2007/noticeguard-slayhacks#evaluation-what-the-evidence-does-and-does-not-show">How
-          it was evaluated, and its limits</a> · <a href="https://github.com/AnshPatel2007/noticeguard-slayhacks">Source code (MIT)</a></p>
+        <p>NoticeGuard is a prototype for New York SNAP application denials, built for SLAY HACKS 2026. It is advisory: a
+          person makes every decision, and it never decides eligibility. Use templates or sample notices only.</p>
+        <p><a href={`${REPO}#evaluation-what-the-evidence-does-and-does-not-show`}>How it was tested, and its limits</a> ·{" "}
+          <a href={REPO}>Source code (MIT)</a></p>
       </footer>
     </main>
   </>;

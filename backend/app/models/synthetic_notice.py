@@ -14,7 +14,9 @@ class InputRecord(BaseModel):
 class CaseFacts(InputRecord):
     scope: ScopeFacts
     intended_action: Literal["deny", "approve"]
-    decision_basis: Annotated[str, Field(min_length=1)]
+    # The reason on file for the decision. A visitor may leave it out; the case-record check is
+    # then left unchecked rather than compared with nothing.
+    decision_basis: str
     budget_based: StrictBool | None
 
 

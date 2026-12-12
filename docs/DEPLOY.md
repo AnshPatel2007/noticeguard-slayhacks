@@ -41,12 +41,15 @@ These were checked against the official docs on 2026-12-11.
 3. **Connect them.** In Render, set `ALLOWED_ORIGINS=https://<vercel-production-url>`, the exact origin with no trailing slash, then redeploy.
    - Preview deployments use other origins, so they will be refused unless added.
 4. **Smoke test** in a private window, using the production URL:
-   - The examples load. After a cold start, expect a short "waking" note first.
-   - Run "The hearing deadline is updated".
-   - Test a whole template.
-   - Edit a revision, change "90 days" to "60 days", and recheck.
-   - Check your own notice: start from an example and compare.
-   - On-device check: in desktop Chrome 148 or later, with the model already downloaded, check your own notice after replacing the reason with an income reason, then click **Check the reason on this device**. It should report that the stated reason does not match the case record. This also confirms that Chrome allows the on-device model on the deployed origin, which local testing could not show. In other browsers the panel says the browser cannot run it.
+   - Upload `frontend/e2e/fixtures/notice.pdf` and select **Check notice**: one problem to fix, the hearing deadline. After a cold start, expect a short "waking" note first.
+   - **Print or save as PDF** shows the report without the controls.
+   - **Examples**: the examples load. Open "The hearing deadline is updated", then **Run every version** for one county.
+   - **Change this example yourself**: edit "90 days" to "60 days", then **Compare versions**.
+   - **On-device check:** use desktop Chrome 148 or later with the model already downloaded.
+     - Select **Fill in a sample notice** and replace its reason with an income reason, then **Check notice**.
+     - Under "Does the reason match the case file?", select **Compare them with AI on this computer**. It should report that the reason does not match the case file.
+     - This also confirms that Chrome allows the on-device model on the deployed origin, which local testing could not show.
+     - In other browsers no button appears.
 5. **Link it.** Put the production URL at the top of the README (`**Live demo:** <url>`) and in the Devpost submission.
 
 `autoDeploy` is off, so deployments happen only when started deliberately.

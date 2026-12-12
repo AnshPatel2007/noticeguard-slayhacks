@@ -10,10 +10,12 @@ from app.api.diagnostics import router as diagnostics_router
 from app.api.review import router
 
 MAX_BODY_BYTES = 512_000
+# Uploaded documents (PDF or Word) may be larger than a JSON request; they are read in memory only.
+PATH_LIMITS = {"/custom/extract": 5_000_000}
 
 
 class BodyLimit:
-    """Reject request bodies over MAX_BODY_BYTES before they are buffered in memory.
+    """Reject request bodies over the limit for their path before they are buffered in memory.
 
     Counts streamed bytes too, so a missing or false Content-Length cannot get around it.
     """
@@ -24,8 +26,9 @@ class BodyLimit:
     async def __call__(self, scope: Scope, receive: Receive, send: Send):
         if scope["type"] != "http":
             return await self.app(scope, receive, send)
+        limit = PATH_LIMITS.get(scope.get("path", ""), self.limit)
         declared = dict(scope.get("headers") or []).get(b"content-length")
-        if declared and declared.isdigit() and int(declared) > self.limit:
+        if declared and declared.isdigit() and int(declared) > limit:
             return await self.reject(send)
         seen = 0
 
@@ -33,7 +36,7 @@ class BodyLimit:
             nonlocal seen
             message = await receive()
             seen += len(message.get("body", b""))
-            if seen > self.limit:
+            if seen > limit:
                 raise OverflowError
             return message
 

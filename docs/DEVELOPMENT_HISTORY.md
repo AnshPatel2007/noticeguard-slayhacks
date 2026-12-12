@@ -1,6 +1,6 @@
 # Development history
 
-NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-12. This public repository is a snapshot of that repository at commit `dfd1d6a`, exported on 2026-12-12. The private repository and its full history are kept unchanged.
+NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-12. This public repository is a snapshot of that repository at commit `4cbfd63`, exported on 2026-12-12. The private repository and its full history are kept unchanged.
 
 ## What this snapshot leaves out
 
@@ -20,7 +20,7 @@ The decisions, incidents and post-freeze changes are in [DECISIONS.md](DECISIONS
 
 The author directed and reviewed the work. AI coding agents (Anthropic's Claude, used through Claude Code) wrote most of the code, tests and documentation, and the commits below carry `Co-Authored-By` lines. Separate, isolated AI agents wrote the evaluation corpus v2, as described in [EVALUATION.md](EVALUATION.md).
 
-## Every development commit (53, oldest first)
+## Every development commit (55, oldest first)
 
 | Date | Commit | Summary |
 |---|---|---|
@@ -77,3 +77,5 @@ The author directed and reviewed the work. AI coding agents (Anthropic's Claude,
 | 2026-12-12 | `8cf0bed` | docs+deploy: record the sealed on-device result; run the Render service from the repo root |
 | 2026-12-12 | `a6f0dcd` | fix(eval): on-device scorer reads Gemini's committed receipts, never the local ledger |
 | 2026-12-12 | `dfd1d6a` | release: footer links to the evaluation and source; deploy, demo and submission docs final |
+| 2026-12-12 | `e922b99` | feat(ux): rebuild the product around a person with a document to check |
+| 2026-12-12 | `4cbfd63` | chore: mark documents and images binary so line-ending conversion never alters them |

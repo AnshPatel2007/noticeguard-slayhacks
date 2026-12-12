@@ -10,7 +10,7 @@ before it is used.
 
 from typing import Annotated, Literal
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, UploadFile
 from pydantic import Field
 
 from app.api.review import (
@@ -25,6 +25,7 @@ from app.models.audit import AuditRun
 from app.models.synthetic_notice import InputRecord, NoticeInput
 from app.services.audit.comparison import compare
 from app.services.documents.packet import from_notice
+from app.services.documents.upload import UnreadableDocument, read_upload
 from app.services.review import ondevice, pipeline, semantic
 
 router = APIRouter(prefix="/custom")
@@ -133,6 +134,30 @@ def compare_custom(request: CustomRequest) -> Comparison:
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from exc
     return Comparison(baseline=baseline, candidate=candidate, differences=differences, edited=True)
+
+
+class ExtractedDocument(InputRecord):
+    format: str
+    pages: tuple[str, ...]
+    # "checkboxes": the PDF has form boxes whose ticks may not survive text extraction.
+    warnings: tuple[str, ...]
+
+
+@router.post("/extract")
+async def extract_document(file: UploadFile) -> ExtractedDocument:
+    """Read the text of an uploaded PDF, Word (.docx) or text file, in memory only.
+
+    Nothing is stored or logged, and the text goes no further than this response. The visitor
+    sees and can correct the text before it is checked.
+    """
+    data = await file.read()
+    try:
+        extracted = read_upload(file.filename or "", data)
+    except UnreadableDocument as exc:
+        raise HTTPException(422, str(exc)) from exc
+    return ExtractedDocument(
+        format=extracted.format, pages=tuple(extracted.pages), warnings=tuple(extracted.warnings)
+    )
 
 
 @router.post("/prepare")

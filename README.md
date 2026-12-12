@@ -1,4 +1,4 @@
-﻿# NoticeGuard
+# NoticeGuard
 
 **Regression testing for benefit denial notices.** When an agency revises a notice template, the information a family needs can quietly disappear or stop matching the decision: the reason for the denial, the right to a fair hearing, the 90-day deadline, the phone number to call. NoticeGuard checks each revision against the case decision behind it. It shows what the revision newly broke, fixed or left unchanged, and it cites the exact passage and regulation for every finding.
 
@@ -8,20 +8,27 @@ It is built for the people who own notice templates: agency quality and policy s
 
 ## What you can do in the app
 
-- **Try a template revision.** Seven curated examples compare two versions of the same notice, for example "The letter is streamlined: what did the trimming remove?" Each finding links to the exact text in both versions.
-- **Test a whole template.** Run every revision of a template against every check, like a test suite. "New" marks a problem the original did not have.
-- **Edit a revision and recheck it.** Change any revision's text, for example "90 days" to "60 days", and the rules re-check it immediately.
-- **Check your own notice.** Write or paste a synthetic notice, or start from a template's original. Edit the original, the revision and the case record, then compare the two versions or check one.
-- **Check the reason on your own device.** In desktop Chrome 148 or later, Chrome's built-in Gemini Nano compares your notice's stated reason with the case record inside your browser, in about a second. Rules cannot make that comparison. A different reason becomes a finding that cites the sentence. A match still goes to a person. Your text is never sent to an AI service.
-- **Turn AI off** to see what the deterministic rules find on their own.
+- **Check a notice in two steps.**
+  - Upload a PDF, Word or text file, or paste the text, then select **Check notice**. Nothing else is required.
+  - The report says plainly whether the notice is ready, in three lists: **To fix**, **Check yourself** and **Looks good**.
+  - Every problem quotes the sentence, highlights it in the notice, says how to fix it and links the legal requirement.
+- **See what a revision changed.** Add the earlier version, and the report marks each problem as new or already there, and lists what was fixed.
+- **Check the reason against the case file.** Optionally, give the reason on file for the denial:
+  - NoticeGuard looks for a notice that states a different decision.
+  - In desktop Chrome 148 or later, Chrome's built-in Gemini Nano compares the reasons on your computer, in about a second.
+  - A different reason becomes a finding that cites the sentence. A match still goes to a person.
+- **Share the result.** Copy the report as text, or print it or save it as a PDF.
+- **Try the examples.** Seven curated revisions from five fictional counties show what NoticeGuard catches, with AI judgments recorded in advance. Turn the AI off to see what the fixed rules find alone. You can also run every version of a template at once, like a test suite, or change an example yourself and check it again.
+
+Your document is checked in memory on NoticeGuard's server and is not stored. It is never sent to an AI service.
 
 ## How it works
 
 1. **Rules** check required content deterministically: the hearing and conference rights, the 90-day hearing deadline and the SNAP office phone. They can prove something is *absent*, because they search every page of a complete packet. When the text is ambiguous they route the check to a person instead of guessing.
 2. **AI** (Gemini 3.1 Flash-Lite) judges what rules cannot: whether the stated reason is specific, whether it matches the case record, and whether two statements contradict each other. It sees numbered sentences and may cite only sentence numbers.
-3. **Verification** checks every AI judgment before use. Cited sentences must carry the claimed content, a claimed omission must survive a full search, and judgments must be mutually consistent. Rejected or uncertain judgments go to a **"Needs a person"** queue with the reason. Some judgments can be checked only for form. For a claimed contradiction, the verifier can confirm only that two different sentences are cited, not that they conflict. For "this reason is specific", it can confirm only that a reason sentence is cited.
+3. **Verification** checks every AI judgment before use. Cited sentences must carry the claimed content, a claimed omission must survive a full search, and judgments must be mutually consistent. Rejected or uncertain judgments go to the reader as **Check yourself**, with what to look for. Some judgments can be checked only for form. For a claimed contradiction, the verifier can confirm only that two different sentences are cited, not that they conflict. For "this reason is specific", it can confirm only that a reason sentence is cited.
 
-Every AI result shows a **verifier summary**: how many judgments were checked, rejected (with the reason) and used. In the example "The letter is streamlined", Gemini called a vague reason a match for the case record, and the verifier rejected that.
+Each report has a collapsed **How this was checked** section. It says which checks were made by fixed rules and which by AI, and how many AI answers were used or rejected. In the example "The letter is streamlined", Gemini called a vague reason a match for the case record, and the verifier rejected that.
 
 There are two AI sources, and both are treated as untrusted:
 - **Examples** play back **recorded** Gemini 3.1 Flash-Lite judgments, keyed to the exact request and re-verified on every run, so no API key is needed.

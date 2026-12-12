@@ -21,15 +21,16 @@ export async function getHealth(
 export async function request<T>(
   path: string,
   schema: z.ZodType<T>,
-  { signal, body }: { signal?: AbortSignal; body?: object } = {},
+  { signal, body, form }: { signal?: AbortSignal; body?: object; form?: FormData } = {},
 ): Promise<T> {
   // A free-tier backend sleeps when idle and takes about a minute to wake, so allow 90 s.
   const timeout = AbortSignal.timeout(90_000);
 
   const response = await fetch(`${API_BASE_URL}${path}`, {
-    method: body ? "POST" : "GET",
+    method: body || form ? "POST" : "GET",
+    // A FormData body sets its own multipart Content-Type.
     headers: body ? { "Content-Type": "application/json" } : undefined,
-    body: body ? JSON.stringify(body) : undefined,
+    body: form ?? (body ? JSON.stringify(body) : undefined),
     cache: "no-store",
     signal: signal
       ? AbortSignal.any([signal, timeout])

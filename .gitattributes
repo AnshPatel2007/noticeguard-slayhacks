@@ -1,0 +1,6 @@
+# Documents and images are binary: never convert their line endings.
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.sqlite3 binary

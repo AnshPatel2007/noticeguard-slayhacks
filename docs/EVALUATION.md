@@ -195,6 +195,8 @@ Reports: `evals/v2/runs/sealed/combined-report.json` and `baseline-report.json`.
 - **Rules explanation wording (472eaf1):** outcomes were verified identical.
 - **Verifier r2 (4854918):** reported only as post-hoc above.
 - **Retries:** two baseline requests failed with provider 5xx errors and returned no content. Each was retried once through `release-failed`. NoticeGuard's 40 requests had no failures.
+- **Phone check in the verifier (2026-12-11):** it now matches the rules. Every recorded outcome is identical.
+- **Citation for a met hearing or conference right (2026-12-12):** the rules cite the sentence that offers the right. Every recorded outcome and score is identical on both tiers for every arm. See [decisions](DECISIONS.md#usability-review-and-redesign--2026-12-12).
 
 Live requests: the NoticeGuard arm used 40. The baseline used 42 transmissions: 40, plus 2 failed attempts that still count. The ledger is at 156 of 170 after also recovering two development notices. See [decisions](DECISIONS.md#sealed-one-shot-baseline-run--2026-12-11).
 

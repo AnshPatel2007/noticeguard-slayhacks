@@ -164,3 +164,13 @@ def test_vague_reason_cannot_be_judged_against_the_case_record(p02, qa01, accept
     assert ("QA01" in rows) is accepted
     if not accepted:
         assert "cannot be compared with the case record" in rejected["QA01"]
+
+
+def test_a_met_right_cites_the_sentence_that_offers_it():
+    """Tamarack Valley's notice mentions both rights first in "A conference does not take away your
+    right to a fair hearing." The citation must be the sentence that actually offers each right."""
+    run = pipeline.audit(from_notice(INPUTS["F2-v1"]))
+    hearing, conference = outcome(run, "P04"), outcome(run, "P05")
+    assert hearing.status == conference.status == "assessed"
+    assert hearing.evidence[0].quote.endswith("Ask for a fair hearing.")
+    assert conference.evidence[0].quote.endswith("Ask for an agency conference.")

@@ -127,10 +127,12 @@ export function failure(error: unknown) {
 }
 
 /**
- * Offers AI checks for a rules-only result, run on this device. `notices` are the versions
- * shown (original first when comparing). `verify` sends the raw answers to the server.
+ * One button, shown inside the check it helps with: whether the notice's reason matches the case
+ * file. It appears only where Chrome can run its built-in model; elsewhere it renders nothing.
+ * `notices` are the versions shown (earlier version first when comparing). `verify` sends the raw
+ * answers to the server.
  */
-export function OnDeviceAi({ notices, verify }: {
+export function DeviceCheck({ notices, verify }: {
   notices: NoticeBody[];
   verify: (replies: OnDeviceReplies, run: DeviceRun) => Promise<void>;
 }) {
@@ -170,39 +172,25 @@ export function OnDeviceAi({ notices, verify }: {
     }
   }
 
-  if (state === "checking") return null;
-  if (state === "unsupported" || state === "unavailable") {
-    return <p className="device-ai device-ai-off">
-      <Cpu size={15} aria-hidden="true" /> <span>AI checks on your own text run only on your device, using Chrome&apos;s
-      built-in AI (desktop Chrome 148 or later on a capable computer). This browser can&apos;t run it, so the reason and
-      case-record checks are left for a person. The examples above still show recorded Gemini judgments.</span>
-    </p>;
-  }
+  if (state === "checking" || state === "unsupported" || state === "unavailable") return null;
   const busy = phase !== "idle";
   const running = phase === "running" && (download === null || download >= 1);
-  const label = phase === "verifying" ? "Verifying the AI's answer…"
-    : running && step === null ? "Starting the on-device model…"
-      : running && step ? `Checking on this device… (${Math.min(step[0] + 1, step[1])} of ${step[1]})`
-        : busy ? "Running on this device…"
-          : state === "available" ? "Check the reason on this device" : "Download the on-device model and check";
-  return <div className="device-ai">
-    <p><Cpu size={15} aria-hidden="true" /> <span><strong>Check the stated reason against the case record, on this
-      device.</strong> The rules cannot tell whether a reason is the household&apos;s real one. Chrome&apos;s built-in Gemini
-      Nano compares them inside this browser; no AI service receives your notice. If it finds a different reason,
-      NoticeGuard shows the sentence it cited next to the case record. If it finds a match, a person still confirms it.
-      In testing, this small model could not judge vague reasons or contradictions, so those stay with a person. To
-      verify its answer, your notice and the answer go to NoticeGuard&apos;s server, are checked in memory and are not
-      stored.</span></p>
-    <div className="device-ai-actions">
-      <Button onClick={() => void start()} disabled={busy}>
-        {busy && <LoaderCircle className="animate-spin motion-reduce:animate-none" aria-hidden="true" />}
-        {label}
-      </Button>
-      {state !== "available" && !busy && <small>One-time download of several GB by Chrome.</small>}
-      {download !== null && download < 1 && <label className="device-ai-progress">Downloading model
-        <progress value={download} max={1} /></label>}
-    </div>
-    <p className="sr-only" role="status">{phase === "running" ? "Checking the reason on this device." : phase === "verifying" ? "Verifying the AI's answer." : ""}</p>
+  const label = phase === "verifying" ? "Checking the AI's answer…"
+    : running && step === null ? "Starting the AI on this computer…"
+      : running && step ? `Comparing the reasons… (${Math.min(step[0] + 1, step[1])} of ${step[1]})`
+        : busy ? "Setting up the AI on this computer…"
+          : state === "available" ? "Compare them with AI on this computer" : "Set up AI on this computer and compare";
+  return <div className="device-check">
+    <Button variant="outline" onClick={() => void start()} disabled={busy}>
+      {busy ? <LoaderCircle className="animate-spin motion-reduce:animate-none" aria-hidden="true" /> : <Cpu aria-hidden="true" />}
+      {label}
+    </Button>
+    <p className="device-check-note">{state === "available"
+      ? "Chrome's built-in AI runs on this computer; your notice is not sent to any AI service. The first run takes about 15 seconds."
+      : "Chrome downloads its built-in AI once (several GB). It then runs on this computer; your notice is not sent to any AI service."}
+      {" "}If the AI finds a different reason, it is shown with the sentence it found. If it finds a match, please still confirm it.</p>
+    {download !== null && download < 1 && <label className="device-ai-progress">Downloading <progress value={download} max={1} /></label>}
+    <p className="sr-only" role="status">{phase === "running" ? "Comparing the reasons on this computer." : phase === "verifying" ? "Checking the AI's answer." : ""}</p>
     {error && <p className="form-hint" role="alert">{error}</p>}
   </div>;
 }

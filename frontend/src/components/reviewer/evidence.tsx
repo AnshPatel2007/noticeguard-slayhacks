@@ -1,11 +1,11 @@
-import { ExternalLink, ScanText } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import type { CatalogRun, Evidence, PageRef, Span } from "@/lib/api/reviewer";
 import { humanize, pageName, roleNames } from "./language";
 
 export type Side = "original" | "revised";
 export type EvidenceTarget = { side: Side; page: PageRef; span?: Span };
-export const sideLabels = { original: "Original", revised: "Revision" };
+export const sideLabels = { original: "Earlier version", revised: "This version" };
 
 function pageId(side: Side, [artifact, page]: PageRef) {
   return `${side}-artifact-${artifact}-page-${page}`;
@@ -77,35 +77,30 @@ function LineContent({ line, span, highlightId }: { line: Line; span?: Span; hig
   </>;
 }
 
-export function NoticeViewer({ audit, side, label, versionLabel, target, changed, returnToEvidence }: {
+export function NoticeViewer({ audit, side, versionLabel, target, changed, returnToEvidence }: {
   audit: CatalogRun;
   side: Side;
-  label: string;
   versionLabel: string;
   target: EvidenceTarget | null;
   changed?: Set<string>;
   returnToEvidence: () => void;
 }) {
   const { packet, scope } = audit.run;
-  const inventory = packet.complete_inventory === null ? "Packet completeness unknown"
-    : packet.complete_inventory ? "Complete packet" : "Incomplete packet";
-  const marker = side === "original" ? "Removed in revision" : "Added in revision";
+  const inventory = packet.complete_inventory === null ? "Not known whether every enclosure is included"
+    : packet.complete_inventory ? "The full mailing" : "Some enclosures are not included";
+  const marker = side === "original" ? "Not in this version" : "New in this version";
   return (
     <section className="notice-panel" aria-labelledby={`${side}-title`}>
       <header className="notice-header">
-        <div className="notice-icon"><ScanText size={17} aria-hidden="true" /></div>
-        <div>
-          <p className="notice-side">{label}</p>
-          <h3 id={`${side}-title`}>{versionLabel}</h3>
-          <p>{inventory}{changed && changed.size > 0 && <> · <span className={`diff-legend diff-${side}`}>{changed.size} {side === "original" ? "removed" : "added"} line{changed.size === 1 ? "" : "s"}</span></>}</p>
-        </div>
+        <h3 id={`${side}-title`}>{versionLabel}</h3>
+        <p>{inventory}{changed && changed.size > 0 && <> · <span className={`diff-legend diff-${side}`}>{changed.size} line{changed.size === 1 ? "" : "s"} {side === "original" ? "removed later" : "changed"}</span></>}</p>
       </header>
       <div className="notice-body">
-        {scope !== "in_scope" && <p className="review-message">{scope === "out_of_scope" ? "Outside the pilot scope. Checks were not run." : "Case facts are incomplete. Checks need review."}</p>}
+        {scope !== "in_scope" && <p className="review-message">{scope === "out_of_scope" ? "This notice is outside what NoticeGuard covers, so it was not checked." : "Some case details are missing, so the checks need your review."}</p>}
         {packet.artifacts.map((artifact, index) => (
           <div key={index} className="notice-artifact">
-            <div className="artifact-label">{roleNames[artifact.role]} · {artifact.format === "pages" ? "Synthetic text" : artifact.format.toUpperCase()}</div>
-            {artifact.error && <p className="review-message">Extraction issue: {humanize(artifact.error)}</p>}
+            {packet.artifacts.length > 1 && <div className="artifact-label">{roleNames[artifact.role]}</div>}
+            {artifact.error && <p className="review-message">Part of this document could not be read: {humanize(artifact.error)}.</p>}
             {artifact.pages.map((content, pageIndex) => {
               const ref: PageRef = [index + 1, pageIndex + 1];
               const id = pageId(side, ref);
@@ -114,11 +109,11 @@ export function NoticeViewer({ audit, side, label, versionLabel, target, changed
               const verified = !span || (content !== null && Array.from(content).slice(span.start, span.end).join("") === span.quote);
               return (
                 <section key={id} aria-labelledby={id} className={`notice-page ${active ? "notice-page-active" : ""}`}>
-                  <h4 id={id} tabIndex={-1} className="page-label">{pageName(audit, ref)}</h4>
+                  <h4 id={id} tabIndex={-1} className={artifact.pages.length > 1 ? "page-label" : "sr-only"}>{pageName(audit, ref)}</h4>
                   {artifact.uncertain_selection_pages.includes(pageIndex + 1) && (
-                    <p className="review-message">Form selections may be unclear on this page.</p>
+                    <p className="review-message">Check boxes on this page may not have been read correctly.</p>
                   )}
-                  {!verified && <p className="review-message">Evidence offsets could not be verified against this page.</p>}
+                  {!verified && <p className="review-message">This passage could not be located exactly on this page.</p>}
                   {content?.trim() ? <div className="notice-text">
                     {pageLines(content).map((line, l) => {
                       const state = changed?.has(lineKey(index + 1, pageIndex + 1, l));
@@ -127,8 +122,8 @@ export function NoticeViewer({ audit, side, label, versionLabel, target, changed
                         <LineContent line={line} span={verified ? span : undefined} highlightId={`${id}-highlight`} />
                       </div>;
                     })}
-                  </div> : <p className="notice-text">Page text is unreadable.</p>}
-                  {active && <Button variant="link" className="evidence-link" onClick={returnToEvidence}>Return to finding</Button>}
+                  </div> : <p className="notice-text">This page has no readable text.</p>}
+                  {active && <Button variant="link" className="evidence-link" onClick={returnToEvidence}>Back to the result</Button>}
                 </section>
               );
             })}
@@ -140,9 +135,9 @@ export function NoticeViewer({ audit, side, label, versionLabel, target, changed
 }
 
 const factLabels = {
-  intended_action: "Case record: decision",
-  decision_basis: "Case record: reason",
-  budget_based: "Case record: budget-based decision",
+  intended_action: "Decision on file",
+  decision_basis: "Reason on file",
+  budget_based: "Based on a budget calculation",
 };
 
 export function EvidenceList({ items, audit, side, jump }: {
@@ -163,7 +158,7 @@ export function EvidenceList({ items, audit, side, jump }: {
       if ("searched" in item) {
         if (item !== searched[0]) return null;
         return <li key={index} className="search-evidence">
-          <span>Searched the complete packet:</span>
+          <span>Searched the whole mailing:</span>
           {searched.map((s) => "searched" in s && <Button key={s.searched.join("-")} variant="link" className="evidence-link" onClick={() => jump({ side, page: s.searched })}>
             {pageName(audit, s.searched)}
           </Button>)}
@@ -182,7 +177,7 @@ export function EvidenceList({ items, audit, side, jump }: {
 export function SourceReferences({ references, audit }: { references: string[]; audit: CatalogRun }) {
   if (!references.length) return null;
   return <details className="review-details">
-    <summary>Regulation <span>{references.length}</span></summary>
+    <summary>Legal requirement</summary>
     <div className="source-list">
       {references.map((reference) => {
         const split = reference.indexOf(":");

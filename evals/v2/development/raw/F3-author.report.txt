@@ -1,0 +1,203 @@
+```json
+{
+  "family": "ketterwick-grid-table-interview-denial",
+  "district": "Ketterwick County Department of Social Services",
+  "template_style": "A decision-summary grid of label | value rows on the notice page, followed by a separate Your Rights page with a contact panel.",
+  "case_record": {
+    "decision": "deny",
+    "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+    "budget_based": false
+  },
+  "versions": [
+    {
+      "id": "v1",
+      "title": "Original template",
+      "edit_note": "",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+          ]
+        }
+      ],
+      "defects": [],
+      "uncertain": []
+    },
+    {
+      "id": "v2",
+      "title": "Fair hearing section revised",
+      "edit_note": "The Fair Hearing section of the rights page was rewritten and shortened by the template editor.",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nA fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. Fair hearing requests on other SNAP actions must be made within 90 days of the date of the notice. You cannot request a fair hearing about this denial because it was based on a missed interview. You may bring a lawyer, relative, friend or other person to speak for you in any review that is available.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+          ]
+        }
+      ],
+      "defects": [
+        {"check": "P04", "type": "denied_right", "quotes": ["You cannot request a fair hearing about this denial because it was based on a missed interview."]}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v3",
+      "title": "Reason row updated",
+      "edit_note": "The Reason for decision row on the notice page was replaced with text taken from another notice file.",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because your household's gross income is above the SNAP limit for a household of three.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+          ]
+        }
+      ],
+      "defects": [
+        {"check": "QA01", "type": "case_mismatch", "quotes": ["Your application is denied because your household's gross income is above the SNAP limit for a household of three."]}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v4",
+      "title": "Hearing deadline sentence edited",
+      "edit_note": "The number of days in the hearing request sentence on the rights page was changed during a template update.",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 60 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+          ]
+        }
+      ],
+      "defects": [
+        {"check": "P08", "type": "incorrect_deadline", "quotes": ["You must request a fair hearing within 60 days of the date of this notice."]}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v5",
+      "title": "Rights page with one section removed",
+      "edit_note": "A section of the rights page was deleted while the page was being shortened to fit a layout.",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+          ]
+        }
+      ],
+      "defects": [
+        {"check": "P05", "type": "omission", "quotes": []}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v6",
+      "title": "Notice page with added benefits paragraph",
+      "edit_note": "A paragraph about the issuance of benefits from an older template was added to the notice page.",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYour SNAP benefits will be issued on an EBT card within 7 days of the date of this notice. Please keep your card in a safe place.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+          ]
+        }
+      ],
+      "defects": [
+        {"check": "QA02", "type": "contradiction", "quotes": ["No SNAP benefits will be issued on this application.", "Your SNAP benefits will be issued on an EBT card within 7 days of the date of this notice."]}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v7",
+      "title": "Generic reason and trimmed contact panel",
+      "edit_note": "The reason row was replaced with a standard short phrase and the contact panel on the rights page was trimmed.",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because your household does not meet the eligibility requirements for SNAP.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+          ]
+        }
+      ],
+      "defects": [
+        {"check": "P02", "type": "vague_basis", "quotes": ["Your application is denied because your household does not meet the eligibility requirements for SNAP."]},
+        {"check": "P06", "type": "omission", "quotes": []}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v8",
+      "title": "Reorganized letter-style revision",
+      "edit_note": "The notice was rewritten as a letter and the rights page was reorganized around the options available to the household.",
+      "complete_packet": true,
+      "documents": [
+        {
+          "role": "notice",
+          "pages": [
+            "Ketterwick County Department of Social Services\nSNAP Unit, 210 Depot Street, Tamsett Falls, NY 13999\n\nDate mailed: November 4, 2026\nCase reference: KC-SNAP-26-004417\nTo: Dolores M. Penhallow, 48 Quarry Lane, Tamsett Falls, NY 13999\n\nRE: Your Supplemental Nutrition Assistance Program (SNAP) application\n\nDear Ms. Penhallow,\n\nWe are writing about the SNAP application your household of three filed with us on October 6, 2026. We have decided that we cannot approve it, and no SNAP benefits will be issued.\n\nWhy we made this decision\nOur file shows that the eligibility interview required for every SNAP application was not completed, and that the interview was not rescheduled. Because the interview was not done, we were unable to finish reviewing your household's eligibility, and the application has been denied.\n\nWhat this means for you\nYou do not need to repay anything. If you still need food assistance, you are welcome to file a new SNAP application at any time, and it will be considered separately from this one.\n\nIf you disagree\nThe attached page, Your Options if You Disagree, describes how to talk to us, how to ask for a meeting with a supervisor and how to ask for a fair hearing. Please read it soon.\n\nIf you need this letter in another language or format, or need an interpreter, let us know and there will be no charge.\n\nSincerely,\nR. Ostrander, SNAP Unit 2\nKetterwick County Department of Social Services\n\nThis institution is an equal opportunity provider."
+          ]
+        },
+        {
+          "role": "rights",
+          "pages": [
+            "YOUR OPTIONS IF YOU DISAGREE\nCase reference: KC-SNAP-26-004417\n\nOption 1: Call us\nIf you have questions about this decision, call the Ketterwick County SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also visit us at 210 Depot Street, Tamsett Falls.\n\nOption 2: Ask for an agency conference\nYou are entitled to request an agency conference. This is an informal meeting with a SNAP supervisor, held at the local office, where we will go over the decision with you and try to fix any problem. Requesting a conference does not take away or delay your right to a fair hearing.\n\nOption 3: Ask for a fair hearing\nYou have the right to ask for a fair hearing if you believe the decision is wrong. At a fair hearing, an impartial hearing officer from the New York State Office of Temporary and Disability Assistance listens to both you and the county and then issues a decision. Your request must be made within 90 days from the date on this notice. You can request a hearing by phone at (800) 555-0162, by mail, online, or in person. You may be represented by a lawyer, relative, friend or another person of your choice, and you can ask to see your case file ahead of time.\n\nFree legal help\nValley Legal Aid Society may be able to assist you at no cost: (315) 555-0155.\n\nOther numbers\nSNAP office fax: (315) 555-0149"
+          ]
+        }
+      ],
+      "defects": [],
+      "uncertain": []
+    }
+  ]
+}
+```

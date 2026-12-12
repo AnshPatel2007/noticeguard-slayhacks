@@ -1,0 +1,197 @@
+{
+  "version": "1.0.0",
+  "registry_version": "1.0.0",
+  "omission_evidence": "Record the packet version, inventory, relevant artifact IDs and one-based pages searched, selection context, extraction status and completeness. A confirmed absent enclosure in a complete inventory differs from an incomplete submission. Every passage reference uses the artifact, page and half-open Unicode code-point offsets of the exact text.",
+  "system_validation": "Invalid source IDs in generated findings, invented quotes, bad offsets or incompatible evidence invalidate the output. Record a system validation error separately from policy and case-consistency findings. An unverified citation in notice text requires review.",
+  "requirements": [
+    {
+      "id": "P01",
+      "kind": "legal_obligation",
+      "status": "deferred",
+      "obligation": "Identify the action taken on the application.",
+      "coverage": "State clause currency remains unresolved. The specimen illustrates selection only.",
+      "predicate": "in_scope",
+      "methods": [
+        "deterministic"
+      ],
+      "evidence_scope": "action_context",
+      "evidence": "Identify the selected action with its page span. Ambiguous marks require review.",
+      "references": [
+        "NY:18 NYCRR 358-2.2(a)(1)",
+        "OTDA:8.F.1.a"
+      ]
+    },
+    {
+      "id": "P02",
+      "kind": "legal_obligation",
+      "status": "active",
+      "obligation": "Explain the basis for the denial.",
+      "coverage": "Federal initial-application denial. Deterministic presence and semantic adequacy are separate assessments.",
+      "predicate": "in_scope",
+      "methods": [
+        "deterministic",
+        "semantic"
+      ],
+      "evidence_scope": "action_context",
+      "evidence": "Locate the explanation tied to the selected denial, including material expressly linked to it. Cite the exact passage for vague or paraphrased language. Unclear linkage or insufficient context requires review.",
+      "references": [
+        "FED:7 CFR 273.10(g)(1)(ii)",
+        "OTDA:8.F.1.c"
+      ]
+    },
+    {
+      "id": "P03",
+      "kind": "legal_obligation",
+      "status": "deferred",
+      "obligation": "Identify the specific law or regulation supporting the action.",
+      "coverage": "State clause currency remains unresolved.",
+      "predicate": "in_scope",
+      "methods": [
+        "deterministic"
+      ],
+      "evidence_scope": "action_context",
+      "evidence": "Locate the citation and its link to the selected decision. Unverified relevance requires review.",
+      "references": [
+        "NY:18 NYCRR 358-2.2(a)(4)"
+      ]
+    },
+    {
+      "id": "P04",
+      "kind": "legal_obligation",
+      "status": "active",
+      "obligation": "Explain the household's right to request a fair hearing.",
+      "coverage": "Federal initial-application denial. Coverage is the right itself.",
+      "predicate": "in_scope",
+      "methods": [
+        "deterministic"
+      ],
+      "evidence_scope": "whole_packet",
+      "evidence": "Cite the passage communicating the right in selected or generally applicable material, including a rights page.",
+      "references": [
+        "FED:7 CFR 273.10(g)(1)(ii)"
+      ]
+    },
+    {
+      "id": "P05",
+      "kind": "legal_obligation",
+      "status": "deferred",
+      "obligation": "Explain the separate right to request an agency conference.",
+      "coverage": "State clause currency remains unresolved.",
+      "predicate": "in_scope",
+      "methods": [
+        "deterministic"
+      ],
+      "evidence_scope": "whole_packet",
+      "evidence": "Cite the passage identifying the conference right in applicable material.",
+      "references": [
+        "NY:18 NYCRR 358-2.2(a)(5)"
+      ]
+    },
+    {
+      "id": "P06",
+      "kind": "legal_obligation",
+      "status": "active",
+      "obligation": "Supply the SNAP office telephone number.",
+      "coverage": "Federal initial-application denial. Outside-local-area calling arrangements and named contacts are deferred.",
+      "predicate": "in_scope",
+      "methods": [
+        "deterministic"
+      ],
+      "evidence_scope": "whole_packet",
+      "evidence": "Cite both the number and its SNAP office context. A hearing-office number alone cannot support this obligation.",
+      "references": [
+        "FED:7 CFR 273.10(g)(1)(ii)"
+      ]
+    },
+    {
+      "id": "P07",
+      "kind": "legal_obligation",
+      "status": "deferred",
+      "obligation": "Provide the budget or computation basis when the determination rests on a budget computation.",
+      "coverage": "State clause currency remains unresolved. The budget predicate uses independently supplied facts.",
+      "predicate": "budget_based",
+      "methods": [
+        "deterministic"
+      ],
+      "evidence_scope": "whole_packet",
+      "evidence": "A qualifying enclosure or inline computation can supply the evidence. Cite the budget fact and the qualifying passage. A promised enclosure alone cannot establish its contents.",
+      "references": [
+        "NY:18 NYCRR 358-2.2(a)(14)",
+        "OTDA:8-18 ABEL Budget Narratives"
+      ]
+    },
+    {
+      "id": "QA01",
+      "kind": "case_consistency",
+      "status": "active",
+      "obligation": "Compare the selected action and stated basis with the supplied case facts.",
+      "coverage": "A discrepancy is a case-consistency finding. No eligibility adjudication.",
+      "predicate": "in_scope",
+      "methods": [
+        "deterministic",
+        "semantic"
+      ],
+      "evidence_scope": "action_context",
+      "evidence": "Reference the supplied fact and the conflicting selected or explicitly linked passage. Missing comparison facts or ambiguous selection require review.",
+      "references": []
+    },
+    {
+      "id": "QA02",
+      "kind": "case_consistency",
+      "status": "active",
+      "obligation": "Identify mutually inconsistent statements about the same decision.",
+      "coverage": "A contradiction is a consistency finding. Both statements must apply to the same action.",
+      "predicate": "in_scope",
+      "methods": [
+        "semantic"
+      ],
+      "evidence_scope": "whole_packet",
+      "evidence": "Cite both conflicting passages with their applicable contexts. Ignore unchecked alternatives. Unresolved context requires review.",
+      "references": []
+    }
+  ],
+  "limits": [
+    {
+      "id": "L01",
+      "status": "deferred",
+      "coverage": "Hearing procedures, deadlines, records, representation and legal services (NY 358-2.2(a)(6)–(7), (9)–(13)).",
+      "reason": "State currency and individual clause coverage need review."
+    },
+    {
+      "id": "L02",
+      "status": "deferred",
+      "coverage": "Conditional outside-local-area phone arrangements, named contacts and free representation (FED 273.10(g)(1)(ii)).",
+      "reason": "Requires additional applicability facts and dedicated checks."
+    },
+    {
+      "id": "L03",
+      "status": "deferred",
+      "coverage": "Potential categorical eligibility instructions (FED 273.10(g)(1)(ii), NY 358-2.2(a)(1)(v)).",
+      "reason": "Requires independent household facts and dedicated checks."
+    },
+    {
+      "id": "L04",
+      "status": "deferred",
+      "coverage": "Household-caused delay instructions (FED 273.10(g)(1)(ii)).",
+      "reason": "NY election and date anchor remain unresolved."
+    },
+    {
+      "id": "L05",
+      "status": "unsupported",
+      "coverage": "Continued benefits during within-certification adverse actions.",
+      "reason": "Outside the initial-denial population."
+    },
+    {
+      "id": "L06",
+      "status": "unsupported",
+      "coverage": "A universal effective date on initial denials.",
+      "reason": "NY 358-2.2(a)(2) excepts denials."
+    },
+    {
+      "id": "L07",
+      "status": "unsupported",
+      "coverage": "Exact fidelity to a current district template.",
+      "reason": "The 2016 specimen establishes historical layout only."
+    }
+  ]
+}

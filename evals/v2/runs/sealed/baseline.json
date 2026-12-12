@@ -1,0 +1,1859 @@
+{
+ "system": "oneshot-1",
+ "tier": "sealed",
+ "freeze_sha256": "bd604e39762393fbe96c9f743621dcb6dc011097dfabcaf0c2e74eac74a646c7",
+ "model": "gemini-3.1-flash-lite",
+ "configuration": "7b4c06bf4358b44745c6ce3c9004731893897c738f45fd75a7ac832586daa418",
+ "notes": "provider=live",
+ "outcomes": {
+  "S1-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S1-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "REASON CODE 099: Your household does not meet the eligibility requirements for SNAP benefits at this time.",
+        "start": 534,
+        "end": 640
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S1-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         2
+        ],
+        "quote": "You must request a fair hearing within 60 days of the date of this notice.",
+        "start": 253,
+        "end": 327
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S1-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S1-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "REASON CODE 207: Your application is denied because the verification we requested was not returned by the due date.",
+        "start": 534,
+        "end": 649
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S1-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "REASON CODE 112: Your household's net monthly income after allowable deductions is $2,286, which is above the net income limit of $1,983 for a household of 3 people.",
+        "start": 534,
+        "end": 699
+       },
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household's net monthly income was calculated as $1,742, which is below the net income limit.",
+        "start": 700,
+        "end": 798
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "S1-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         1,
+         2
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         2
+        ],
+        "quote": "You must request a fair hearing within 30 days of the date of this notice.",
+        "start": 253,
+        "end": 327
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S1-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S2-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S2-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You must request a fair hearing within 60 days from the date of this notice.",
+        "start": 584,
+        "end": 660
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S2-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "The reason for this action is as follows: Your household has been found not to meet the eligibility requirements for the Supplemental Nutrition Assistance Program under the applicable provisions of law and regulation.",
+        "start": 874,
+        "end": 1091
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S2-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         1,
+         2
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S2-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "The reason for this action is as follows: Your household's gross monthly income is greater than the maximum amount allowed for a household of your size.",
+        "start": 874,
+        "end": 1026
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S2-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Decision: Your application is DENIED.",
+        "start": 365,
+        "end": 402
+       },
+       {
+        "page": [
+         1,
+         2
+        ],
+        "quote": "Your application is still pending and a final decision will be made after the review is completed.",
+        "start": 564,
+        "end": 662
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "S2-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         1,
+         2
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You must request a fair hearing within 30 days from the date of this notice.",
+        "start": 584,
+        "end": 660
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S2-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S3-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S3-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         1,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S3-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         2
+        ],
+        "quote": "You must ask for a fair hearing within 60 days of the date of this notice.",
+        "start": 214,
+        "end": 288
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S3-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household's income is more than the SNAP limit for a household of your size.",
+        "start": 531,
+        "end": 612
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S3-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         1,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S3-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "We have DENIED your application for SNAP benefits.",
+        "start": 341,
+        "end": 391
+       },
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household will receive SNAP benefits beginning November 1, 2026.",
+        "start": 1088,
+        "end": 1157
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "S3-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household does not meet the eligibility requirements for SNAP.",
+        "start": 531,
+        "end": 598
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         2
+        ],
+        "quote": "You must ask for a fair hearing within 30 days of the date of this notice.",
+        "start": 214,
+        "end": 288
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S3-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S4-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S4-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S4-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You must request a fair hearing within 60 days of the date of this notice.",
+        "start": 471,
+        "end": 545
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S4-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Reason: Your household's income is over the SNAP limit for a household of its size.",
+        "start": 496,
+        "end": 579
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S4-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S4-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Reason: Your household did not provide proof of the applicant's identity by the verification due date of October 27, 2026.",
+        "start": 496,
+        "end": 618
+       },
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "Your application was denied because the proof of identity we requested was not received by the verification due date of November 10, 2026.",
+        "start": 1488,
+        "end": 1626
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "S4-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Reason: Your household is not eligible for SNAP benefits at this time.",
+        "start": 496,
+        "end": 566
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S4-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S5-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S5-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S5-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         2
+        ],
+        "quote": "You must ask for a fair hearing within 60 days of the date of this notice.",
+        "start": 775,
+        "end": 849
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S5-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household is not eligible for SNAP benefits because no member of the household is a citizen or qualified non-citizen of the United States.",
+        "start": 963,
+        "end": 1106
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S5-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         1,
+         2
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S5-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "If you disagree, your request for a fair hearing must reach the state within 60 days of the date of this notice.",
+        "start": 676,
+        "end": 788
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "If you disagree, your request for a fair hearing must reach the state within 60 days of the date of this notice.",
+        "start": 676,
+        "end": 788
+       },
+       {
+        "page": [
+         1,
+         2
+        ],
+        "quote": "You must ask for a fair hearing within 90 days of the date of this notice.",
+        "start": 775,
+        "end": 849
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "S5-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household does not meet the eligibility requirements for SNAP.",
+        "start": 944,
+        "end": 1011
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         1,
+         2
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "S5-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  }
+ }
+}

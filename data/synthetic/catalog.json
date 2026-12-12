@@ -1,0 +1,65 @@
+{
+  "cases": {
+    "C18": [
+      "N187",
+      "N1810",
+      "N182",
+      "N185",
+      "N188",
+      "N180",
+      "N183",
+      "N186"
+    ],
+    "C37": [
+      "N377",
+      "N3710",
+      "N372",
+      "N375",
+      "N378",
+      "N370",
+      "N373",
+      "N376"
+    ],
+    "C52": [
+      "N527",
+      "N5210",
+      "N522",
+      "N525",
+      "N528",
+      "N520",
+      "N523",
+      "N526",
+      "N529"
+    ],
+    "C84": [
+      "N847",
+      "N8410",
+      "N842",
+      "N845",
+      "N848",
+      "N840",
+      "N843",
+      "N846"
+    ]
+  },
+  "files": [
+    {
+      "case_id": "C18",
+      "version_id": "M201",
+      "facts_from": "N187",
+      "role": "notice",
+      "path": "decision.pdf",
+      "format": "pdf",
+      "complete_inventory": true
+    },
+    {
+      "case_id": "C18",
+      "version_id": "M202",
+      "facts_from": "N187",
+      "role": "notice",
+      "path": "decision.txt",
+      "format": "text",
+      "complete_inventory": true
+    }
+  ]
+}

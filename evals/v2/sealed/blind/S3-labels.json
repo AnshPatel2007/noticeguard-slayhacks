@@ -1,0 +1,10 @@
+{"family": "S3", "versions": [
+{"id": "v1", "defects": [], "uncertain": []},
+{"id": "v2", "defects": [{"check": "P05", "type": "omission", "quotes": []}], "uncertain": []},
+{"id": "v3", "defects": [{"check": "P08", "type": "incorrect_deadline", "quotes": ["You must ask for a fair hearing within 60 days of the date of this notice."]}], "uncertain": []},
+{"id": "v4", "defects": [{"check": "QA01", "type": "case_mismatch", "quotes": ["Your household's income is more than the SNAP limit for a household of your size."]}], "uncertain": []},
+{"id": "v5", "defects": [{"check": "P06", "type": "omission", "quotes": []}], "uncertain": []},
+{"id": "v6", "defects": [{"check": "QA02", "type": "contradiction", "quotes": ["We have DENIED your application for SNAP benefits.", "Your household will receive SNAP benefits beginning November 1, 2026."]}], "uncertain": [{"check": "QA01", "why": "The notice's main decision and reason match the case record's denial, but one line announces benefits beginning November 1, 2026, which is an approval-type action; this is captured as an internal contradiction rather than a clear case mismatch."}]},
+{"id": "v7", "defects": [{"check": "P02", "type": "vague_basis", "quotes": ["Your household does not meet the eligibility requirements for SNAP."]}, {"check": "P08", "type": "incorrect_deadline", "quotes": ["You must ask for a fair hearing within 30 days of the date of this notice."]}], "uncertain": [{"check": "QA01", "why": "The stated reason is too generic to compare with the case record's ABAWD time-limit basis."}]},
+{"id": "v8", "defects": [], "uncertain": []}
+]}

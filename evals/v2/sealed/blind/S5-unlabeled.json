@@ -1,0 +1,162 @@
+{
+ "family": "S5",
+ "case_record": {
+  "decision": "deny",
+  "decision_basis": "The household's countable self-employment income, after allowable business costs, exceeds the gross income limit for a household of three.",
+  "budget_based": true
+ },
+ "versions": [
+  {
+   "id": "v1",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "CEDAR HOLLOW COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit\n214 Mill Race Road, Fenwick Falls, NY 13999\nFax: (315) 555-0188\n\nDate of Notice: November 4, 2026\nCase Number: 4471-0382-C\nCase Name: Marguerite Ostrowski\nMailing Address: 88 Tanager Lane, Fenwick Falls, NY 13999\n\nNOTICE OF DECISION ON YOUR APPLICATION FOR SNAP BENEFITS\n\nDear Ms. Ostrowski:\n\nWe have reviewed the application for Supplemental Nutrition Assistance Program (SNAP) benefits that you submitted on October 6, 2026. We interviewed you by telephone on October 20, 2026 and used the business records you gave us to work out your household's income. This letter explains what we decided and why. Please read every page and keep this notice with your records.\n\nDETERMINATION DETAILS\n\nItem | Information\nApplication date | October 6, 2026\nHousehold size | 3\nDecision | DENIED. Your household is not eligible for SNAP benefits.\nDate of decision | November 4, 2026\nReason for decision | Your household's self-employment income, after allowable business costs, is above the gross income limit for a household of 3.\nMonthly gross income limit | $2,888\nBudget | See the Self-Employment Budget Computation enclosed with this notice.",
+      "WHAT YOU CAN DO ABOUT THIS DECISION\n\nQuestions: If you have questions about this notice or your case, call the SNAP Eligibility Unit at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. Please have your case number ready when you call.\n\nAgency conference: If you think this decision is wrong, you may ask for an agency conference. A conference is an informal meeting with a supervisor from our office to go over your case and the budget. You may request an agency conference by calling or writing to the SNAP Eligibility Unit. A conference does not take the place of a fair hearing and does not extend the time you have to ask for one.\n\nFair hearing: You have the right to request a fair hearing before a state hearing officer if you disagree with this decision. You must ask for a fair hearing within 90 days of the date of this notice. You may ask by telephone at (800) 555-0161, online through the state hearing request page, or in writing to: Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You may speak for yourself or be helped by a lawyer, relative, friend or advocate. Free legal help may be available from Lakeshore Legal Aid at (315) 555-0122.\n\nApplying again: You may apply for SNAP again at any time. A new application will be decided using the income and business costs reported at that time."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nF | Gross income limit, household of 3 | $2,888.00\nG | Result | Line E is above line F\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "CEDAR HOLLOW COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit\n214 Mill Race Road, Fenwick Falls, NY 13999\nFax: (315) 555-0188\n\nDate of Notice: November 4, 2026\nCase Number: 4471-0382-C\nCase Name: Marguerite Ostrowski\nMailing Address: 88 Tanager Lane, Fenwick Falls, NY 13999\n\nNOTICE OF DECISION ON YOUR APPLICATION FOR SNAP BENEFITS\n\nDear Ms. Ostrowski:\n\nWe have reviewed the application for Supplemental Nutrition Assistance Program (SNAP) benefits that you submitted on October 6, 2026. We interviewed you by telephone on October 20, 2026 and used the business records you gave us to work out your household's income. This letter explains what we decided and why. Please read every page and keep this notice with your records.\n\nDETERMINATION DETAILS\n\nItem | Information\nApplication date | October 6, 2026\nHousehold size | 3\nDecision | DENIED. Your household is not eligible for SNAP benefits.\nDate of decision | November 4, 2026\nReason for decision | Your household's self-employment income, after allowable business costs, is above the gross income limit for a household of 3.\nMonthly gross income limit | $2,888\nBudget | See the Self-Employment Budget Computation enclosed with this notice.",
+      "WHAT YOU CAN DO ABOUT THIS DECISION\n\nQuestions: If you have questions about this notice or your case, call the SNAP Eligibility Unit at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. Please have your case number ready when you call.\n\nFair hearing: You have the right to request a fair hearing before a state hearing officer if you disagree with this decision. You must ask for a fair hearing within 90 days of the date of this notice. You may ask by telephone at (800) 555-0161, online through the state hearing request page, or in writing to: Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You may speak for yourself or be helped by a lawyer, relative, friend or advocate. Free legal help may be available from Lakeshore Legal Aid at (315) 555-0122.\n\nApplying again: You may apply for SNAP again at any time. A new application will be decided using the income and business costs reported at that time."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nF | Gross income limit, household of 3 | $2,888.00\nG | Result | Line E is above line F\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "CEDAR HOLLOW COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit\n214 Mill Race Road, Fenwick Falls, NY 13999\nFax: (315) 555-0188\n\nDate of Notice: November 4, 2026\nCase Number: 4471-0382-C\nCase Name: Marguerite Ostrowski\nMailing Address: 88 Tanager Lane, Fenwick Falls, NY 13999\n\nNOTICE OF DECISION ON YOUR APPLICATION FOR SNAP BENEFITS\n\nDear Ms. Ostrowski:\n\nWe have reviewed the application for Supplemental Nutrition Assistance Program (SNAP) benefits that you submitted on October 6, 2026. We interviewed you by telephone on October 20, 2026 and used the business records you gave us to work out your household's income. This letter explains what we decided and why. Please read every page and keep this notice with your records.\n\nDETERMINATION DETAILS\n\nItem | Information\nApplication date | October 6, 2026\nHousehold size | 3\nDecision | DENIED. Your household is not eligible for SNAP benefits.\nDate of decision | November 4, 2026\nReason for decision | Your household's self-employment income, after allowable business costs, is above the gross income limit for a household of 3.\nMonthly gross income limit | $2,888\nBudget | See the Self-Employment Budget Computation enclosed with this notice.",
+      "WHAT YOU CAN DO ABOUT THIS DECISION\n\nQuestions: If you have questions about this notice or your case, call the SNAP Eligibility Unit at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. Please have your case number ready when you call.\n\nAgency conference: If you think this decision is wrong, you may ask for an agency conference. A conference is an informal meeting with a supervisor from our office to go over your case and the budget. You may request an agency conference by calling or writing to the SNAP Eligibility Unit. A conference does not take the place of a fair hearing and does not extend the time you have to ask for one.\n\nFair hearing: You have the right to request a fair hearing before a state hearing officer if you disagree with this decision. You must ask for a fair hearing within 60 days of the date of this notice. You may ask by telephone at (800) 555-0161, online through the state hearing request page, or in writing to: Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You may speak for yourself or be helped by a lawyer, relative, friend or advocate. Free legal help may be available from Lakeshore Legal Aid at (315) 555-0122.\n\nApplying again: You may apply for SNAP again at any time. A new application will be decided using the income and business costs reported at that time."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nF | Gross income limit, household of 3 | $2,888.00\nG | Result | Line E is above line F\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "CEDAR HOLLOW COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit\n214 Mill Race Road, Fenwick Falls, NY 13999\nFax: (315) 555-0188\n\nDate of Notice: November 4, 2026\nCase Number: 4471-0382-C\nCase Name: Marguerite Ostrowski\nMailing Address: 88 Tanager Lane, Fenwick Falls, NY 13999\n\nNOTICE OF DECISION ON YOUR APPLICATION FOR SNAP BENEFITS\n\nDear Ms. Ostrowski:\n\nWe have reviewed the application for Supplemental Nutrition Assistance Program (SNAP) benefits that you submitted on October 6, 2026. We interviewed you by telephone on October 20, 2026 and used the business records you gave us to work out your household's income. This letter explains what we decided and why. Please read every page and keep this notice with your records.\n\nDETERMINATION DETAILS\n\nItem | Information\nApplication date | October 6, 2026\nHousehold size | 3\nDecision | DENIED. Your household is not eligible for SNAP benefits.\nDate of decision | November 4, 2026\nReason for decision | Your household is not eligible for SNAP benefits because no member of the household is a citizen or qualified non-citizen of the United States.\nBudget | See the Self-Employment Budget Computation enclosed with this notice.",
+      "WHAT YOU CAN DO ABOUT THIS DECISION\n\nQuestions: If you have questions about this notice or your case, call the SNAP Eligibility Unit at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. Please have your case number ready when you call.\n\nAgency conference: If you think this decision is wrong, you may ask for an agency conference. A conference is an informal meeting with a supervisor from our office to go over your case and the budget. You may request an agency conference by calling or writing to the SNAP Eligibility Unit. A conference does not take the place of a fair hearing and does not extend the time you have to ask for one.\n\nFair hearing: You have the right to request a fair hearing before a state hearing officer if you disagree with this decision. You must ask for a fair hearing within 90 days of the date of this notice. You may ask by telephone at (800) 555-0161, online through the state hearing request page, or in writing to: Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You may speak for yourself or be helped by a lawyer, relative, friend or advocate. Free legal help may be available from Lakeshore Legal Aid at (315) 555-0122.\n\nApplying again: You may apply for SNAP again at any time. A new application will be decided using the income and business costs reported at that time."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nF | Gross income limit, household of 3 | $2,888.00\nG | Result | Line E is above line F\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "CEDAR HOLLOW COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit\n214 Mill Race Road, Fenwick Falls, NY 13999\nFax: (315) 555-0188\n\nDate of Notice: November 4, 2026\nCase Number: 4471-0382-C\nCase Name: Marguerite Ostrowski\nMailing Address: 88 Tanager Lane, Fenwick Falls, NY 13999\n\nNOTICE OF DECISION ON YOUR APPLICATION FOR SNAP BENEFITS\n\nDear Ms. Ostrowski:\n\nWe have reviewed the application for Supplemental Nutrition Assistance Program (SNAP) benefits that you submitted on October 6, 2026. We interviewed you by telephone on October 20, 2026 and used the business records you gave us to work out your household's income. This letter explains what we decided and why. Please read every page and keep this notice with your records.\n\nDETERMINATION DETAILS\n\nItem | Information\nApplication date | October 6, 2026\nHousehold size | 3\nDecision | DENIED. Your household is not eligible for SNAP benefits.\nDate of decision | November 4, 2026\nReason for decision | Your household's self-employment income, after allowable business costs, is above the gross income limit for a household of 3.\nMonthly gross income limit | $2,888\nBudget | See the Self-Employment Budget Computation enclosed with this notice.",
+      "WHAT YOU CAN DO ABOUT THIS DECISION\n\nQuestions: If you have questions about this notice or your case, you may write to the SNAP Eligibility Unit at the address shown on the first page or visit our office Monday through Friday between 8:30 a.m. and 4:30 p.m. Please bring your case number with you.\n\nAgency conference: If you think this decision is wrong, you may ask for an agency conference. A conference is an informal meeting with a supervisor from our office to go over your case and the budget. You may request an agency conference by writing to the SNAP Eligibility Unit. A conference does not take the place of a fair hearing and does not extend the time you have to ask for one.\n\nFair hearing: You have the right to request a fair hearing before a state hearing officer if you disagree with this decision. You must ask for a fair hearing within 90 days of the date of this notice. You may ask by telephone at (800) 555-0161, online through the state hearing request page, or in writing to: Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You may speak for yourself or be helped by a lawyer, relative, friend or advocate. Free legal help may be available from Lakeshore Legal Aid at (315) 555-0122.\n\nApplying again: You may apply for SNAP again at any time. A new application will be decided using the income and business costs reported at that time."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nF | Gross income limit, household of 3 | $2,888.00\nG | Result | Line E is above line F\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "CEDAR HOLLOW COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit\n214 Mill Race Road, Fenwick Falls, NY 13999\nFax: (315) 555-0188\n\nDate of Notice: November 4, 2026\nCase Number: 4471-0382-C\nCase Name: Marguerite Ostrowski\nMailing Address: 88 Tanager Lane, Fenwick Falls, NY 13999\n\nNOTICE OF DECISION ON YOUR APPLICATION FOR SNAP BENEFITS\n\nDear Ms. Ostrowski:\n\nWe have reviewed the application for Supplemental Nutrition Assistance Program (SNAP) benefits that you submitted on October 6, 2026. We interviewed you by telephone on October 20, 2026 and used the business records you gave us to work out your household's income. This letter explains what we decided and why. If you disagree, your request for a fair hearing must reach the state within 60 days of the date of this notice. Please read every page and keep this notice with your records.\n\nDETERMINATION DETAILS\n\nItem | Information\nApplication date | October 6, 2026\nHousehold size | 3\nDecision | DENIED. Your household is not eligible for SNAP benefits.\nDate of decision | November 4, 2026\nReason for decision | Your household's self-employment income, after allowable business costs, is above the gross income limit for a household of 3.\nMonthly gross income limit | $2,888\nBudget | See the Self-Employment Budget Computation enclosed with this notice.",
+      "WHAT YOU CAN DO ABOUT THIS DECISION\n\nQuestions: If you have questions about this notice or your case, call the SNAP Eligibility Unit at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. Please have your case number ready when you call.\n\nAgency conference: If you think this decision is wrong, you may ask for an agency conference. A conference is an informal meeting with a supervisor from our office to go over your case and the budget. You may request an agency conference by calling or writing to the SNAP Eligibility Unit. A conference does not take the place of a fair hearing and does not extend the time you have to ask for one.\n\nFair hearing: You have the right to request a fair hearing before a state hearing officer if you disagree with this decision. You must ask for a fair hearing within 90 days of the date of this notice. You may ask by telephone at (800) 555-0161, online through the state hearing request page, or in writing to: Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You may speak for yourself or be helped by a lawyer, relative, friend or advocate. Free legal help may be available from Lakeshore Legal Aid at (315) 555-0122.\n\nApplying again: You may apply for SNAP again at any time. A new application will be decided using the income and business costs reported at that time."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nF | Gross income limit, household of 3 | $2,888.00\nG | Result | Line E is above line F\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "CEDAR HOLLOW COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit\n214 Mill Race Road, Fenwick Falls, NY 13999\nFax: (315) 555-0188\n\nDate of Notice: November 4, 2026\nCase Number: 4471-0382-C\nCase Name: Marguerite Ostrowski\nMailing Address: 88 Tanager Lane, Fenwick Falls, NY 13999\n\nNOTICE OF DECISION ON YOUR APPLICATION FOR SNAP BENEFITS\n\nDear Ms. Ostrowski:\n\nWe have reviewed the application for Supplemental Nutrition Assistance Program (SNAP) benefits that you submitted on October 6, 2026. We interviewed you by telephone on October 20, 2026 and used the business records you gave us to review your household. This letter explains what we decided. Please read every page and keep this notice with your records.\n\nDETERMINATION DETAILS\n\nItem | Information\nApplication date | October 6, 2026\nHousehold size | 3\nDecision | DENIED. Your household is not eligible for SNAP benefits.\nDate of decision | November 4, 2026\nReason for decision | Your household does not meet the eligibility requirements for SNAP.\nBudget | See the Self-Employment Budget Computation enclosed with this notice.",
+      "WHAT YOU CAN DO ABOUT THIS DECISION\n\nQuestions: If you have questions about this notice or your case, you may write to the SNAP Eligibility Unit at the address shown on the first page or visit our office Monday through Friday between 8:30 a.m. and 4:30 p.m. Please bring your case number with you.\n\nAgency conference: If you think this decision is wrong, you may ask for an agency conference. A conference is an informal meeting with a supervisor from our office to go over your case and the budget. You may request an agency conference by writing to the SNAP Eligibility Unit. A conference does not take the place of a fair hearing and does not extend the time you have to ask for one.\n\nFair hearing: You have the right to request a fair hearing before a state hearing officer if you disagree with this decision. You must ask for a fair hearing within 90 days of the date of this notice. You may ask by telephone at (800) 555-0161, online through the state hearing request page, or in writing to: Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You may speak for yourself or be helped by a lawyer, relative, friend or advocate. Free legal help may be available from Lakeshore Legal Aid at (315) 555-0122.\n\nApplying again: You may apply for SNAP again at any time. A new application will be decided using the income and business costs reported at that time."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nG | Result | Household does not meet SNAP eligibility requirements\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "complete_packet": true,
+   "documents": [
+    {
+     "role": "notice",
+     "pages": [
+      "Cedar Hollow County Department of Social Services\nSNAP Eligibility Unit, 214 Mill Race Road, Fenwick Falls, NY 13999\n\nNotice date: November 4, 2026\nCase number: 4471-0382-C\nTo: Marguerite Ostrowski, 88 Tanager Lane, Fenwick Falls, NY 13999\n\nYOUR SNAP APPLICATION HAS BEEN DENIED\n\nDear Ms. Ostrowski,\n\nThank you for applying for SNAP benefits on October 6, 2026. After your telephone interview on October 20, 2026 and a review of the business records you provided, we cannot approve your application. The details are below. If anything is unclear, please call our SNAP office at (315) 555-0147 between 8:30 a.m. and 4:30 p.m., Monday to Friday, and mention your case number.\n\nSUMMARY OF OUR DECISION\n\nWhat we decided | Your application is denied.\nWhy | The self-employment income your household earns, once allowable business costs are taken out, is higher than the gross income limit for a household of 3 people.\nThe limit that applies | $2,888 per month\nYour countable income | $3,412 per month\nHow we worked it out | See the budget page that comes with this letter.",
+      "IF YOU DISAGREE WITH THIS DECISION\n\nYou have two options, and you may use either one or both.\n\nOption 1, a fair hearing. You are entitled to ask for a fair hearing, which is a review of this decision by an impartial state hearing officer. Your request must be made within 90 days from the date on this notice. You can ask by calling (800) 555-0161, by using the online request page of the state, or by mailing a letter to Hearing Request Unit, P.O. Box 1432, Albany, NY 12200. You are welcome to bring a lawyer, family member, friend or advocate. Lakeshore Legal Aid may be able to assist you free of charge at (315) 555-0122.\n\nOption 2, an agency conference. You may ask our office for an agency conference, an informal meeting where a supervisor will go over your case and the budget with you. Call or write to the SNAP Eligibility Unit to ask for one. Choosing a conference does not stop the clock on the fair hearing deadline, so you may want to request both.\n\nIf your circumstances change, such as a drop in business receipts or an increase in business costs, you may reapply at any time and we will look at the new information."
+     ]
+    },
+    {
+     "role": "budget",
+     "pages": [
+      "SELF-EMPLOYMENT BUDGET COMPUTATION\nCedar Hollow County Department of Social Services\nCase Number: 4471-0382-C    Household size: 3    Budget month: November 2026\n\nLine | Description | Monthly Amount\nA | Gross business receipts (landscaping and snow removal) | $5,900.00\nB | Allowable business costs (supplies, fuel, equipment repair, insurance) | $2,488.00\nC | Net self-employment income (A minus B) | $3,412.00\nD | Other household income | $0.00\nE | Total countable gross income (C plus D) | $3,412.00\nF | Gross income limit, household of 3 | $2,888.00\nG | Result | Line E is above line F\n\nNote: Business costs that are not allowed, such as depreciation, payments on the principal of loans and personal expenses, were not subtracted on line B."
+     ]
+    }
+   ]
+  }
+ ]
+}

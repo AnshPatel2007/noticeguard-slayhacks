@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "sources": [
+    {
+      "id": "FED",
+      "title": "7 CFR 273.10 — Determining household eligibility and benefit levels",
+      "authority": "USDA Food and Nutrition Service",
+      "authority_type": "regulation",
+      "jurisdiction": "US",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol4/xhtml/CFR-2026-title7-vol4-sec273-10.html",
+      "edition": "Title 7, volume 4, revised January 1, 2026",
+      "retrieved_on": "2026-12-04",
+      "pinpoint": "§ 273.10(g)(1)(ii), Notice of denial",
+      "provenance": "GovInfo annual CFR edition. The paragraph addresses the denial basis, fair hearing and SNAP office phone. Additional instructions depend on the circumstances described there. The federal options for household-caused delay do not establish which option NY elected."
+    },
+    {
+      "id": "NY",
+      "title": "18 NYCRR 358-2.2 — Adequate notice",
+      "authority": "New York State, Title 18 Department of Social Services",
+      "authority_type": "regulation",
+      "jurisdiction": "NY",
+      "url": "https://govt.westlaw.com/nycrr/Document/I50c4325acd1711dda432a117e6e0f345",
+      "retrieved_on": "2026-12-04",
+      "pinpoint": "§ 358-2.2(a)(1), (3)–(7), (9)–(14); denial exception in (a)(2)",
+      "provenance": "West's public NYCRR compilation is unofficial. Cornell reproduces the clause text. OTDA's SNAP Source Book corroborates denial-specific administration. The State Register documents a HEAP amendment to (a)(14). The latest amendment and effective text for a particular notice date remain unverified.",
+      "supporting_citations": [
+        {"url": "https://www.law.cornell.edu/regulations/new-york/18-NYCRR-358-2.2", "pinpoint": "§ 358-2.2(a)"},
+        {"url": "https://dos.ny.gov/january-26-2022vol-xliv-issue-4#page=126", "pinpoint": "Rule Review, item 16, TDA-40-17-00002"},
+        {"url": "https://otda.ny.gov/programs/snap/SNAPSB.pdf#page=243", "pinpoint": "Section 8, printed p. 8-3, items f–i"},
+        {"url": "https://otda.ny.gov/programs/snap/SNAPSB.pdf#page=245", "pinpoint": "Section 8, printed p. 8-5, item r and Action Taken Notice"}
+      ]
+    },
+    {
+      "id": "OTDA",
+      "title": "Supplemental Nutrition Assistance Program (SNAP) Source Book",
+      "authority": "New York State Office of Temporary and Disability Assistance",
+      "authority_type": "agency_guidance",
+      "jurisdiction": "NY",
+      "url": "https://otda.ny.gov/programs/snap/snapsb.pdf#page=256",
+      "edition": "Section 8, revision 7/2025",
+      "retrieved_on": "2026-12-04",
+      "pinpoint": "§ 8.F.1.a and .c, printed p. 8-16 (PDF p. 256)",
+      "provenance": "Agency instructions identify the manual form family and explain denial reasons. The separate budget narrative instructions distinguish budget-based decisions and discuss enclosures for manual notices.",
+      "supporting_citations": [
+        {"url": "https://otda.ny.gov/programs/snap/snapsb.pdf#page=258", "pinpoint": "Section 8, ABEL Budget Narratives, printed p. 8-18 (PDF p. 258)"}
+      ]
+    },
+    {
+      "id": "FORM",
+      "title": "LDSS-3152 — Action Taken on Your Supplemental Nutrition Assistance Program (SNAP) Benefits Case",
+      "authority": "New York State Office of Temporary and Disability Assistance",
+      "authority_type": "form_specimen",
+      "jurisdiction": "NY",
+      "url": "https://otda.ny.gov/policy/directives/2016/INF/16-INF-15-Attachment-3.pdf#page=1",
+      "edition": "LDSS-3152 rev. 5/16",
+      "retrieved_on": "2026-12-04",
+      "pinpoint": "16-INF-15, attachment 3, p. 1, contact fields and action checkboxes",
+      "provenance": "Historical layout specimen. The transmittal lists the NYC version separately as attachment 4. Current district template fidelity remains unverified.",
+      "supporting_citations": [
+        {"url": "https://otda.ny.gov/policy/directives/2016/INF/16-INF-15.pdf#page=1", "pinpoint": "October 7, 2016 transmittal, p. 1, attachments 3 and 4"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "purpose": "Systems frozen before the first sealed-tier run. Any later change is post-hoc.",
+ "frozen_on": "2026-12-11",
+ "noticeguard": {
+  "engine": "ny-review-2.0.0",
+  "configuration_hash": "1024b4fb5ef0785eddd612974334ff8d8c18bfe48aefd30307c3d80a5bf527e7",
+  "semantic": "semantic-2",
+  "request_identity": "7a7ce639fcba04b9abbb54865b08b943d6e9ce8a390cbbfdff33da40a7e7a756",
+  "model": "gemini-3.1-flash-lite",
+  "settings": {
+   "temperature": 0,
+   "max_output_tokens": 2048,
+   "timeout_ms": 45000,
+   "attempts": 1
+  }
+ },
+ "baseline": {
+  "version": "oneshot-1",
+  "request_identity": "7b4c06bf4358b44745c6ce3c9004731893897c738f45fd75a7ac832586daa418",
+  "model": "gemini-3.1-flash-lite",
+  "settings": {
+   "temperature": 0,
+   "max_output_tokens": 2048,
+   "timeout_ms": 45000,
+   "attempts": 1
+  }
+ },
+ "scorer": {
+  "protocol": "2.0.0"
+ },
+ "pacing": {
+  "min_interval_s": 10.0,
+  "retries": 0
+ },
+ "sha256": {
+  "backend/app/services/review/text.py": "d1dc9350c7a3c8eee52ec6cef67e01a6bb763f6d3bc4454a09d07ba9854c4fbd",
+  "backend/app/services/review/rules.py": "adadc5e0852906696aed0394c9f03bfa9a4c46e9805566e324a1ef6c51a640fc",
+  "backend/app/services/review/pipeline.py": "1ad04892efd84a2b8d0d122f42a1f55a22a68d1821ff1e5c9c57f82effa89d33",
+  "backend/app/services/review/semantic.py": "9e5755e71a16979b555b8131668340cf553fbb97a15dcd2750c6c6ab55ee9e3a",
+  "backend/app/services/review/providers.py": "bcc7634574fa7ca0386d12ad6fce3bf6d30f5cae5d0b788a58171e9c624c1100",
+  "backend/app/services/audit/gemini.py": "a11b9c30a4076c3270fbeb4ed387e24f77aaa2d977f3ed2d3b2b7a9c2f51d243",
+  "backend/app/services/policies/contract.py": "4c7cc7470f6d378b6404ea44b4b7739868b4484249d6ccf80fc1b19380e7d1d7",
+  "backend/app/services/policies/registry.py": "e1ee71de0cd3add6748b269e8e506ad8306599cccde593008478eb4245fe9c26",
+  "backend/app/models/audit.py": "4ec05713cace83b3941f55dcb9e162160046fb72b9cc7e9193f7e374aac7b9a0",
+  "backend/app/models/synthetic_notice.py": "639d79efd565d014f676f1539e9f8b464038fe1aec72081826427760416f6e84",
+  "backend/app/services/documents/packet.py": "b95146005d3a0bf2f3330521a9a0b26575e5393320855ba1f13d9398c8b8f953",
+  "policies/ny-snap/v2/contract.json": "6f0030a5cfa1c06b3498f253f00ddf3c811775bdfc14158831deb54796b34f01",
+  "policies/ny-snap/v2/sources.json": "757286f5820039476f30b4d2080fe72f9cc69c5d9b297a79c87db9b09377263f",
+  "backend/evaluation/baseline.py": "4410f7de91ea4431e4654e17d33bfa3dfd34c3e4aabbc880de292d4ae858220d",
+  "backend/evaluation/score_v2.py": "d98ed59cb10d4cf90ec80c01b9e5dedfb7ff4cec53d4880990ff7eb708d3dfae",
+  "backend/evaluation/corpus_v2.py": "6d8f8a9809124e38ef1d623b192436b4f12a1b630ae51f118b4703cb6024f5ea",
+  "backend/evaluation/run_v2.py": "c380bab72a7c2b988f987fcdb7b42e8c55ea44b791a59f0c553d805ade19cf40",
+  "backend/evaluation/predictions.py": "b62e47466ae8ed148976444429efcae419c20af0ce57103706bf1e40e8836cb2",
+  "backend/evaluation/references.py": "6f4071a118b8677a64647bf8f57d7acfde040ad5f1d6b8bceaf910c04a25d25a",
+  "evals/v2/freeze.json": "bd604e39762393fbe96c9f743621dcb6dc011097dfabcaf0c2e74eac74a646c7",
+  "evals/v2/protocol/requirements.md": "44b75155bc2d88e2888b70eb9583fe61e3336a94d168013db7fbcdeee99abb87",
+  "backend/requirements.txt": "6ad193177cf0ff54c8bb5fa79d53c48a609545dd9f44c0589cc9d3bdde9f528c"
+ }
+}

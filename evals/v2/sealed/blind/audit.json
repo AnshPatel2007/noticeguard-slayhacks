@@ -1,0 +1,87 @@
+{
+ "S1": {
+  "model": "opus",
+  "calls": [
+   [
+    "Read",
+    "S1-unlabeled.json"
+   ],
+   [
+    "Write",
+    "S1-labels.json"
+   ],
+   [
+    "SubagentHandback",
+    ""
+   ]
+  ]
+ },
+ "S2": {
+  "model": "opus",
+  "calls": [
+   [
+    "Read",
+    "S2-unlabeled.json"
+   ],
+   [
+    "Write",
+    "S2-labels.json"
+   ],
+   [
+    "SubagentHandback",
+    ""
+   ]
+  ]
+ },
+ "S3": {
+  "model": "opus",
+  "calls": [
+   [
+    "Read",
+    "S3-unlabeled.json"
+   ],
+   [
+    "Write",
+    "S3-labels.json"
+   ],
+   [
+    "SubagentHandback",
+    ""
+   ]
+  ]
+ },
+ "S4": {
+  "model": "opus",
+  "calls": [
+   [
+    "Read",
+    "S4-unlabeled.json"
+   ],
+   [
+    "Write",
+    "S4-labels.json"
+   ],
+   [
+    "SubagentHandback",
+    ""
+   ]
+  ]
+ },
+ "S5": {
+  "model": "opus",
+  "calls": [
+   [
+    "Read",
+    "S5-unlabeled.json"
+   ],
+   [
+    "Write",
+    "S5-labels.json"
+   ],
+   [
+    "SubagentHandback",
+    ""
+   ]
+  ]
+ }
+}

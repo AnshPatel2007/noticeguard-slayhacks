@@ -1,0 +1,460 @@
+{
+  "mode": "semantic_only",
+  "engine": "9725c4bc422ba5c9ee37d0d6f365d86c29da91acde0a4134a0ac4178fd779e9a/5d406cd60a6d669017d673421a22e6a62a80ea8580bc51df75aef8022c6132f8",
+  "freeze_sha256": "644ebca4cb19526e59df85c0b47ab062d962e7cea0f5f01090ca99bc50d61ed1",
+  "split": "held_out",
+  "semantic_replay_sha256": "7f1bd82006ce7b3783dc4a8d793babf460d46f717d022c0653b9be86cd212246",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "2138843b2ef74c90763d4123a609c51fa647a84583fc4b6a0b51dfa2e3cf6ad0",
+  "settings": {
+    "temperature": 0,
+    "max_output_tokens": 1536,
+    "timeout_ms": 30000,
+    "attempts": 1
+  },
+  "outcomes": {
+    "N527": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N5210": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N522": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": [
+          {
+            "defect": "case_mismatch",
+            "clauses": [],
+            "evidence": [
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "Reason | Countable income exceeds the program limit.",
+                "start": 102,
+                "end": 154
+              },
+              {
+                "fact": "decision_basis"
+              }
+            ]
+          }
+        ]
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N525": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": [
+          {
+            "defect": "contradiction",
+            "clauses": [],
+            "evidence": [
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "This decision applies to the July application only.",
+                "start": 179,
+                "end": 230
+              },
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "This same decision applies to the August application only.",
+                "start": 231,
+                "end": 289
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "N528": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N520": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N523": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N526": {
+      "P02": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA02": {
+        "status": "not_run",
+        "findings": []
+      }
+    },
+    "N847": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N8410": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N842": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N845": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N848": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N840": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N843": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N846": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": [
+          {
+            "defect": "contradiction",
+            "clauses": [],
+            "evidence": [
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "This decision applies to the July application only.",
+                "start": 216,
+                "end": 267
+              },
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "This same decision applies to the August application only.",
+                "start": 268,
+                "end": 326
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "N529": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    }
+  }
+}

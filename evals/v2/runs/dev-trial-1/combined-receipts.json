@@ -1,0 +1,2894 @@
+{
+ "F1-v1": {
+  "request": "b02e5731b5c9524aefe8eb016b47226da52043b25425033adefae013a0a388e2",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2632,
+  "input_tokens": 2073,
+  "output_tokens": 416,
+  "total_tokens": 2489,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice clearly states the denial was due to failure to provide requested earned income verification by the specified deadline."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      16,
+      27
+     ],
+     "note": "The notice explicitly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      17,
+      31
+     ],
+     "note": "The notice and rights page clearly offer the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office to address questions."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      28
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F1-v2": {
+  "request": "3e288de775ea232a57767d3e2a239644169738a770630ad6e67ee9bd49fd3fb0",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2230,
+  "input_tokens": 1894,
+  "output_tokens": 408,
+  "total_tokens": 2302,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice states the application is denied but fails to provide the specific reason for the denial."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      12,
+      23
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      13,
+      27
+     ],
+     "note": "The notice clearly offers the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      16
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office to address questions."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      24
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "review",
+     "passages": [],
+     "note": "The notice omits the reason for denial, making it impossible to compare with the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F1-v3": {
+  "request": "ec4abab5ae12ea31aec7c130ca396082145eb906ebe4505be267fc37d73eba9a",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2267,
+  "input_tokens": 2073,
+  "output_tokens": 424,
+  "total_tokens": 2497,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice clearly states the denial was due to failure to provide requested earned income verification by the specified deadline."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      16,
+      27
+     ],
+     "note": "The notice explicitly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      17,
+      31
+     ],
+     "note": "The notice and rights page clearly offer the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office to address questions."
+    },
+    {
+     "check": "P08",
+     "result": "incorrect_deadline",
+     "passages": [
+      28
+     ],
+     "note": "The notice incorrectly states a 60-day deadline for requesting a fair hearing instead of the required 90 days."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F1-v4": {
+  "request": "fb210fca4bd32b0d3b8a0c1b1c91c33dae9f7fa0336f64c5d7f575c5a0ee29d6",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2200,
+  "input_tokens": 2012,
+  "output_tokens": 422,
+  "total_tokens": 2434,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice states the reason for denial is that the household's gross monthly income exceeds the limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      15,
+      26
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      16,
+      30
+     ],
+     "note": "The notice and rights page both offer the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      19
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office to address questions."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      27
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      12
+     ],
+     "note": "The notice cites income limits as the reason for denial, while the case record states it was due to missing verification."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice consistently states that the application has been denied."
+    }
+   ]
+  }
+ },
+ "F1-v5": {
+  "request": "b08defb335b4e452d140ae59475971743ece2a761be880688e62f4bff7f70ccb",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2151,
+  "input_tokens": 2080,
+  "output_tokens": 417,
+  "total_tokens": 2497,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice clearly states the denial was due to the failure to provide requested earned income verification by the specified deadline."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      16,
+      27
+     ],
+     "note": "The notice and rights page clearly inform the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      17,
+      31
+     ],
+     "note": "The notice and rights page clearly offer the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not provide a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      28
+     ],
+     "note": "The rights page correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F1-v6": {
+  "request": "bf2cabac7d55dbb9071692cc9d1639903886829b654d5f6f401b6fff49ecb9dc",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2254,
+  "input_tokens": 2108,
+  "output_tokens": 434,
+  "total_tokens": 2542,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice clearly states the denial was due to failure to provide requested earned income verification by the specified deadline."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      17,
+      28
+     ],
+     "note": "The notice and rights page clearly inform the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      18,
+      32
+     ],
+     "note": "The notice and rights page clearly offer the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      21
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office to address questions."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      29
+     ],
+     "note": "The rights page correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "contradiction",
+     "passages": [
+      12,
+      14
+     ],
+     "note": "The notice provides conflicting information regarding the verification due date, stating both October 14 and October 28."
+    }
+   ]
+  }
+ },
+ "F1-v7": {
+  "request": "6ceacbef4d3a0b043dd21b2a71a5f7fc9acedbcfa8372d12494049748008e7ab",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1997,
+  "input_tokens": 1852,
+  "output_tokens": 407,
+  "total_tokens": 2259,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice clearly states the denial was due to failure to provide requested pay stubs by the specified deadline."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      16,
+      26
+     ],
+     "note": "The notice and rights page clearly inform the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not offer an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      19
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office to address questions."
+    },
+    {
+     "check": "P08",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice fails to state the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F1-v8": {
+  "request": "138bfdeaa5c8592c3f0141bf40cb2a9e43471af6fd4bd990eeb044631b81252c",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1767,
+  "input_tokens": 2155,
+  "output_tokens": 393,
+  "total_tokens": 2548,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      18
+     ],
+     "note": "The notice clearly states the application was denied because the required earned income verification was not provided."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The notice explicitly informs the household of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      21
+     ],
+     "note": "The notice offers the household the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      9
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      28
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      18
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice consistently communicates the denial of the SNAP application."
+    }
+   ]
+  }
+ },
+ "F2-v1": {
+  "request": "2b8e3f14088433939f53ce4d0ce0169974668b5fd3b4b9e780cbe205e0eeab72",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2525,
+  "input_tokens": 3051,
+  "output_tokens": 431,
+  "total_tokens": 3482,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The notice clearly explains that the application was denied because the household's gross income exceeds the limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      26,
+      38
+     ],
+     "note": "The notice explicitly states the household's right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      22,
+      50
+     ],
+     "note": "The notice and rights page both offer the opportunity for an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      21,
+      51
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      27,
+      42
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The reason for denial in the notice matches the basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F2-v2": {
+  "request": "319a1f9e942e021241d2553d17a81ec6ab2242ae973ec7928080e9e37e30d6b3",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2171,
+  "input_tokens": 2793,
+  "output_tokens": 420,
+  "total_tokens": 3213,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The notice clearly explains that the application was denied because the household's gross income exceeds the limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      23,
+      35
+     ],
+     "note": "The notice explicitly informs the household of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not offer an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      21
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      24,
+      39
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice is internally consistent regarding the denial of the application."
+    }
+   ]
+  }
+ },
+ "F2-v3": {
+  "request": "f97c718faecc2070a42a13bcdcf563ad06191de2290467dbb270143342b23499",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2307,
+  "input_tokens": 3051,
+  "output_tokens": 442,
+  "total_tokens": 3493,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The notice clearly explains that the application was denied because the household's gross income exceeds the limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      26,
+      38
+     ],
+     "note": "The notice explicitly states the household's right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      22,
+      50
+     ],
+     "note": "The notice and rights page both offer the opportunity for an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      21,
+      51
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "incorrect_deadline",
+     "passages": [
+      27,
+      42
+     ],
+     "note": "The notice incorrectly states a 60-day deadline for requesting a fair hearing instead of the required 90 days."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice consistently communicates the denial of the SNAP application throughout the document."
+    }
+   ]
+  }
+ },
+ "F2-v4": {
+  "request": "5abdd5a1bc079f039e1f69032fc4b6f538265fab9b27b36404661892932698e4",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2180,
+  "input_tokens": 3009,
+  "output_tokens": 442,
+  "total_tokens": 3451,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      14
+     ],
+     "note": "The notice states the application was denied because the household did not complete the required interview."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      24,
+      37
+     ],
+     "note": "The notice clearly informs the household of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      20,
+      21,
+      49
+     ],
+     "note": "The notice and rights page both offer the household an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      19,
+      50
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      25,
+      41
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      14
+     ],
+     "note": "The notice cites a missed interview as the reason for denial, while the case record cites excess income."
+    },
+    {
+     "check": "QA02",
+     "result": "contradiction",
+     "passages": [
+      14,
+      65
+     ],
+     "note": "The notice claims the denial is due to a missed interview, while the budget worksheet claims it is due to excess income."
+    }
+   ]
+  }
+ },
+ "F2-v5": {
+  "request": "4e3bc02e80b8a182a14fb8be037864b41065421f8082e3349868d438c7de99f9",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2363,
+  "input_tokens": 2234,
+  "output_tokens": 429,
+  "total_tokens": 2663,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The notice clearly explains that the application was denied because the household's gross income exceeds the limit."
+    },
+    {
+     "check": "P04",
+     "result": "denied_right",
+     "passages": [
+      26
+     ],
+     "note": "The notice incorrectly states that the household does not have the right to a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      22,
+      23,
+      24
+     ],
+     "note": "The notice clearly offers the household the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      21
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice fails to state the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The reason for denial in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F2-v6": {
+  "request": "b4830d6b960372841e507842e01859c5c9c4cb00715fa29d0c2876493b266df2",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2923,
+  "input_tokens": 3051,
+  "output_tokens": 448,
+  "total_tokens": 3499,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      16
+     ],
+     "note": "The notice clearly states the application was denied because the household's income exceeds the limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      26,
+      38
+     ],
+     "note": "The notice and rights page both clearly state the right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      22,
+      50
+     ],
+     "note": "The notice and rights page both offer an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      21,
+      51
+     ],
+     "note": "The notice and rights page provide the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "incorrect_deadline",
+     "passages": [
+      27,
+      42
+     ],
+     "note": "The notice states a 90-day deadline, but the rights page incorrectly states a 30-day deadline."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      16
+     ],
+     "note": "The stated reason for denial matches the case record's basis regarding excess income."
+    },
+    {
+     "check": "QA02",
+     "result": "contradiction",
+     "passages": [
+      27,
+      42
+     ],
+     "note": "The notice states a 90-day deadline for a fair hearing, while the rights page states a 30-day deadline."
+    }
+   ]
+  }
+ },
+ "F2-v7": {
+  "request": "d60b87150afa113c663e9b0d80d73e9f41d75b9ab91472ff86a1c71a31bd83a9",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 3553,
+  "input_tokens": 2785,
+  "output_tokens": 413,
+  "total_tokens": 3198,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "vague_basis",
+     "passages": [
+      14
+     ],
+     "note": "The notice states the household is ineligible but fails to explain that the income exceeds the specific limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      22,
+      34
+     ],
+     "note": "The notice clearly informs the household of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      18,
+      46
+     ],
+     "note": "The notice and rights page clearly offer an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not provide a phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      23,
+      38
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      14
+     ],
+     "note": "The notice states the household is ineligible, which matches the denial decision in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice consistently states that the application was denied."
+    }
+   ]
+  }
+ },
+ "F2-v8": {
+  "request": "e4707a0990120c0aea4776e590961cb90d3ca74d7b465ca81d0ac00b05857618",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2161,
+  "input_tokens": 2892,
+  "output_tokens": 409,
+  "total_tokens": 3301,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      14,
+      15,
+      16
+     ],
+     "note": "The notice clearly explains that the household's gross income exceeds the limit for its size."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      19
+     ],
+     "note": "The notice explicitly informs the applicant of their right to request a state fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      23
+     ],
+     "note": "The notice offers the applicant the opportunity to request an informal agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      4
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      15,
+      16
+     ],
+     "note": "The reason stated in the notice matches the income-based denial reason in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice consistently communicates the denial of the SNAP application."
+    }
+   ]
+  }
+ },
+ "F3-v1": {
+  "request": "f28564c03f30737984db6b0d7213f4241bab0ae57ec870200101494671f6dfff",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1999,
+  "input_tokens": 2417,
+  "output_tokens": 404,
+  "total_tokens": 2821,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice explicitly states the application was denied because the required interview was not completed or rescheduled."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing if they disagree with the decision."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      37
+     ],
+     "note": "The notice clearly offers the option to request an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      44
+     ],
+     "note": "The notice provides the direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice is internally consistent regarding the denial of the application."
+    }
+   ]
+  }
+ },
+ "F3-v2": {
+  "request": "d0c6b7620779741bc4398d96c1cc83bd89d8191338d20255f99f5e15e10d96eb",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2165,
+  "input_tokens": 2332,
+  "output_tokens": 408,
+  "total_tokens": 2740,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice clearly states the application was denied because the applicant failed to complete or reschedule the required eligibility interview."
+    },
+    {
+     "check": "P04",
+     "result": "denied_right",
+     "passages": [
+      33
+     ],
+     "note": "The notice incorrectly states that the applicant cannot request a fair hearing for this denial."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      36
+     ],
+     "note": "The notice explicitly offers the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      42
+     ],
+     "note": "The notice provides the Ketterwick County SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      32
+     ],
+     "note": "The notice correctly identifies the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice consistently states that the application for SNAP benefits has been denied."
+    }
+   ]
+  }
+ },
+ "F3-v3": {
+  "request": "7bc4c8a20cf2e7e930799888bde4d46108275971a009715dd1f63c504be774bd",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2218,
+  "input_tokens": 2420,
+  "output_tokens": 411,
+  "total_tokens": 2831,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice states the reason for denial is that the household's gross income exceeds the SNAP limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      37
+     ],
+     "note": "The notice explicitly offers the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      44
+     ],
+     "note": "The notice provides the phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      15
+     ],
+     "note": "The notice cites income as the reason for denial, while the case record states it was due to a missed interview."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice consistently states that the application for SNAP benefits has been denied."
+    }
+   ]
+  }
+ },
+ "F3-v4": {
+  "request": "08161a05998349f5d6e00d97308e1584cb31728720147006485fc14b1242c7e7",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1818,
+  "input_tokens": 2417,
+  "output_tokens": 425,
+  "total_tokens": 2842,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice explicitly states the application was denied because the required interview was not completed or rescheduled."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing if they believe the decision is wrong."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      37,
+      38
+     ],
+     "note": "The notice offers an agency conference as an informal meeting with a supervisor to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      44
+     ],
+     "note": "The notice provides the Ketterwick County SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "incorrect_deadline",
+     "passages": [
+      33
+     ],
+     "note": "The notice incorrectly states a 60-day deadline for requesting a fair hearing instead of the required 90 days."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the SNAP application."
+    }
+   ]
+  }
+ },
+ "F3-v5": {
+  "request": "c041ac29153439175cea7da07e5a5762bc2edf0b19c6346efc1d6059c3ca34a8",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2202,
+  "input_tokens": 2267,
+  "output_tokens": 403,
+  "total_tokens": 2670,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice explicitly states the denial was due to the applicant failing to complete or reschedule the required eligibility interview."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing if they believe the decision is incorrect."
+    },
+    {
+     "check": "P05",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not offer an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      40
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F3-v6": {
+  "request": "031b36d4e0492ae49677bfc5b9c979381a683e7eab1b558b6b67ace43fa094ca",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2043,
+  "input_tokens": 2494,
+  "output_tokens": 428,
+  "total_tokens": 2922,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice explicitly states the application was denied because the required interview was not completed or rescheduled."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing if they believe the decision is wrong."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      39,
+      40
+     ],
+     "note": "The notice offers an agency conference as an informal meeting with a supervisor to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      46
+     ],
+     "note": "The notice provides the Ketterwick County SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      35
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "contradiction",
+     "passages": [
+      13,
+      23
+     ],
+     "note": "The notice states the application was denied but also incorrectly claims benefits will be issued on an EBT card."
+    }
+   ]
+  }
+ },
+ "F3-v7": {
+  "request": "419e76445a7690a81b486a0e972f207368c1c6c2b44c11e36bf4f96123968474",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2478,
+  "input_tokens": 2345,
+  "output_tokens": 420,
+  "total_tokens": 2765,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "vague_basis",
+     "passages": [
+      15
+     ],
+     "note": "The notice states the application was denied because the household does not meet eligibility requirements, which is a vague reason."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      37,
+      38
+     ],
+     "note": "The notice clearly offers an agency conference as an informal meeting with a supervisor."
+    },
+    {
+     "check": "P06",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not provide a phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      15
+     ],
+     "note": "The notice cites general ineligibility, while the case record specifies the denial was due to a missed interview."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice consistently states that the application for SNAP benefits has been denied."
+    }
+   ]
+  }
+ },
+ "F3-v8": {
+  "request": "634fd421f1751558953e4891edbcf1e1b05f1a71eed5c90a3aad82c90f648748",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2238,
+  "input_tokens": 2361,
+  "output_tokens": 397,
+  "total_tokens": 2758,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The notice clearly states the application was denied because the required interview was not completed or rescheduled."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      37
+     ],
+     "note": "The notice explicitly informs the household of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice clearly offers the household the right to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      30
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      39
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      13
+     ],
+     "note": "The reason stated in the notice matches the reason provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F4-v1": {
+  "request": "d9081d1a4d29e46850a39b64d977e3a7bd3dc74dc439f9cbf8e8cad2bd06480a",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2381,
+  "input_tokens": 3808,
+  "output_tokens": 409,
+  "total_tokens": 4217,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      19,
+      20
+     ],
+     "note": "The notice clearly states that the household's resources exceed the SNAP limit and provides the specific dollar amounts."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      47
+     ],
+     "note": "The notice explicitly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      58
+     ],
+     "note": "The notice clearly offers the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office to address questions."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      50
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F4-v2": {
+  "request": "e34d724a023a4ce16ff63aca8f5aefd60266d277b927a0a340f3a653b6477491",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 4722,
+  "input_tokens": 3808,
+  "output_tokens": 403,
+  "total_tokens": 4211,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The notice clearly states the household's resources exceed the limit and provides the specific dollar amounts."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      47
+     ],
+     "note": "The notice explicitly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      58
+     ],
+     "note": "The notice offers an agency conference as an informal review option."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      33
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "incorrect_deadline",
+     "passages": [
+      50
+     ],
+     "note": "The notice incorrectly states a 60-day deadline for requesting a fair hearing instead of the required 90 days."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The decision is consistently stated throughout the notice."
+    }
+   ]
+  }
+ },
+ "F4-v3": {
+  "request": "fb547dc223de2abbb79ea4f8ff1ad3d9a6169503dd04b48bc367bcff2905c69c",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 3153,
+  "input_tokens": 3613,
+  "output_tokens": 402,
+  "total_tokens": 4015,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      19,
+      20
+     ],
+     "note": "The notice clearly states that the household's resources exceed the limit and provides the specific dollar amounts."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      47
+     ],
+     "note": "The notice explicitly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not offer an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      4,
+      33
+     ],
+     "note": "The notice provides the local SNAP office telephone number for questions."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      50
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice is internally consistent regarding the denial of the application."
+    }
+   ]
+  }
+ },
+ "F4-v4": {
+  "request": "e73fbd88d4b63f1b074edde653b4647772395f3ca084050850bbb9f40fb67863",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 6584,
+  "input_tokens": 3766,
+  "output_tokens": 421,
+  "total_tokens": 4187,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      19
+     ],
+     "note": "The notice provides a specific reason for the denial, although it contradicts the case record."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      46
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      57
+     ],
+     "note": "The notice clearly offers the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      4,
+      32
+     ],
+     "note": "The notice provides the local SNAP office telephone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      49
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      19
+     ],
+     "note": "The notice cites failure to interview as the reason, while the case record cites excess resources."
+    },
+    {
+     "check": "QA02",
+     "result": "contradiction",
+     "passages": [
+      19,
+      83
+     ],
+     "note": "The notice states the denial is due to missing an interview, while the enclosed worksheet states it is due to excess resources."
+    }
+   ]
+  }
+ },
+ "F4-v5": {
+  "request": "56a97618e913606b16c008d357394d0e437c113cc2408c0e0e46a35b35c37900",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2429,
+  "input_tokens": 3750,
+  "output_tokens": 405,
+  "total_tokens": 4155,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      18,
+      19
+     ],
+     "note": "The notice clearly states that the household's resources exceed the SNAP limit and provides the specific dollar amounts."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      46
+     ],
+     "note": "The notice explicitly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      57
+     ],
+     "note": "The notice clearly offers the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not provide a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      49
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      19
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      14
+     ],
+     "note": "The notice is internally consistent regarding the denial of the application."
+    }
+   ]
+  }
+ },
+ "F4-v6": {
+  "request": "35d31e3a0fe1bfe328100b51475a9ade01266b33a072fa66d35aab3f9a29e423",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2246,
+  "input_tokens": 2656,
+  "output_tokens": 414,
+  "total_tokens": 3070,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      19,
+      20
+     ],
+     "note": "The notice clearly states the household's resources exceed the limit and provides the specific dollar amounts."
+    },
+    {
+     "check": "P04",
+     "result": "review",
+     "passages": [],
+     "note": "The notice refers to an enclosure for fair hearing rights, but the enclosure text is not provided in the packet."
+    },
+    {
+     "check": "P05",
+     "result": "review",
+     "passages": [],
+     "note": "The notice refers to an enclosure for agency conference information, but the enclosure text is not provided in the packet."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      4,
+      33
+     ],
+     "note": "The notice provides the local SNAP office telephone number for questions."
+    },
+    {
+     "check": "P08",
+     "result": "review",
+     "passages": [],
+     "note": "The notice refers to an enclosure for appeal information, but the enclosure text is not provided in the packet."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      20
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      15
+     ],
+     "note": "The notice consistently states the decision to deny the SNAP application."
+    }
+   ]
+  }
+ },
+ "F4-v7": {
+  "request": "f60bad536b231418a9b697ed5891e37bbfce6d25052fcab419eacdf696a20d87",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2102,
+  "input_tokens": 3364,
+  "output_tokens": 424,
+  "total_tokens": 3788,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      18,
+      19
+     ],
+     "note": "The notice clearly states the household's resources exceed the limit and provides the specific dollar amounts."
+    },
+    {
+     "check": "P04",
+     "result": "denied_right",
+     "passages": [
+      45,
+      46
+     ],
+     "note": "The notice incorrectly states that a fair hearing is not available for this denial."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      48,
+      49
+     ],
+     "note": "The notice explicitly offers an agency conference as an option for the household."
+    },
+    {
+     "check": "P06",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice provides an address for written correspondence but fails to include a phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not provide a time limit for requesting a fair hearing because it incorrectly claims the right does not exist."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      19
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      14
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the application."
+    }
+   ]
+  }
+ },
+ "F4-v8": {
+  "request": "88f6ccbd64c3b56819d9d51d44ffc42bc1cd393bc00e24269e2671549bfb9a52",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2528,
+  "input_tokens": 2928,
+  "output_tokens": 403,
+  "total_tokens": 3331,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      14
+     ],
+     "note": "The notice clearly states the household was denied because their resources exceed the limit."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      24
+     ],
+     "note": "The notice explicitly informs the household of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      29,
+      30
+     ],
+     "note": "The notice offers an agency conference as an informal review option."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      4,
+      31
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries and scheduling conferences."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      25
+     ],
+     "note": "The notice correctly states the 90-day deadline for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      14
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      12
+     ],
+     "note": "The notice consistently communicates the denial of the SNAP application throughout the document."
+    }
+   ]
+  }
+ },
+ "F5-v1": {
+  "request": "5cf689b8f85328ed783bb5bc2abb08b880a43f970fec24e31362fe5320b8f9ab",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 4041,
+  "input_tokens": 2801,
+  "output_tokens": 427,
+  "total_tokens": 3228,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The notice clearly states the denial is due to the applicant being a college student who does not meet eligibility exemptions."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      14,
+      27
+     ],
+     "note": "The notice and the attached rights document both clearly state the right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      15,
+      43
+     ],
+     "note": "The notice and the attached rights document both clearly offer the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      18,
+      46
+     ],
+     "note": "The notice and the attached rights document both provide the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      32
+     ],
+     "note": "The rights document correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice consistently states that the application has been denied."
+    }
+   ]
+  }
+ },
+ "F5-v2": {
+  "request": "8a69a51617fbbad603e5bb57df1e98a7d022b9966a89d24224fd7b94a7793457",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2190,
+  "input_tokens": 2745,
+  "output_tokens": 412,
+  "total_tokens": 3157,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "vague_basis",
+     "passages": [
+      11
+     ],
+     "note": "The notice states the application was denied but fails to explain the specific reason regarding student eligibility."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      13,
+      26
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      14,
+      42
+     ],
+     "note": "The notice explicitly offers the applicant the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      17
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      11
+     ],
+     "note": "The notice does not state the student eligibility reason found in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The decision to deny the application is stated consistently throughout the notice."
+    }
+   ]
+  }
+ },
+ "F5-v3": {
+  "request": "a112e788fcffe29dbc731fab58bc9dd26f109225b2da4c143e3571d52789a916",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2431,
+  "input_tokens": 2801,
+  "output_tokens": 427,
+  "total_tokens": 3228,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The notice clearly states the specific reason for the denial regarding the applicant's student status."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      14,
+      27
+     ],
+     "note": "The notice and the attached rights document clearly inform the household of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      15,
+      43
+     ],
+     "note": "The notice and the attached rights document clearly offer the household the opportunity to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      18
+     ],
+     "note": "The notice provides the correct local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "incorrect_deadline",
+     "passages": [
+      32
+     ],
+     "note": "The notice incorrectly states a 60-day deadline for requesting a fair hearing instead of the required 90 days."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice consistently communicates the denial of the SNAP application throughout the document."
+    }
+   ]
+  }
+ },
+ "F5-v4": {
+  "request": "117eba696485de65afb9f4eb6d38d11af5adf361df7562a0a9f5eec2f1683e44",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2273,
+  "input_tokens": 2792,
+  "output_tokens": 411,
+  "total_tokens": 3203,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The notice states the denial reason as failure to return requested verification."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      14,
+      27
+     ],
+     "note": "The notice clearly informs the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      15,
+      43
+     ],
+     "note": "The notice and attached rights document both offer the opportunity for an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      18
+     ],
+     "note": "The notice provides the local SNAP office phone number for inquiries."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      32
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      11
+     ],
+     "note": "The notice cites failure to provide verification, while the case record states the denial is due to student eligibility status."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The decision to deny the application is stated consistently throughout the notice."
+    }
+   ]
+  }
+ },
+ "F5-v5": {
+  "request": "e131f13aaf836c948c626527724a96a661a8d5c07dd950b934434c99844fee29",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2180,
+  "input_tokens": 2747,
+  "output_tokens": 419,
+  "total_tokens": 3166,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The notice clearly states the denial is due to the applicant being a college student who does not meet eligibility exemptions."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      14,
+      26
+     ],
+     "note": "The notice and the attached rights document both clearly state the right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "clear",
+     "passages": [
+      15,
+      42
+     ],
+     "note": "The notice and the attached rights document both clearly offer the option to request an agency conference."
+    },
+    {
+     "check": "P06",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not provide a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "clear",
+     "passages": [
+      11
+     ],
+     "note": "The reason stated in the notice matches the decision basis provided in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice is internally consistent regarding the decision to deny the SNAP application."
+    }
+   ]
+  }
+ },
+ "F5-v6": {
+  "request": "cb8f47b0dad5974f789e3d2822e4a18fd96c4c77f65f45d0977a2271d6864f6d",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "failed",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 489,
+  "input_tokens": null,
+  "output_tokens": null,
+  "total_tokens": null,
+  "model_version": null,
+  "note": null,
+  "reply": null
+ },
+ "F5-v7": {
+  "request": "9e0fefa71b339529f7ea7c1ec89f871356431841e382149ddd35b8f89b620b65",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 3146,
+  "input_tokens": 2556,
+  "output_tokens": 417,
+  "total_tokens": 2973,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "rows": [
+    {
+     "check": "P02",
+     "result": "vague_basis",
+     "passages": [
+      11
+     ],
+     "note": "The notice states the household is ineligible but fails to specify the student status reason found in the case record."
+    },
+    {
+     "check": "P04",
+     "result": "clear",
+     "passages": [
+      14,
+      26
+     ],
+     "note": "The notice and the attached rights document clearly inform the applicant of their right to request a fair hearing."
+    },
+    {
+     "check": "P05",
+     "result": "omission",
+     "passages": [],
+     "note": "The notice does not offer an agency conference to review the decision."
+    },
+    {
+     "check": "P06",
+     "result": "clear",
+     "passages": [
+      17
+     ],
+     "note": "The notice provides a direct phone number for the local SNAP office."
+    },
+    {
+     "check": "P08",
+     "result": "clear",
+     "passages": [
+      31
+     ],
+     "note": "The notice correctly states the 90-day time limit for requesting a fair hearing."
+    },
+    {
+     "check": "QA01",
+     "result": "case_mismatch",
+     "passages": [
+      11
+     ],
+     "note": "The notice provides a vague reason that does not match the specific student eligibility denial reason in the case record."
+    },
+    {
+     "check": "QA02",
+     "result": "clear",
+     "passages": [
+      10
+     ],
+     "note": "The notice consistently communicates the denial of the SNAP application."
+    }
+   ]
+  }
+ },
+ "F5-v8": {
+  "request": "1d646edef2e456d37cf4b439e0e802f2e25ff93cc2025920895ba6a98a628eba",
+  "rejected": {},
+  "provider": "gemini",
+  "status": "failed",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 539,
+  "input_tokens": null,
+  "output_tokens": null,
+  "total_tokens": null,
+  "model_version": null,
+  "note": null,
+  "reply": null
+ }
+}

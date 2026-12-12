@@ -1,0 +1,14 @@
+{
+  "agent_id": "a39b0e309aa4c1a6a",
+  "agent_type": "web-fetch",
+  "model": "sonnet",
+  "tool_calls": [
+    {
+      "name": "SubagentHandback",
+      "input_keys": [
+        "message"
+      ]
+    }
+  ],
+  "report_sha256": "f0fa77482e9afa3bc3f68964e0ce37c31c86c5a0e3a694a6849bf8e0077ad259"
+}

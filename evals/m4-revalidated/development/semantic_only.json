@@ -1,0 +1,425 @@
+{
+  "mode": "semantic_only",
+  "engine": "9725c4bc422ba5c9ee37d0d6f365d86c29da91acde0a4134a0ac4178fd779e9a/5d406cd60a6d669017d673421a22e6a62a80ea8580bc51df75aef8022c6132f8",
+  "freeze_sha256": "644ebca4cb19526e59df85c0b47ab062d962e7cea0f5f01090ca99bc50d61ed1",
+  "split": "development",
+  "semantic_replay_sha256": "7e8e962906d5137e42ace9c2988bebf669fba5505e890c9b30e66e8d8e1b709e",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "2138843b2ef74c90763d4123a609c51fa647a84583fc4b6a0b51dfa2e3cf6ad0",
+  "settings": {
+    "temperature": 0,
+    "max_output_tokens": 1536,
+    "timeout_ms": 30000,
+    "attempts": 1
+  },
+  "outcomes": {
+    "N187": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N1810": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N182": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N185": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N188": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N180": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N183": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N186": {
+      "P02": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA02": {
+        "status": "not_run",
+        "findings": []
+      }
+    },
+    "N377": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N3710": {
+      "P02": {
+        "status": "assessed",
+        "findings": [
+          {
+            "defect": "vague_basis",
+            "clauses": [
+              "FED:7 CFR 273.10(g)(1)(ii)"
+            ],
+            "evidence": [
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "You do not meet program requirements.",
+                "start": 133,
+                "end": 170
+              }
+            ]
+          }
+        ]
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": [
+          {
+            "defect": "case_mismatch",
+            "clauses": [],
+            "evidence": [
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "You do not meet program requirements.",
+                "start": 133,
+                "end": 170
+              },
+              {
+                "fact": "decision_basis"
+              }
+            ]
+          }
+        ]
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N372": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N375": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N378": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": [
+          {
+            "defect": "case_mismatch",
+            "clauses": [],
+            "evidence": [
+              {
+                "page": [
+                  1,
+                  1
+                ],
+                "quote": "We denied your application because you missed your interview.",
+                "start": 133,
+                "end": 194
+              },
+              {
+                "fact": "decision_basis"
+              }
+            ]
+          }
+        ]
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    },
+    "N370": {
+      "P02": {
+        "status": "abstained",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "abstained",
+        "findings": []
+      },
+      "QA02": {
+        "status": "abstained",
+        "findings": []
+      }
+    },
+    "N373": {
+      "P02": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA02": {
+        "status": "not_run",
+        "findings": []
+      }
+    },
+    "N376": {
+      "P02": {
+        "status": "assessed",
+        "findings": []
+      },
+      "P04": {
+        "status": "not_run",
+        "findings": []
+      },
+      "P06": {
+        "status": "not_run",
+        "findings": []
+      },
+      "QA01": {
+        "status": "assessed",
+        "findings": []
+      },
+      "QA02": {
+        "status": "assessed",
+        "findings": []
+      }
+    }
+  }
+}

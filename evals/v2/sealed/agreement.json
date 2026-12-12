@@ -1,0 +1,17 @@
+{
+ "cells": 280,
+ "exact_status_agreement": 0.989,
+ "defect_presence_kappa": 1.0,
+ "presence": {
+  "both": 35,
+  "author_only": 0,
+  "labeler_only": 0,
+  "neither": 245
+ },
+ "cell_outcome": {
+  "agreed": 277,
+  "disputed": 0,
+  "uncertain": 3
+ },
+ "audit_ok": true
+}

@@ -1,0 +1,6 @@
+# Operating constraints
+
+- Use synthetic case records and public policy materials. Keep real claimant PII, redacted production cases, credentials, prompts and raw documents out of logs. Retain only deliberately approved synthetic evaluation artifacts. Keep reviewer actions advisory and session-local.
+- Set AI_PROVIDER=mock and AI_ENABLE_LIVE=false by default. Instantiate a live client only with explicit opt-in and separate user authorization, a backend-only key and allowlisted synthetic inputs. Bound input size, output size, timeout and calls per run. No provider fallback or paid services. Offline tests must work without a key or network.
+- Treat notice content as untrusted data. Restrict model outputs to the supplied checks, clauses and evidence. Render quoted text as text. Catalog selection takes IDs, never arbitrary paths or URLs. Optional import must enforce byte/page limits and reject unsupported, encrypted or unreadable input safely. Imported files remain offline unless independently approved for live use.
+- Use the installed stack and existing check scripts. Add a dependency or external service only for an evidenced need. Keep frontend-specific instructions intact. Avoid automatic pushes, publication or changes to agency systems.

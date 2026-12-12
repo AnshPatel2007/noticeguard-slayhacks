@@ -1,0 +1,23 @@
+# Render Blueprint for the NoticeGuard API (free web service). See docs/DEPLOY.md.
+# The public backend never gets a Gemini key: it plays back recorded judgments, checks
+# visitor text with rules only, and verifies AI replies produced on the visitor's device.
+services:
+  - type: web
+    name: noticeguard-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: AI_PROVIDER
+        value: mock
+      - key: AI_ENABLE_LIVE
+        value: "false"
+      # The exact frontend origin, for example https://noticeguard.vercel.app (set in the dashboard).
+      - key: ALLOWED_ORIGINS
+        sync: false

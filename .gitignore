@@ -1,0 +1,60 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+
+# Local data and sensitive uploads
+data/private/
+data/uploads/
+data/raw/
+uploads/
+*.sqlite
+*.sqlite3
+*.db
+
+# Evaluation artifacts
+evals/results/
+
+# Testing
+playwright-report/
+test-results/
+
+# Logs
+*.log
+logs/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local AI agent settings
+.claude/settings.local.json
+
+# Python coverage and development artifacts
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/

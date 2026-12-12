@@ -1,0 +1,2038 @@
+{
+ "system": "ai/semantic-2",
+ "tier": "development",
+ "freeze_sha256": "bd604e39762393fbe96c9f743621dcb6dc011097dfabcaf0c2e74eac74a646c7",
+ "model": "gemini-3.1-flash-lite",
+ "configuration": "7a7ce639fcba04b9abbb54865b08b943d6e9ce8a390cbbfdff33da40a7e7a756",
+ "notes": "provider=recorded",
+ "outcomes": {
+  "F1-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F1-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F1-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You must request a fair hearing within 60 days of the date of this notice.",
+        "start": 245,
+        "end": 319
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F1-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your application is denied because your household's gross monthly income is over the limit for a household of your size.",
+        "start": 519,
+        "end": 639
+       },
+       {
+        "fact": "decision_basis"
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F1-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F1-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.",
+        "start": 519,
+        "end": 674
+       },
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "The due date on that request was October 28, 2026.",
+        "start": 745,
+        "end": 795
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "F1-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F1-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F2-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F2-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         3,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F2-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "You must ask within 60 days of the date of this notice.",
+        "start": 1191,
+        "end": 1246
+       },
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "Your request must be made within 60 days of the date on this notice.",
+        "start": 366,
+        "end": 434
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F2-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household did not complete the required interview, so we could not decide that your household is eligible.",
+        "start": 463,
+        "end": 574
+       },
+       {
+        "fact": "decision_basis"
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household did not complete the required interview, so we could not decide that your household is eligible.",
+        "start": 463,
+        "end": 574
+       },
+       {
+        "page": [
+         3,
+         1
+        ],
+        "quote": "Result: Gross income is above the limit.",
+        "start": 401,
+        "end": 441
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "F2-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "denied_right",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)",
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Because this denial is based on the income limit, you do not have the right to a fair hearing about this decision.",
+        "start": 1092,
+        "end": 1206
+       }
+      ]
+     }
+    ]
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F2-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "You must ask within 90 days of the date of this notice.",
+        "start": 1191,
+        "end": 1246
+       },
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "Your request must be made within 30 days of the date on this notice.",
+        "start": 366,
+        "end": 434
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "F2-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Based on the information we have, your household is not eligible for SNAP benefits at this time.",
+        "start": 463,
+        "end": 559
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         3,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F2-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F3-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F3-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "denied_right",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)",
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You cannot request a fair hearing about this denial because it was based on a missed interview.",
+        "start": 343,
+        "end": 438
+       }
+      ]
+     }
+    ]
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F3-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Reason for decision | Your application is denied because your household's gross income is above the SNAP limit for a household of three.",
+        "start": 450,
+        "end": 586
+       },
+       {
+        "fact": "decision_basis"
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F3-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You must request a fair hearing within 60 days of the date of this notice.",
+        "start": 327,
+        "end": 401
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F3-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F3-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Decision | Your application for SNAP benefits has been denied.",
+        "start": 352,
+        "end": 414
+       },
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your SNAP benefits will be issued on an EBT card within 7 days of the date of this notice.",
+        "start": 997,
+        "end": 1087
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "F3-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Reason for decision | Your application is denied because your household does not meet the eligibility requirements for SNAP.",
+        "start": 450,
+        "end": 574
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F3-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F4-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F4-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You must request a fair hearing within 60 days of the date of this notice, March 4, 2026.",
+        "start": 409,
+        "end": 498
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F4-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         3,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F4-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household did not complete the required eligibility interview and did not provide the verification requested, so eligibility could not be established.",
+        "start": 608,
+        "end": 763
+       },
+       {
+        "fact": "decision_basis"
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "contradiction",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Your household did not complete the required eligibility interview and did not provide the verification requested, so eligibility could not be established.",
+        "start": 608,
+        "end": 763
+       },
+       {
+        "page": [
+         3,
+         1
+        ],
+        "quote": "Result: Countable resources are above the resource limit.",
+        "start": 606,
+        "end": 663
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "F4-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         3,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F4-v6": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P05": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F4-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "denied_right",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)",
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "Fair hearing not available.",
+        "start": 129,
+        "end": 156
+       },
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "Because this denial is based on the resource limits set by federal and state law, it is a final determination and you may not request a fair hearing about it.",
+        "start": 157,
+        "end": 315
+       }
+      ]
+     }
+    ]
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         3,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         3,
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F4-v8": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F5-v1": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F5-v2": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "What this means: Your household will not receive SNAP benefits based on this application.",
+        "start": 332,
+        "end": 421
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F5-v3": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "incorrect_deadline",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(6)",
+       "NYH:18 NYCRR 358-3.5(b)(2)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         2,
+         1
+        ],
+        "quote": "You must request a fair hearing within 60 days of the date of the notice.",
+        "start": 619,
+        "end": 692
+       }
+      ]
+     }
+    ]
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F5-v4": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "case_mismatch",
+      "clauses": [],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Why we made this decision: Your household was denied because you did not return the verification we requested by the due date.",
+        "start": 332,
+        "end": 458
+       },
+       {
+        "fact": "decision_basis"
+       }
+      ]
+     }
+    ]
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F5-v5": {
+   "P02": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F5-v6": {
+   "P02": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P04": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P05": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P06": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P08": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "abstained",
+    "findings": []
+   }
+  },
+  "F5-v7": {
+   "P02": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "vague_basis",
+      "clauses": [
+       "FED:7 CFR 273.10(g)(1)(ii)"
+      ],
+      "evidence": [
+       {
+        "page": [
+         1,
+         1
+        ],
+        "quote": "Why we made this decision: Your household is not eligible for SNAP benefits at this time.",
+        "start": 332,
+        "end": 421
+       }
+      ]
+     }
+    ]
+   },
+   "P04": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P05": {
+    "status": "assessed",
+    "findings": [
+     {
+      "defect": "omission",
+      "clauses": [
+       "NY:18 NYCRR 358-2.2(a)(5)"
+      ],
+      "evidence": [
+       {
+        "searched": [
+         1,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         1
+        ]
+       },
+       {
+        "searched": [
+         2,
+         2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "P06": {
+    "status": "assessed",
+    "findings": []
+   },
+   "P08": {
+    "status": "assessed",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "assessed",
+    "findings": []
+   }
+  },
+  "F5-v8": {
+   "P02": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P04": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P05": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P06": {
+    "status": "abstained",
+    "findings": []
+   },
+   "P08": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA01": {
+    "status": "abstained",
+    "findings": []
+   },
+   "QA02": {
+    "status": "abstained",
+    "findings": []
+   }
+  }
+ }
+}

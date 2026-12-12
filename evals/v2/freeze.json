@@ -1,0 +1,24 @@
+{
+  "protocol": "corpus-v2",
+  "frozen_on": "2026-12-11",
+  "note": "LF-normalized SHA-256 of every raw author and label file. Sealed files were committed in ec008e6 before any system run.",
+  "sha256": {
+    "development/raw/F1-author.report.txt": "a1c7dab78af811e8df3891347ee66c300f9abc9fb53c67ff44085dfa424dbb04",
+    "development/raw/F2-author.report.txt": "f0fa77482e9afa3bc3f68964e0ce37c31c86c5a0e3a694a6849bf8e0077ad259",
+    "development/raw/F3-author.report.txt": "9b4457a7c5d4a1e8be325a81d8b327dc2d1841b22bd324c1c2301c5ec526ab33",
+    "development/raw/F4-author.report.txt": "e5a47a7790cd383c9d216296b042cfc5479959247fea8392405e292986635b87",
+    "development/raw/F5-author.report.txt": "16b135a4c6c279a29d10e06736b8c8d93e177c476f40d8d16c12d3782ba24c98",
+    "sealed/S1-author.json": "e9a1f5d279018e2c0cf4aea3bbd802fa1745d73b54b778f5fefbbef2bda2a15b",
+    "sealed/S2-author.json": "50fe34e43ac5af0438f313914c58bb63cabb825c8dc6911f12331aaed6b072c9",
+    "sealed/S3-author.json": "0cf1ab33e14d2a76088e6f8e3e7a80b9e961a9debe3d0a59fc642145031196a0",
+    "sealed/S4-author.json": "abee57f0beba1c0f9dfdabe218f08d583fd4f43c56809a2b277d4af0c443c834",
+    "sealed/S5-author.json": "992787dc5893580275d0f7c5c571d5f444e62d986b08758642bde013f5fa6199",
+    "sealed/blind/S1-labels.json": "0139cf888d25ac75240688b8226c862e1111edeabcdf717f0e179b8f768c89ca",
+    "sealed/blind/S2-labels.json": "54c737ef56a69cd9c778515c49ac63812f3b9184190db763bfa48c538b69096c",
+    "sealed/blind/S3-labels.json": "af9d91d1522a4139e3909f2fbfc7a52f7d09380f2003afac87b9fad9dd1d1975",
+    "sealed/blind/S4-labels.json": "2c145319deeebd708f1dd6e8d77072e2097c08ecb096864b477b7ad9844e99e0",
+    "sealed/blind/S5-labels.json": "dc6b209fe5717b8aeca0e45adeda4898043ee66a20741745f23eba320fde5da4",
+    "protocol/requirements.md": "44b75155bc2d88e2888b70eb9583fe61e3336a94d168013db7fbcdeee99abb87",
+    "sealed/agreement.json": "ec343c00e92b2c5f23dc781466d8c2dcbf2ff2230da975e226101c1731a3efd4"
+  }
+}

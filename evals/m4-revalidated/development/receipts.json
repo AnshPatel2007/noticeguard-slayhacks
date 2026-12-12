@@ -1,0 +1,547 @@
+{
+  "N187": {
+    "packet": "77e923b135694d79b7f274b96d6e32700265d6b9a41e2ff93c3f2d3723dc13b2",
+    "request": "f4a8b90a327ef7159ce46d37061d8c72764d0e51a6cd9c13ce7a7b2620c55e43",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1864,
+    "input_tokens": 771,
+    "output_tokens": 121,
+    "total_tokens": 892,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            3
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N1810": {
+    "packet": "20cd28564e4a3087d67a644f591a589ba0edf6095bf0a5aee02d3cb095f96b51",
+    "request": "97c59a9763004be8cc8899094a4639a563a7f2436f6f6f11f7b01d20e80a12d7",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1284,
+    "input_tokens": 721,
+    "output_tokens": 106,
+    "total_tokens": 827,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "review",
+          "passages": [],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "review",
+          "passages": [],
+          "fact": null
+        },
+        {
+          "check": "QA02",
+          "result": "review",
+          "passages": [],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N182": {
+    "packet": "c099d96edb7f914e6de4cbb6f2440be0adb33abcf7d09a9061da8ae82f0134b1",
+    "request": "8452c6434e72e98653d8e99918e91f2623177f4df6167185963317f756882ca8",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1556,
+    "input_tokens": 725,
+    "output_tokens": 121,
+    "total_tokens": 846,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            3
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N185": {
+    "packet": "4583ac45ea22f8b987b4002c5786b4667d0c7f6e2672ce6834b206a4f33180d3",
+    "request": "aad617d62fbeddcc62b0e432d1aba69bb192e6dd57c2a075062f694bf17a3fd1",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 887,
+    "input_tokens": 671,
+    "output_tokens": 121,
+    "total_tokens": 792,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            3
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N188": {
+    "packet": "77e923b135694d79b7f274b96d6e32700265d6b9a41e2ff93c3f2d3723dc13b2",
+    "request": "f4a8b90a327ef7159ce46d37061d8c72764d0e51a6cd9c13ce7a7b2620c55e43",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1864,
+    "input_tokens": 771,
+    "output_tokens": 121,
+    "total_tokens": 892,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            3
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N180": {
+    "packet": "dc7eee0193e45cef65371912dc37b323c0196ecc10225e22866c75aa8f0a9384",
+    "request": null,
+    "rejected": {},
+    "provider": "gemini",
+    "status": "skipped",
+    "model": null,
+    "requests": 0,
+    "latency_ms": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "model_version": null,
+    "note": null,
+    "reply": null
+  },
+  "N183": {
+    "packet": "0965ede0aaa30739a32bd48172af4480248cc803b892a16e99b241b8ecc390ed",
+    "request": null,
+    "rejected": {},
+    "provider": "gemini",
+    "status": "skipped",
+    "model": null,
+    "requests": 0,
+    "latency_ms": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "model_version": null,
+    "note": null,
+    "reply": null
+  },
+  "N186": {
+    "packet": "ca33961fbbad749d35ca99682e5a775652dcbfe2aadbbb970e1098e42c11aea9",
+    "request": null,
+    "rejected": {},
+    "provider": "gemini",
+    "status": "skipped",
+    "model": null,
+    "requests": 0,
+    "latency_ms": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "model_version": null,
+    "note": null,
+    "reply": null
+  },
+  "N377": {
+    "packet": "ed78d8cef92e5dcb85aace3d6508bd88d280c9c38864de157b65d41abaa765a2",
+    "request": "06118ec67fc2148e81b45836cbbd4ea3599b415bdf5c01a1b971595c088372b7",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1103,
+    "input_tokens": 879,
+    "output_tokens": 121,
+    "total_tokens": 1000,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N3710": {
+    "packet": "fd212fe8c19a959ab4ddc48c865476ef4c6de3866f5ea23349c00de56df08fac",
+    "request": "2287179d36f5b36cdeac2a326cd8301413ee3fd457ddbc4ec52028c3301cd0de",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1064,
+    "input_tokens": 874,
+    "output_tokens": 125,
+    "total_tokens": 999,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "vague_basis",
+          "passages": [
+            5
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "case_mismatch",
+          "passages": [
+            5
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "review",
+          "passages": [],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N372": {
+    "packet": "de9ea4ccc9a04902043ff13bef2fefe4fff404c0e10254baf19437437dfd462f",
+    "request": "bee10f66f6ddf1326b13decb5fa538c9aece5e8f787ca8592116cf5de9678644",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 4187,
+    "input_tokens": 806,
+    "output_tokens": 121,
+    "total_tokens": 927,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N375": {
+    "packet": "b09275615a6b80ad531861c1a88a881b61b55be2d47a716664f03aeebf40e821",
+    "request": "06118ec67fc2148e81b45836cbbd4ea3599b415bdf5c01a1b971595c088372b7",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1554,
+    "input_tokens": 879,
+    "output_tokens": 121,
+    "total_tokens": 1000,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N378": {
+    "packet": "643c406984ade486a8cd2a5bbef94dac2f7c517955669d44a9968616fd3d296c",
+    "request": "81443a9ce4b18ed6870024daa05ad0ebf273fc967ee37aa0fbe8f7221e31abaf",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 1142,
+    "input_tokens": 877,
+    "output_tokens": 124,
+    "total_tokens": 1001,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "case_mismatch",
+          "passages": [
+            5
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        }
+      ]
+    }
+  },
+  "N370": {
+    "packet": "ca1eafdfb5adeefefaf60ff4f1ebe694707ac2a3d4c111b3056c8349e441ab43",
+    "request": null,
+    "rejected": {},
+    "provider": "gemini",
+    "status": "skipped",
+    "model": null,
+    "requests": 0,
+    "latency_ms": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "model_version": null,
+    "note": null,
+    "reply": null
+  },
+  "N373": {
+    "packet": "9158e0c91cd43a5c509b46fe7e7f578a48b29527127b34c4d7cd1360f034190e",
+    "request": null,
+    "rejected": {},
+    "provider": "gemini",
+    "status": "skipped",
+    "model": null,
+    "requests": 0,
+    "latency_ms": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "model_version": null,
+    "note": null,
+    "reply": null
+  },
+  "N376": {
+    "packet": "791c320b7df463f28775aa359b704db3a2193fe1b8eb8ffc2bff2505d0485586",
+    "request": "06118ec67fc2148e81b45836cbbd4ea3599b415bdf5c01a1b971595c088372b7",
+    "rejected": {},
+    "provider": "gemini",
+    "status": "validated",
+    "model": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "latency_ms": 4778,
+    "input_tokens": 879,
+    "output_tokens": 121,
+    "total_tokens": 1000,
+    "model_version": "gemini-3.1-flash-lite",
+    "note": null,
+    "reply": {
+      "rows": [
+        {
+          "check": "P02",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": null
+        },
+        {
+          "check": "QA01",
+          "result": "clear",
+          "passages": [
+            5
+          ],
+          "fact": "decision_basis"
+        },
+        {
+          "check": "QA02",
+          "result": "clear",
+          "passages": [
+            4
+          ],
+          "fact": null
+        }
+      ]
+    }
+  }
+}

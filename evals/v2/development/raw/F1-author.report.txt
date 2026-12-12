@@ -1,0 +1,123 @@
+```json
+{
+  "family": "marlowe-ridge-checkbox-form",
+  "district": "Marlowe Ridge County",
+  "template_style": "A one-page checkbox decision form with action boxes and a reason line, plus a separate rights page.",
+  "case_record": {
+    "decision": "deny",
+    "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+    "budget_based": false
+  },
+  "versions": [
+    {
+      "id": "v1",
+      "title": "Original template",
+      "edit_note": "",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."]},
+        {"role": "rights", "pages": ["RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."]}
+      ],
+      "defects": [],
+      "uncertain": []
+    },
+    {
+      "id": "v2",
+      "title": "Reason section removed",
+      "edit_note": "The REASON FOR THIS ACTION section was deleted from the notice page during a layout cleanup.",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."]},
+        {"role": "rights", "pages": ["RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."]}
+      ],
+      "defects": [
+        {"check": "P02", "type": "omission", "quotes": []}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v3",
+      "title": "Rights page deadline edited",
+      "edit_note": "The time-limit sentence on the rights page was retyped from an older form.",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."]},
+        {"role": "rights", "pages": ["RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 60 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."]}
+      ],
+      "defects": [
+        {"check": "P08", "type": "incorrect_deadline", "quotes": ["You must request a fair hearing within 60 days of the date of this notice."]}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v4",
+      "title": "Reason line replaced",
+      "edit_note": "The reason sentence was replaced with text copied from another denial template.",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because your household's gross monthly income is over the limit for a household of your size.\nPlease review the information you gave us on your application and keep any papers you receive from this office.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."]},
+        {"role": "rights", "pages": ["RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."]}
+      ],
+      "defects": [
+        {"check": "QA01", "type": "case_mismatch", "quotes": ["Your application is denied because your household's gross monthly income is over the limit for a household of your size."]}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v5",
+      "title": "Questions section revised",
+      "edit_note": "The QUESTIONS paragraph was rewritten to point to the office address and hours.",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, write to the Marlowe Ridge SNAP office at 40 Courthouse Plaza, Pell Junction, NY 13999, or visit the office Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."]},
+        {"role": "rights", "pages": ["RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."]}
+      ],
+      "defects": [
+        {"check": "P06", "type": "omission", "quotes": []}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v6",
+      "title": "Extra sentence about the verification request",
+      "edit_note": "A sentence about the due date on the verification request was added to the reason section.",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. The due date on that request was October 28, 2026. We had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."]},
+        {"role": "rights", "pages": ["RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."]}
+      ],
+      "defects": [
+        {"check": "QA02", "type": "contradiction", "quotes": ["Your application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.", "The due date on that request was October 28, 2026."]}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v7",
+      "title": "Conference paragraph and time limit trimmed",
+      "edit_note": "The agency conference paragraph was cut from the rights page and the notice, and the hearing instructions were shortened to fit one page.",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."]},
+        {"role": "rights", "pages": ["RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."]}
+      ],
+      "defects": [
+        {"check": "P05", "type": "omission", "quotes": []},
+        {"check": "P08", "type": "omission", "quotes": []}
+      ],
+      "uncertain": []
+    },
+    {
+      "id": "v8",
+      "title": "Reorganized and reworded revision",
+      "edit_note": "The notice and rights page were rewritten in plainer language and the sections were reordered.",
+      "complete_packet": true,
+      "documents": [
+        {"role": "notice", "pages": ["Marlowe Ridge County Department of Social Services\nSNAP Division - Decision on Your Food Assistance Application\n\nTo: Renata Kowalczyk, 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nCase number: MR-4471920\nDate of this notice: October 21, 2026\nApplication received: September 22, 2026\n\nQUESTIONS? CALL US\nOur SNAP office can be reached at (315) 555-0147 on weekdays between 8:30 a.m. and 4:30 p.m. Please have your case number ready.\n\nOUR DECISION\n[ ] Approved   [X] Denied   [ ] Pending   [ ] Changed\nWe have denied your application for SNAP benefits.\n\nWHY WE MADE THIS DECISION\nWe asked you in writing on September 30, 2026 to send proof of your earnings in the form of pay stubs. The proof was due on October 14, 2026. We did not receive the pay stubs by that date, and without them we cannot tell what your household is eligible to receive. For that reason, the earned income verification was not provided and your application has been denied.\n\nYOUR RIGHT TO DISAGREE\nIf you believe we made a mistake, you are entitled to ask for a fair hearing, which is an appeal heard by an impartial hearing officer of the state. You may also request an agency conference, an informal meeting with our office to talk about the decision. Details, including the deadline for asking for a fair hearing, are on the attached page.\n\nYou are welcome to apply again whenever you wish. Please keep this letter for your files."]},
+        {"role": "rights", "pages": ["HOW TO ASK FOR A FAIR HEARING OR AN AGENCY CONFERENCE\nMarlowe Ridge County Department of Social Services - Case number MR-4471920\n\nDEADLINE\nYour request for a fair hearing must be made no later than 90 days after the date on the notice you received. Counting from October 21, 2026, plan to ask well before that period ends.\n\nHOW TO ASK\nYou can make a request by letter, through the state's online hearing request page, or by telephone to the state hearing office at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may request an agency conference by contacting the Marlowe Ridge SNAP office. At the conference, a supervisor will go over your case with you and can correct any error. Requesting a conference does not take away your right to a fair hearing.\n\nGETTING HELP\nYou may bring a lawyer, relative, friend or advocate to speak for you. Northern Hollow Legal Aid may be able to help you at no cost; its number is (315) 555-0188.\n\nREVIEWING YOUR FILE\nYou are entitled to see your case file and to receive copies of papers the agency intends to use at a hearing."]}
+      ],
+      "defects": [],
+      "uncertain": []
+    }
+  ]
+}
+```

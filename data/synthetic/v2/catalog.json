@@ -1,0 +1,1571 @@
+{
+ "families": {
+  "F1": {
+   "district": "Marlowe Ridge County",
+   "template_style": "A one-page checkbox decision form with action boxes and a reason line, plus a separate rights page.",
+   "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+   "source": "evals/v2/development/raw/F1-author.report.txt (sha256 a1c7dab78af811e8df3891347ee66c300f9abc9fb53c67ff44085dfa424dbb04)",
+   "versions": [
+    {
+     "id": "v1",
+     "title": "Original template",
+     "edit_note": "",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v2",
+     "title": "Reason section removed",
+     "edit_note": "The REASON FOR THIS ACTION section was deleted from the notice page during a layout cleanup.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v3",
+     "title": "Rights page deadline edited",
+     "edit_note": "The time-limit sentence on the rights page was retyped from an older form.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 60 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v4",
+     "title": "Reason line replaced",
+     "edit_note": "The reason sentence was replaced with text copied from another denial template.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because your household's gross monthly income is over the limit for a household of your size.\nPlease review the information you gave us on your application and keep any papers you receive from this office.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v5",
+     "title": "Questions section revised",
+     "edit_note": "The QUESTIONS paragraph was rewritten to point to the office address and hours.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, write to the Marlowe Ridge SNAP office at 40 Courthouse Plaza, Pell Junction, NY 13999, or visit the office Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v6",
+     "title": "Extra sentence about the verification request",
+     "edit_note": "A sentence about the due date on the verification request was added to the reason section.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. The due date on that request was October 28, 2026. We had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. You may also ask for an agency conference. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You must request a fair hearing within 90 days of the date of this notice. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may also request an agency conference. A conference is an informal meeting with a supervisor at the Marlowe Ridge SNAP office to review the decision and see whether a mistake was made. Asking for a conference does not give up or delay your right to a fair hearing.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v7",
+     "title": "Conference paragraph and time limit trimmed",
+     "edit_note": "The agency conference paragraph was cut from the rights page and the notice, and the hearing instructions were shortened to fit one page.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOWE RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: October 21, 2026\nCase number: MR-4471920\nApplicant: Renata Kowalczyk\nAddress: 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nDate of application: September 22, 2026\n\nACTION TAKEN ON YOUR APPLICATION\n[ ] Your application is approved.\n[X] Your application is denied.\n[ ] Your application is pending.\n[ ] Your SNAP case is being changed.\n\nREASON FOR THIS ACTION\nYour application is denied because you did not provide the verification of earned income (pay stubs) that we requested by the due date of October 14, 2026.\nWe sent you a written request for verification on September 30, 2026. As of the due date, we had not received any pay stubs, so we could not determine your eligibility.\n\nIF YOU DISAGREE WITH THIS DECISION\nYou have the right to request a fair hearing. Please read the enclosed rights page for instructions.\n\nQUESTIONS\nIf you have questions about this notice, call the Marlowe Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nYou may reapply for SNAP at any time. If you reapply and are found eligible, benefits are counted from the date of the new application. Please keep this notice with your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "RIGHTS PAGE - HOW TO APPEAL THIS DECISION\nMarlowe Ridge County Department of Social Services, Case number MR-4471920\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing before a state hearing officer. You may ask for a hearing in writing, online, or by calling the state hearing office toll-free at (800) 555-0161.\n\nHELP AND REPRESENTATION\nYou may be represented at a hearing by a lawyer, a relative, a friend or another person. Free legal help may be available from Northern Hollow Legal Aid at (315) 555-0188.\n\nYOUR CASE RECORD\nYou may review the information in your case file and ask for copies of documents that the agency will present at a hearing."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v8",
+     "title": "Reorganized and reworded revision",
+     "edit_note": "The notice and rights page were rewritten in plainer language and the sections were reordered.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household did not provide the requested verification of earned income (pay stubs) by the verification due date of October 14, 2026.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlowe Ridge County Department of Social Services\nSNAP Division - Decision on Your Food Assistance Application\n\nTo: Renata Kowalczyk, 218 Alder Hollow Road, Apt 3, Pell Junction, NY 13999\nCase number: MR-4471920\nDate of this notice: October 21, 2026\nApplication received: September 22, 2026\n\nQUESTIONS? CALL US\nOur SNAP office can be reached at (315) 555-0147 on weekdays between 8:30 a.m. and 4:30 p.m. Please have your case number ready.\n\nOUR DECISION\n[ ] Approved   [X] Denied   [ ] Pending   [ ] Changed\nWe have denied your application for SNAP benefits.\n\nWHY WE MADE THIS DECISION\nWe asked you in writing on September 30, 2026 to send proof of your earnings in the form of pay stubs. The proof was due on October 14, 2026. We did not receive the pay stubs by that date, and without them we cannot tell what your household is eligible to receive. For that reason, the earned income verification was not provided and your application has been denied.\n\nYOUR RIGHT TO DISAGREE\nIf you believe we made a mistake, you are entitled to ask for a fair hearing, which is an appeal heard by an impartial hearing officer of the state. You may also request an agency conference, an informal meeting with our office to talk about the decision. Details, including the deadline for asking for a fair hearing, are on the attached page.\n\nYou are welcome to apply again whenever you wish. Please keep this letter for your files."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "HOW TO ASK FOR A FAIR HEARING OR AN AGENCY CONFERENCE\nMarlowe Ridge County Department of Social Services - Case number MR-4471920\n\nDEADLINE\nYour request for a fair hearing must be made no later than 90 days after the date on the notice you received. Counting from October 21, 2026, plan to ask well before that period ends.\n\nHOW TO ASK\nYou can make a request by letter, through the state's online hearing request page, or by telephone to the state hearing office at (800) 555-0161.\n\nAGENCY CONFERENCE\nYou may request an agency conference by contacting the Marlowe Ridge SNAP office. At the conference, a supervisor will go over your case with you and can correct any error. Requesting a conference does not take away your right to a fair hearing.\n\nGETTING HELP\nYou may bring a lawyer, relative, friend or advocate to speak for you. Northern Hollow Legal Aid may be able to help you at no cost; its number is (315) 555-0188.\n\nREVIEWING YOUR FILE\nYou are entitled to see your case file and to receive copies of papers the agency intends to use at a hearing."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "F2": {
+   "district": "Tamarack Valley County",
+   "template_style": "A friendly plain-language letter with short paragraphs and headings like 'Why' and 'What you can do', plus a budget worksheet enclosure.",
+   "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+   "source": "evals/v2/development/raw/F2-author.report.txt (sha256 f0fa77482e9afa3bc3f68964e0ce37c31c86c5a0e3a694a6849bf8e0077ad259)",
+   "versions": [
+    {
+     "id": "v1",
+     "title": "Original template",
+     "edit_note": "",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit\n210 Orchard Street, Fenwick Falls, NY 13999\n\nNotice date: October 14, 2026\nCase number: TV-4471902\nCase name: Marisol Okafor-Reyes\n\nNotice of Decision on Your SNAP Application\n\nDear Ms. Okafor-Reyes,\n\nWe have finished reviewing the SNAP (food stamp) application you filed on September 30, 2026. This letter tells you what we decided and what you can do next.\n\nWhy\nWe denied your application. Your household's gross monthly income is $5,612. The gross income limit for a household of 3 people is $5,359. Because your household's income is above the limit, your household cannot receive SNAP benefits at this time. The enclosed budget worksheet shows how we figured your income.\n\nWhat you can do\nIf you think we made a mistake, you have these choices:\n- Call us. Talk to the SNAP office at (315) 555-0147, Monday to Friday, 8:30 a.m. to 4:30 p.m.\n- Ask for an agency conference. You can ask to meet with a supervisor at our office to go over this decision. A conference does not take away your right to a fair hearing.\n- Ask for a fair hearing. You have the right to request a fair hearing before a state hearing officer. You must ask within 90 days of the date of this notice.\n- Reapply. You may apply again at any time, especially if your income or household changes.\n\nThe enclosed rights page explains how to ask for a hearing. Please keep this letter for your records.\n\nSincerely,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "How to Ask for a Fair Hearing\nCase number: TV-4471902\n\nYour right\nIf you disagree with this decision, you have the right to request a fair hearing. A hearing officer from the state will listen to you and to our agency and then decide whether the decision was correct. You may speak for yourself or bring a lawyer, relative, friend or other representative.\n\nDeadline\nYour request must be made within 90 days of the date on this notice. For this notice, that date is October 14, 2026.\n\nHow to ask\n- By phone: call the State Fair Hearing line at (518) 555-0161.\n- By mail: write to State Fair Hearings, P.O. Box 1930, Albany, NY 12200 and include your case number.\n- Online: use the state's online hearing request form.\n\nAgency conference\nYou may also ask the local agency for a conference, which is an informal meeting to review the decision. To ask, call the SNAP office at (315) 555-0147. A conference does not replace or delay your right to a fair hearing.\n\nFree legal help\nYou may be able to get free legal help from Northern Hills Legal Aid at (315) 555-0158."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Budget Worksheet\nCase number: TV-4471902   Worksheet date: October 14, 2026\nHousehold size: 3\n\nMonthly gross income counted\nWages - Marisol Okafor-Reyes: $3,412.00\nWages - Teo Reyes: $1,850.00\nChild support received: $350.00\nTotal gross monthly income: $5,612.00\n\nGross income limit (household of 3): $5,359.00\nAmount over the limit: $253.00\n\nResult: Gross income is above the limit. Application denied.\n\nThis worksheet is part of your notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v2",
+     "title": "Shortened options list",
+     "edit_note": "The editor trimmed the options list in the letter and removed one short section from the rights page to shorten the packet.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit\n210 Orchard Street, Fenwick Falls, NY 13999\n\nNotice date: October 14, 2026\nCase number: TV-4471902\nCase name: Marisol Okafor-Reyes\n\nNotice of Decision on Your SNAP Application\n\nDear Ms. Okafor-Reyes,\n\nWe have finished reviewing the SNAP (food stamp) application you filed on September 30, 2026. This letter tells you what we decided and what you can do next.\n\nWhy\nWe denied your application. Your household's gross monthly income is $5,612. The gross income limit for a household of 3 people is $5,359. Because your household's income is above the limit, your household cannot receive SNAP benefits at this time. The enclosed budget worksheet shows how we figured your income.\n\nWhat you can do\nIf you think we made a mistake, you have these choices:\n- Call us. Talk to the SNAP office at (315) 555-0147, Monday to Friday, 8:30 a.m. to 4:30 p.m.\n- Ask for a fair hearing. You have the right to request a fair hearing before a state hearing officer. You must ask within 90 days of the date of this notice.\n- Reapply. You may apply again at any time, especially if your income or household changes.\n\nThe enclosed rights page explains how to ask for a hearing. Please keep this letter for your records.\n\nSincerely,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "How to Ask for a Fair Hearing\nCase number: TV-4471902\n\nYour right\nIf you disagree with this decision, you have the right to request a fair hearing. A hearing officer from the state will listen to you and to our agency and then decide whether the decision was correct. You may speak for yourself or bring a lawyer, relative, friend or other representative.\n\nDeadline\nYour request must be made within 90 days of the date on this notice. For this notice, that date is October 14, 2026.\n\nHow to ask\n- By phone: call the State Fair Hearing line at (518) 555-0161.\n- By mail: write to State Fair Hearings, P.O. Box 1930, Albany, NY 12200 and include your case number.\n- Online: use the state's online hearing request form.\n\nFree legal help\nYou may be able to get free legal help from Northern Hills Legal Aid at (315) 555-0158."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Budget Worksheet\nCase number: TV-4471902   Worksheet date: October 14, 2026\nHousehold size: 3\n\nMonthly gross income counted\nWages - Marisol Okafor-Reyes: $3,412.00\nWages - Teo Reyes: $1,850.00\nChild support received: $350.00\nTotal gross monthly income: $5,612.00\n\nGross income limit (household of 3): $5,359.00\nAmount over the limit: $253.00\n\nResult: Gross income is above the limit. Application denied.\n\nThis worksheet is part of your notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v3",
+     "title": "Hearing deadline updated",
+     "edit_note": "The editor changed the number of days in the hearing request sentences on the letter and the rights page.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit\n210 Orchard Street, Fenwick Falls, NY 13999\n\nNotice date: October 14, 2026\nCase number: TV-4471902\nCase name: Marisol Okafor-Reyes\n\nNotice of Decision on Your SNAP Application\n\nDear Ms. Okafor-Reyes,\n\nWe have finished reviewing the SNAP (food stamp) application you filed on September 30, 2026. This letter tells you what we decided and what you can do next.\n\nWhy\nWe denied your application. Your household's gross monthly income is $5,612. The gross income limit for a household of 3 people is $5,359. Because your household's income is above the limit, your household cannot receive SNAP benefits at this time. The enclosed budget worksheet shows how we figured your income.\n\nWhat you can do\nIf you think we made a mistake, you have these choices:\n- Call us. Talk to the SNAP office at (315) 555-0147, Monday to Friday, 8:30 a.m. to 4:30 p.m.\n- Ask for an agency conference. You can ask to meet with a supervisor at our office to go over this decision. A conference does not take away your right to a fair hearing.\n- Ask for a fair hearing. You have the right to request a fair hearing before a state hearing officer. You must ask within 60 days of the date of this notice.\n- Reapply. You may apply again at any time, especially if your income or household changes.\n\nThe enclosed rights page explains how to ask for a hearing. Please keep this letter for your records.\n\nSincerely,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "How to Ask for a Fair Hearing\nCase number: TV-4471902\n\nYour right\nIf you disagree with this decision, you have the right to request a fair hearing. A hearing officer from the state will listen to you and to our agency and then decide whether the decision was correct. You may speak for yourself or bring a lawyer, relative, friend or other representative.\n\nDeadline\nYour request must be made within 60 days of the date on this notice. For this notice, that date is October 14, 2026.\n\nHow to ask\n- By phone: call the State Fair Hearing line at (518) 555-0161.\n- By mail: write to State Fair Hearings, P.O. Box 1930, Albany, NY 12200 and include your case number.\n- Online: use the state's online hearing request form.\n\nAgency conference\nYou may also ask the local agency for a conference, which is an informal meeting to review the decision. To ask, call the SNAP office at (315) 555-0147. A conference does not replace or delay your right to a fair hearing.\n\nFree legal help\nYou may be able to get free legal help from Northern Hills Legal Aid at (315) 555-0158."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Budget Worksheet\nCase number: TV-4471902   Worksheet date: October 14, 2026\nHousehold size: 3\n\nMonthly gross income counted\nWages - Marisol Okafor-Reyes: $3,412.00\nWages - Teo Reyes: $1,850.00\nChild support received: $350.00\nTotal gross monthly income: $5,612.00\n\nGross income limit (household of 3): $5,359.00\nAmount over the limit: $253.00\n\nResult: Gross income is above the limit. Application denied.\n\nThis worksheet is part of your notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v4",
+     "title": "Reason paragraph replaced",
+     "edit_note": "The editor replaced the text of the Why paragraph with text copied from another notice template and removed the sentence pointing to the worksheet.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit\n210 Orchard Street, Fenwick Falls, NY 13999\n\nNotice date: October 14, 2026\nCase number: TV-4471902\nCase name: Marisol Okafor-Reyes\n\nNotice of Decision on Your SNAP Application\n\nDear Ms. Okafor-Reyes,\n\nWe have finished reviewing the SNAP (food stamp) application you filed on September 30, 2026. This letter tells you what we decided and what you can do next.\n\nWhy\nWe denied your application. Your household did not complete the required interview, so we could not decide that your household is eligible. Because the interview was not completed, your household cannot receive SNAP benefits at this time.\n\nWhat you can do\nIf you think we made a mistake, you have these choices:\n- Call us. Talk to the SNAP office at (315) 555-0147, Monday to Friday, 8:30 a.m. to 4:30 p.m.\n- Ask for an agency conference. You can ask to meet with a supervisor at our office to go over this decision. A conference does not take away your right to a fair hearing.\n- Ask for a fair hearing. You have the right to request a fair hearing before a state hearing officer. You must ask within 90 days of the date of this notice.\n- Reapply. You may apply again at any time, especially if your income or household changes.\n\nThe enclosed rights page explains how to ask for a hearing. A budget worksheet is also enclosed for your records. Please keep this letter for your records.\n\nSincerely,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "How to Ask for a Fair Hearing\nCase number: TV-4471902\n\nYour right\nIf you disagree with this decision, you have the right to request a fair hearing. A hearing officer from the state will listen to you and to our agency and then decide whether the decision was correct. You may speak for yourself or bring a lawyer, relative, friend or other representative.\n\nDeadline\nYour request must be made within 90 days of the date on this notice. For this notice, that date is October 14, 2026.\n\nHow to ask\n- By phone: call the State Fair Hearing line at (518) 555-0161.\n- By mail: write to State Fair Hearings, P.O. Box 1930, Albany, NY 12200 and include your case number.\n- Online: use the state's online hearing request form.\n\nAgency conference\nYou may also ask the local agency for a conference, which is an informal meeting to review the decision. To ask, call the SNAP office at (315) 555-0147. A conference does not replace or delay your right to a fair hearing.\n\nFree legal help\nYou may be able to get free legal help from Northern Hills Legal Aid at (315) 555-0158."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Budget Worksheet\nCase number: TV-4471902   Worksheet date: October 14, 2026\nHousehold size: 3\n\nMonthly gross income counted\nWages - Marisol Okafor-Reyes: $3,412.00\nWages - Teo Reyes: $1,850.00\nChild support received: $350.00\nTotal gross monthly income: $5,612.00\n\nGross income limit (household of 3): $5,359.00\nAmount over the limit: $253.00\n\nResult: Gross income is above the limit. Application denied.\n\nThis worksheet is part of your notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v5",
+     "title": "Hearing paragraph reworded, rights page removed",
+     "edit_note": "The editor rewrote the hearing bullet in the letter, adjusted the conference bullet to match, and dropped the separate rights page from the mailing.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit\n210 Orchard Street, Fenwick Falls, NY 13999\n\nNotice date: October 14, 2026\nCase number: TV-4471902\nCase name: Marisol Okafor-Reyes\n\nNotice of Decision on Your SNAP Application\n\nDear Ms. Okafor-Reyes,\n\nWe have finished reviewing the SNAP (food stamp) application you filed on September 30, 2026. This letter tells you what we decided and what you can do next.\n\nWhy\nWe denied your application. Your household's gross monthly income is $5,612. The gross income limit for a household of 3 people is $5,359. Because your household's income is above the limit, your household cannot receive SNAP benefits at this time. The enclosed budget worksheet shows how we figured your income.\n\nWhat you can do\nIf you think we made a mistake, you have these choices:\n- Call us. Talk to the SNAP office at (315) 555-0147, Monday to Friday, 8:30 a.m. to 4:30 p.m.\n- Ask for an agency conference. You can ask to meet with a supervisor at our office to go over this decision. A conference is the way to ask for a second look.\n- Fair hearing. Because this denial is based on the income limit, you do not have the right to a fair hearing about this decision.\n- Reapply. You may apply again at any time, especially if your income or household changes.\n\nPlease keep this letter for your records.\n\nSincerely,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Budget Worksheet\nCase number: TV-4471902   Worksheet date: October 14, 2026\nHousehold size: 3\n\nMonthly gross income counted\nWages - Marisol Okafor-Reyes: $3,412.00\nWages - Teo Reyes: $1,850.00\nChild support received: $350.00\nTotal gross monthly income: $5,612.00\n\nGross income limit (household of 3): $5,359.00\nAmount over the limit: $253.00\n\nResult: Gross income is above the limit. Application denied.\n\nThis worksheet is part of your notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v6",
+     "title": "Rights page refreshed",
+     "edit_note": "The editor refreshed the Deadline section of the rights page using wording from an older handout.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit\n210 Orchard Street, Fenwick Falls, NY 13999\n\nNotice date: October 14, 2026\nCase number: TV-4471902\nCase name: Marisol Okafor-Reyes\n\nNotice of Decision on Your SNAP Application\n\nDear Ms. Okafor-Reyes,\n\nWe have finished reviewing the SNAP (food stamp) application you filed on September 30, 2026. This letter tells you what we decided and what you can do next.\n\nWhy\nWe denied your application. Your household's gross monthly income is $5,612. The gross income limit for a household of 3 people is $5,359. Because your household's income is above the limit, your household cannot receive SNAP benefits at this time. The enclosed budget worksheet shows how we figured your income.\n\nWhat you can do\nIf you think we made a mistake, you have these choices:\n- Call us. Talk to the SNAP office at (315) 555-0147, Monday to Friday, 8:30 a.m. to 4:30 p.m.\n- Ask for an agency conference. You can ask to meet with a supervisor at our office to go over this decision. A conference does not take away your right to a fair hearing.\n- Ask for a fair hearing. You have the right to request a fair hearing before a state hearing officer. You must ask within 90 days of the date of this notice.\n- Reapply. You may apply again at any time, especially if your income or household changes.\n\nThe enclosed rights page explains how to ask for a hearing. Please keep this letter for your records.\n\nSincerely,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "How to Ask for a Fair Hearing\nCase number: TV-4471902\n\nYour right\nIf you disagree with this decision, you have the right to request a fair hearing. A hearing officer from the state will listen to you and to our agency and then decide whether the decision was correct. You may speak for yourself or bring a lawyer, relative, friend or other representative.\n\nDeadline\nYour request must be made within 30 days of the date on this notice. For this notice, that date is October 14, 2026.\n\nHow to ask\n- By phone: call the State Fair Hearing line at (518) 555-0161.\n- By mail: write to State Fair Hearings, P.O. Box 1930, Albany, NY 12200 and include your case number.\n- Online: use the state's online hearing request form.\n\nAgency conference\nYou may also ask the local agency for a conference, which is an informal meeting to review the decision. To ask, call the SNAP office at (315) 555-0147. A conference does not replace or delay your right to a fair hearing.\n\nFree legal help\nYou may be able to get free legal help from Northern Hills Legal Aid at (315) 555-0158."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Budget Worksheet\nCase number: TV-4471902   Worksheet date: October 14, 2026\nHousehold size: 3\n\nMonthly gross income counted\nWages - Marisol Okafor-Reyes: $3,412.00\nWages - Teo Reyes: $1,850.00\nChild support received: $350.00\nTotal gross monthly income: $5,612.00\n\nGross income limit (household of 3): $5,359.00\nAmount over the limit: $253.00\n\nResult: Gross income is above the limit. Application denied.\n\nThis worksheet is part of your notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v7",
+     "title": "Streamlined letter and worksheet",
+     "edit_note": "The editor simplified the Why paragraph, removed the call-us bullet and the office phone line from the rights page, and trimmed the limit lines from the worksheet.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit\n210 Orchard Street, Fenwick Falls, NY 13999\n\nNotice date: October 14, 2026\nCase number: TV-4471902\nCase name: Marisol Okafor-Reyes\n\nNotice of Decision on Your SNAP Application\n\nDear Ms. Okafor-Reyes,\n\nWe have finished reviewing the SNAP (food stamp) application you filed on September 30, 2026. This letter tells you what we decided and what you can do next.\n\nWhy\nWe denied your application. Based on the information we have, your household is not eligible for SNAP benefits at this time. The enclosed budget worksheet lists the income we counted.\n\nWhat you can do\nIf you think we made a mistake, you have these choices:\n- Ask for an agency conference. You can ask to meet with a supervisor at our office to go over this decision. A conference does not take away your right to a fair hearing.\n- Ask for a fair hearing. You have the right to request a fair hearing before a state hearing officer. You must ask within 90 days of the date of this notice.\n- Reapply. You may apply again at any time, especially if your income or household changes.\n\nThe enclosed rights page explains how to ask for a hearing. Please keep this letter for your records.\n\nSincerely,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "How to Ask for a Fair Hearing\nCase number: TV-4471902\n\nYour right\nIf you disagree with this decision, you have the right to request a fair hearing. A hearing officer from the state will listen to you and to our agency and then decide whether the decision was correct. You may speak for yourself or bring a lawyer, relative, friend or other representative.\n\nDeadline\nYour request must be made within 90 days of the date on this notice. For this notice, that date is October 14, 2026.\n\nHow to ask\n- By phone: call the State Fair Hearing line at (518) 555-0161.\n- By mail: write to State Fair Hearings, P.O. Box 1930, Albany, NY 12200 and include your case number.\n- Online: use the state's online hearing request form.\n\nAgency conference\nYou may also ask the local agency for a conference, which is an informal meeting to review the decision. To ask, contact the agency at the address on your notice. A conference does not replace or delay your right to a fair hearing.\n\nFree legal help\nYou may be able to get free legal help from Northern Hills Legal Aid at (315) 555-0158."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Budget Worksheet\nCase number: TV-4471902   Worksheet date: October 14, 2026\nHousehold size: 3\n\nMonthly gross income counted\nWages - Marisol Okafor-Reyes: $3,412.00\nWages - Teo Reyes: $1,850.00\nChild support received: $350.00\nTotal gross monthly income: $5,612.00\n\nResult: Household is not eligible. Application denied.\n\nThis worksheet is part of your notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v8",
+     "title": "Reorganized and reworded revision",
+     "edit_note": "The editor rewrote the letter, rights page and worksheet in new wording, moved the office phone number to the top, and reordered the sections.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's gross monthly income of $5,612 exceeds the gross income limit of $5,359 for a household of three, so the application is denied.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nSNAP Program Unit, 210 Orchard Street, Fenwick Falls, NY 13999\nQuestions? Call the SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nDate of notice: October 14, 2026\nCase number: TV-4471902\nApplicant: Marisol Okafor-Reyes\n\nYour SNAP Application: Our Decision\n\nHello Ms. Okafor-Reyes,\n\nThank you for applying for SNAP (food stamps) on September 30, 2026. We are sorry to tell you that we could not approve your application.\n\nThe short answer\nYour household has more income than SNAP allows for a household its size. Counting wages and child support, your household of 3 has gross income of $5,612 each month. The most a household of 3 can have and still qualify is $5,359 a month. The attached worksheet adds up each source of income so you can check our math.\n\nIf you disagree\nYou have the right to a state fair hearing, where an independent hearing officer reviews our decision. Please ask for the hearing within 90 days from the date at the top of this letter. The enclosed sheet explains how to ask.\n\nOther ways we can help\n- Agency conference: If you would like to talk it over first, you can request an informal conference with our office. Asking for a conference will not stop you from requesting a fair hearing.\n- New application: If your income drops or your household changes, you are welcome to apply again.\n\nThank you,\nSNAP Program Unit\nTamarack Valley County Department of Social Services"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "Your Appeal Rights: State Fair Hearings\nCase number: TV-4471902 | Notice date: October 14, 2026\n\nWhat a fair hearing is\nA fair hearing is a meeting with a state hearing officer who has not been part of our decision. You and our agency each explain your side, and the officer decides whether we followed the rules. You may bring someone to help you, such as a lawyer, a relative or a friend.\n\nWhen to ask\nYou have 90 days from the date of the notice to request a hearing. That date is October 14, 2026.\n\nWays to ask\n- Phone: State Fair Hearing line, (518) 555-0161\n- Mail: State Fair Hearings, P.O. Box 1930, Albany, NY 12200 (please write your case number on the request)\n- Online: the state's hearing request form\n\nTalk to us first, if you like\nYou can also ask our office for an agency conference, an informal review with a supervisor. Call the SNAP office at (315) 555-0147 to set one up. Doing so does not use up or delay your hearing rights.\n\nLegal help\nNorthern Hills Legal Aid may help at no cost: (315) 555-0158."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "Tamarack Valley County Department of Social Services\nHow We Figured Your SNAP Income\nCase number: TV-4471902 | Date prepared: October 14, 2026\nPeople in household: 3\n\nIncome each month (before deductions)\nMarisol Okafor-Reyes, wages: $3,412.00\nTeo Reyes, wages: $1,850.00\nChild support received: $350.00\nTotal: $5,612.00\n\nSNAP gross income limit for 3 people: $5,359.00\nYour income minus the limit: $253.00 over\n\nOutcome: Because gross income is above the limit, the application is denied.\n\nThis worksheet goes with the notice dated October 14, 2026."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "F3": {
+   "district": "Ketterwick County Department of Social Services",
+   "template_style": "A decision-summary grid of label | value rows on the notice page, followed by a separate Your Rights page with a contact panel.",
+   "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+   "source": "evals/v2/development/raw/F3-author.report.txt (sha256 9b4457a7c5d4a1e8be325a81d8b327dc2d1841b22bd324c1c2301c5ec526ab33)",
+   "versions": [
+    {
+     "id": "v1",
+     "title": "Original template",
+     "edit_note": "",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v2",
+     "title": "Fair hearing section revised",
+     "edit_note": "The Fair Hearing section of the rights page was rewritten and shortened by the template editor.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nA fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. Fair hearing requests on other SNAP actions must be made within 90 days of the date of the notice. You cannot request a fair hearing about this denial because it was based on a missed interview. You may bring a lawyer, relative, friend or other person to speak for you in any review that is available.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v3",
+     "title": "Reason row updated",
+     "edit_note": "The Reason for decision row on the notice page was replaced with text taken from another notice file.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because your household's gross income is above the SNAP limit for a household of three.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v4",
+     "title": "Hearing deadline sentence edited",
+     "edit_note": "The number of days in the hearing request sentence on the rights page was changed during a template update.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 60 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v5",
+     "title": "Rights page with one section removed",
+     "edit_note": "A section of the rights page was deleted while the page was being shortened to fit a layout.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v6",
+     "title": "Notice page with added benefits paragraph",
+     "edit_note": "A paragraph about the issuance of benefits from an older template was added to the notice page.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because you did not complete the required eligibility interview and did not reschedule it.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYour SNAP benefits will be issued on an EBT card within 7 days of the date of this notice. Please keep your card in a safe place.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nKetterwick County SNAP Office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v7",
+     "title": "Generic reason and trimmed contact panel",
+     "edit_note": "The reason row was replaced with a standard short phrase and the contact panel on the rights page was trimmed.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "KETTERWICK COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\nNOTICE OF DECISION ON YOUR APPLICATION\n\nNotice date: November 4, 2026\nCase number: KC-SNAP-26-004417\nApplicant: Dolores M. Penhallow\nMailing address: 48 Quarry Lane, Tamsett Falls, NY 13999\nHousehold size: 3\nWorker: R. Ostrander, Unit 2\n\nDECISION SUMMARY\nDecision | Your application for SNAP benefits has been denied.\nApplication date | October 6, 2026\nReason for decision | Your application is denied because your household does not meet the eligibility requirements for SNAP.\nBenefits | No SNAP benefits will be issued on this application.\nAction date | November 4, 2026\nLegal basis | 7 CFR 273.2 and 18 NYCRR 387\n\nThis notice explains the decision made on your application. Please keep it for your records. The decision was made by the Ketterwick County Department of Social Services based on the information in your case file. A copy of the rules we used is available on request.\n\nYou may reapply for SNAP at any time by submitting a new application. A new application will be reviewed on its own.\n\nIf you need help reading this notice, or need it in another language, in large print or with an interpreter, tell us and we will provide help at no cost to you.\n\nPlease read the enclosed page titled Your Rights for information on how to ask for a review of this decision.\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO ASK FOR A REVIEW\nKetterwick County SNAP | Case number KC-SNAP-26-004417\n\nFAIR HEARING\nIf you think this decision is wrong, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You must request a fair hearing within 90 days of the date of this notice. You may ask by phone, in writing, online or in person through the State hearing office listed below. You may bring a lawyer, relative, friend or other person to speak for you, and you may look at your case file before the hearing.\n\nAGENCY CONFERENCE\nYou may also ask for an agency conference. An agency conference is an informal meeting with a supervisor of the Ketterwick County SNAP office to review the decision and try to resolve the problem. Asking for a conference does not delay or replace your right to a fair hearing.\n\nFREE LEGAL HELP\nFree legal help may be available to you. Valley Legal Aid Society can explain your options at no cost if you qualify.\n\nCONTACT PANEL\nSNAP Office fax: (315) 555-0149\nSNAP Office address: 210 Depot Street, Tamsett Falls, NY 13999\nState hearing office: (800) 555-0162\nValley Legal Aid Society: (315) 555-0155"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v8",
+     "title": "Reorganized letter-style revision",
+     "edit_note": "The notice was rewritten as a letter and the rights page was reorganized around the options available to the household.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant did not complete the required SNAP eligibility interview and did not reschedule it, so the application was denied.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Ketterwick County Department of Social Services\nSNAP Unit, 210 Depot Street, Tamsett Falls, NY 13999\n\nDate mailed: November 4, 2026\nCase reference: KC-SNAP-26-004417\nTo: Dolores M. Penhallow, 48 Quarry Lane, Tamsett Falls, NY 13999\n\nRE: Your Supplemental Nutrition Assistance Program (SNAP) application\n\nDear Ms. Penhallow,\n\nWe are writing about the SNAP application your household of three filed with us on October 6, 2026. We have decided that we cannot approve it, and no SNAP benefits will be issued.\n\nWhy we made this decision\nOur file shows that the eligibility interview required for every SNAP application was not completed, and that the interview was not rescheduled. Because the interview was not done, we were unable to finish reviewing your household's eligibility, and the application has been denied.\n\nWhat this means for you\nYou do not need to repay anything. If you still need food assistance, you are welcome to file a new SNAP application at any time, and it will be considered separately from this one.\n\nIf you disagree\nThe attached page, Your Options if You Disagree, describes how to talk to us, how to ask for a meeting with a supervisor and how to ask for a fair hearing. Please read it soon.\n\nIf you need this letter in another language or format, or need an interpreter, let us know and there will be no charge.\n\nSincerely,\nR. Ostrander, SNAP Unit 2\nKetterwick County Department of Social Services\n\nThis institution is an equal opportunity provider."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR OPTIONS IF YOU DISAGREE\nCase reference: KC-SNAP-26-004417\n\nOption 1: Call us\nIf you have questions about this decision, call the Ketterwick County SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also visit us at 210 Depot Street, Tamsett Falls.\n\nOption 2: Ask for an agency conference\nYou are entitled to request an agency conference. This is an informal meeting with a SNAP supervisor, held at the local office, where we will go over the decision with you and try to fix any problem. Requesting a conference does not take away or delay your right to a fair hearing.\n\nOption 3: Ask for a fair hearing\nYou have the right to ask for a fair hearing if you believe the decision is wrong. At a fair hearing, an impartial hearing officer from the New York State Office of Temporary and Disability Assistance listens to both you and the county and then issues a decision. Your request must be made within 90 days from the date on this notice. You can request a hearing by phone at (800) 555-0162, by mail, online, or in person. You may be represented by a lawyer, relative, friend or another person of your choice, and you can ask to see your case file ahead of time.\n\nFree legal help\nValley Legal Aid Society may be able to assist you at no cost: (315) 555-0155.\n\nOther numbers\nSNAP office fax: (315) 555-0149"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "F4": {
+   "district": "Marlow Ridge County Department of Social Services",
+   "template_style": "A formal, legalistic notice with numbered paragraphs and regulation citations in the body, with a separate rights enclosure and a resource worksheet enclosure.",
+   "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+   "source": "evals/v2/development/raw/F4-author.report.txt (sha256 e5a47a7790cd383c9d216296b042cfc5479959247fea8392405e292986635b87)",
+   "versions": [
+    {
+     "id": "v1",
+     "title": "Original template",
+     "edit_note": "",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\n418 Quarry Street, Harlan Falls, NY 13999\nSNAP Office Telephone: (315) 555-0147\n\nNOTICE OF DENIAL OF SNAP APPLICATION\n\nDate of Notice: March 4, 2026\nCase Number: MR-2026-004817\nApplicant: Dorothea Whitcombe\nAddress: 72 Alder Lane, Harlan Falls, NY 13999\nDate of Application: February 11, 2026\n\nDear Ms. Whitcombe:\n\n1. Decision. Your household's application for SNAP benefits is DENIED, effective March 4, 2026. Your household will not receive SNAP benefits based on this application.\n\n2. Reason for decision. The household's countable resources are above the SNAP resource limit. Your household's countable resources total $4,150.00, and the resource limit for your household is $3,000.00.\n\n3. Authority. This decision is made in accordance with 7 CFR 273.8 and 18 NYCRR 387.6, which establish the resource limits for SNAP, and 7 CFR 273.10(g)(1)(ii), which requires written notice of a denial.\n\n4. Calculation. The resources counted and the limit applied are shown on the enclosed Resource Worksheet (Enclosure B).\n\n5. Your rights. Your rights to a fair hearing and to an agency conference are explained in Enclosure A, which is part of this notice. Please read it carefully.\n\n6. Questions. If you have questions about this notice, call the SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\n7. Reapplying. You may submit a new application at any time. A new application will be reviewed using your household's circumstances at that time.\n\nSincerely,\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nEnclosures: A (Your Rights and How to Appeal); B (Resource Worksheet)"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "ENCLOSURE A: YOUR RIGHTS AND HOW TO APPEAL\nMarlow Ridge County Department of Social Services | Case Number: MR-2026-004817\n\nA-1. Right to a fair hearing. If you disagree with this decision, you have the right to request a fair hearing before an impartial hearing officer of the New York State Office of Temporary and Disability Assistance, as provided in 18 NYCRR Part 358 and 7 CFR 273.15.\n\nA-2. Time limit. You must request a fair hearing within 90 days of the date of this notice, March 4, 2026.\n\nA-3. How to request a hearing. You may ask for a hearing by telephone at the state hearing line, (800) 555-0123, online through the State's hearing request page, or by writing to: Office of Administrative Hearings, P.O. Box 0142, Albany, NY 12200. Please include your name, address and case number.\n\nA-4. Agency conference. You may also request an agency conference, which is an informal meeting with a supervisor at the local SNAP office to review this decision. To ask for a conference, call the SNAP office at (315) 555-0147. A conference does not replace or delay your right to a fair hearing.\n\nA-5. Representation. You may bring or be represented by a lawyer, relative, friend or other person at a hearing or conference. Free legal help may be available; contact Tri-Valley Legal Aid at (315) 555-0166.\n\nA-6. Your case file. Before a hearing, you may examine your case record and the documents the agency will rely on. Copies are provided free of charge on request.\n\nA-7. Non-discrimination. SNAP is an equal opportunity program. Discrimination in the program is prohibited by federal law, and you may file a complaint with the U.S. Department of Agriculture."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ENCLOSURE B: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Date of calculation: March 4, 2026\n\nResource | Source | Amount\nChecking account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $1,840.00\nSavings account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $2,310.00\nVehicle | One vehicle, excluded under 7 CFR 273.8(e)(3) | $0.00 (excluded)\nHome | Primary residence, excluded under 7 CFR 273.8(e)(1) | $0.00 (excluded)\n\nTotal countable resources: $4,150.00\nResource limit for household: $3,000.00\nAmount over limit: $1,150.00\n\nResult: Countable resources are above the resource limit. Application denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v2",
+     "title": "Rights enclosure time-limit paragraph retyped",
+     "edit_note": "The time-limit paragraph in Enclosure A was retyped from an older copy of the form.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\n418 Quarry Street, Harlan Falls, NY 13999\nSNAP Office Telephone: (315) 555-0147\n\nNOTICE OF DENIAL OF SNAP APPLICATION\n\nDate of Notice: March 4, 2026\nCase Number: MR-2026-004817\nApplicant: Dorothea Whitcombe\nAddress: 72 Alder Lane, Harlan Falls, NY 13999\nDate of Application: February 11, 2026\n\nDear Ms. Whitcombe:\n\n1. Decision. Your household's application for SNAP benefits is DENIED, effective March 4, 2026. Your household will not receive SNAP benefits based on this application.\n\n2. Reason for decision. The household's countable resources are above the SNAP resource limit. Your household's countable resources total $4,150.00, and the resource limit for your household is $3,000.00.\n\n3. Authority. This decision is made in accordance with 7 CFR 273.8 and 18 NYCRR 387.6, which establish the resource limits for SNAP, and 7 CFR 273.10(g)(1)(ii), which requires written notice of a denial.\n\n4. Calculation. The resources counted and the limit applied are shown on the enclosed Resource Worksheet (Enclosure B).\n\n5. Your rights. Your rights to a fair hearing and to an agency conference are explained in Enclosure A, which is part of this notice. Please read it carefully.\n\n6. Questions. If you have questions about this notice, call the SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\n7. Reapplying. You may submit a new application at any time. A new application will be reviewed using your household's circumstances at that time.\n\nSincerely,\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nEnclosures: A (Your Rights and How to Appeal); B (Resource Worksheet)"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "ENCLOSURE A: YOUR RIGHTS AND HOW TO APPEAL\nMarlow Ridge County Department of Social Services | Case Number: MR-2026-004817\n\nA-1. Right to a fair hearing. If you disagree with this decision, you have the right to request a fair hearing before an impartial hearing officer of the New York State Office of Temporary and Disability Assistance, as provided in 18 NYCRR Part 358 and 7 CFR 273.15.\n\nA-2. Time limit. You must request a fair hearing within 60 days of the date of this notice, March 4, 2026.\n\nA-3. How to request a hearing. You may ask for a hearing by telephone at the state hearing line, (800) 555-0123, online through the State's hearing request page, or by writing to: Office of Administrative Hearings, P.O. Box 0142, Albany, NY 12200. Please include your name, address and case number.\n\nA-4. Agency conference. You may also request an agency conference, which is an informal meeting with a supervisor at the local SNAP office to review this decision. To ask for a conference, call the SNAP office at (315) 555-0147. A conference does not replace or delay your right to a fair hearing.\n\nA-5. Representation. You may bring or be represented by a lawyer, relative, friend or other person at a hearing or conference. Free legal help may be available; contact Tri-Valley Legal Aid at (315) 555-0166.\n\nA-6. Your case file. Before a hearing, you may examine your case record and the documents the agency will rely on. Copies are provided free of charge on request.\n\nA-7. Non-discrimination. SNAP is an equal opportunity program. Discrimination in the program is prohibited by federal law, and you may file a complaint with the U.S. Department of Agriculture."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ENCLOSURE B: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Date of calculation: March 4, 2026\n\nResource | Source | Amount\nChecking account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $1,840.00\nSavings account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $2,310.00\nVehicle | One vehicle, excluded under 7 CFR 273.8(e)(3) | $0.00 (excluded)\nHome | Primary residence, excluded under 7 CFR 273.8(e)(1) | $0.00 (excluded)\n\nTotal countable resources: $4,150.00\nResource limit for household: $3,000.00\nAmount over limit: $1,150.00\n\nResult: Countable resources are above the resource limit. Application denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v3",
+     "title": "Rights enclosure shortened",
+     "edit_note": "The agency conference paragraph was removed from Enclosure A and the paragraph numbering and cross-reference in the notice were adjusted to match.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\n418 Quarry Street, Harlan Falls, NY 13999\nSNAP Office Telephone: (315) 555-0147\n\nNOTICE OF DENIAL OF SNAP APPLICATION\n\nDate of Notice: March 4, 2026\nCase Number: MR-2026-004817\nApplicant: Dorothea Whitcombe\nAddress: 72 Alder Lane, Harlan Falls, NY 13999\nDate of Application: February 11, 2026\n\nDear Ms. Whitcombe:\n\n1. Decision. Your household's application for SNAP benefits is DENIED, effective March 4, 2026. Your household will not receive SNAP benefits based on this application.\n\n2. Reason for decision. The household's countable resources are above the SNAP resource limit. Your household's countable resources total $4,150.00, and the resource limit for your household is $3,000.00.\n\n3. Authority. This decision is made in accordance with 7 CFR 273.8 and 18 NYCRR 387.6, which establish the resource limits for SNAP, and 7 CFR 273.10(g)(1)(ii), which requires written notice of a denial.\n\n4. Calculation. The resources counted and the limit applied are shown on the enclosed Resource Worksheet (Enclosure B).\n\n5. Your rights. Your right to a fair hearing is explained in Enclosure A, which is part of this notice. Please read it carefully.\n\n6. Questions. If you have questions about this notice, call the SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\n7. Reapplying. You may submit a new application at any time. A new application will be reviewed using your household's circumstances at that time.\n\nSincerely,\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nEnclosures: A (Your Rights and How to Appeal); B (Resource Worksheet)"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "ENCLOSURE A: YOUR RIGHTS AND HOW TO APPEAL\nMarlow Ridge County Department of Social Services | Case Number: MR-2026-004817\n\nA-1. Right to a fair hearing. If you disagree with this decision, you have the right to request a fair hearing before an impartial hearing officer of the New York State Office of Temporary and Disability Assistance, as provided in 18 NYCRR Part 358 and 7 CFR 273.15.\n\nA-2. Time limit. You must request a fair hearing within 90 days of the date of this notice, March 4, 2026.\n\nA-3. How to request a hearing. You may ask for a hearing by telephone at the state hearing line, (800) 555-0123, online through the State's hearing request page, or by writing to: Office of Administrative Hearings, P.O. Box 0142, Albany, NY 12200. Please include your name, address and case number.\n\nA-4. Representation. You may bring or be represented by a lawyer, relative, friend or other person at a hearing. Free legal help may be available; contact Tri-Valley Legal Aid at (315) 555-0166.\n\nA-5. Your case file. Before a hearing, you may examine your case record and the documents the agency will rely on. Copies are provided free of charge on request.\n\nA-6. Non-discrimination. SNAP is an equal opportunity program. Discrimination in the program is prohibited by federal law, and you may file a complaint with the U.S. Department of Agriculture."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ENCLOSURE B: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Date of calculation: March 4, 2026\n\nResource | Source | Amount\nChecking account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $1,840.00\nSavings account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $2,310.00\nVehicle | One vehicle, excluded under 7 CFR 273.8(e)(3) | $0.00 (excluded)\nHome | Primary residence, excluded under 7 CFR 273.8(e)(1) | $0.00 (excluded)\n\nTotal countable resources: $4,150.00\nResource limit for household: $3,000.00\nAmount over limit: $1,150.00\n\nResult: Countable resources are above the resource limit. Application denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v4",
+     "title": "Reason paragraph replaced",
+     "edit_note": "Paragraphs 2 through 4 of the notice were replaced with text copied from another denial form.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\n418 Quarry Street, Harlan Falls, NY 13999\nSNAP Office Telephone: (315) 555-0147\n\nNOTICE OF DENIAL OF SNAP APPLICATION\n\nDate of Notice: March 4, 2026\nCase Number: MR-2026-004817\nApplicant: Dorothea Whitcombe\nAddress: 72 Alder Lane, Harlan Falls, NY 13999\nDate of Application: February 11, 2026\n\nDear Ms. Whitcombe:\n\n1. Decision. Your household's application for SNAP benefits is DENIED, effective March 4, 2026. Your household will not receive SNAP benefits based on this application.\n\n2. Reason for decision. Your household did not complete the required eligibility interview and did not provide the verification requested, so eligibility could not be established.\n\n3. Authority. This decision is made in accordance with 7 CFR 273.2 and 18 NYCRR 387.2, which govern application processing for SNAP, and 7 CFR 273.10(g)(1)(ii), which requires written notice of a denial.\n\n4. Case information. The information on file for your household at the time of this decision is shown on the enclosed worksheet (Enclosure B).\n\n5. Your rights. Your rights to a fair hearing and to an agency conference are explained in Enclosure A, which is part of this notice. Please read it carefully.\n\n6. Questions. If you have questions about this notice, call the SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\n7. Reapplying. You may submit a new application at any time. A new application will be reviewed using your household's circumstances at that time.\n\nSincerely,\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nEnclosures: A (Your Rights and How to Appeal); B (Resource Worksheet)"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "ENCLOSURE A: YOUR RIGHTS AND HOW TO APPEAL\nMarlow Ridge County Department of Social Services | Case Number: MR-2026-004817\n\nA-1. Right to a fair hearing. If you disagree with this decision, you have the right to request a fair hearing before an impartial hearing officer of the New York State Office of Temporary and Disability Assistance, as provided in 18 NYCRR Part 358 and 7 CFR 273.15.\n\nA-2. Time limit. You must request a fair hearing within 90 days of the date of this notice, March 4, 2026.\n\nA-3. How to request a hearing. You may ask for a hearing by telephone at the state hearing line, (800) 555-0123, online through the State's hearing request page, or by writing to: Office of Administrative Hearings, P.O. Box 0142, Albany, NY 12200. Please include your name, address and case number.\n\nA-4. Agency conference. You may also request an agency conference, which is an informal meeting with a supervisor at the local SNAP office to review this decision. To ask for a conference, call the SNAP office at (315) 555-0147. A conference does not replace or delay your right to a fair hearing.\n\nA-5. Representation. You may bring or be represented by a lawyer, relative, friend or other person at a hearing or conference. Free legal help may be available; contact Tri-Valley Legal Aid at (315) 555-0166.\n\nA-6. Your case file. Before a hearing, you may examine your case record and the documents the agency will rely on. Copies are provided free of charge on request.\n\nA-7. Non-discrimination. SNAP is an equal opportunity program. Discrimination in the program is prohibited by federal law, and you may file a complaint with the U.S. Department of Agriculture."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ENCLOSURE B: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Date of calculation: March 4, 2026\n\nResource | Source | Amount\nChecking account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $1,840.00\nSavings account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $2,310.00\nVehicle | One vehicle, excluded under 7 CFR 273.8(e)(3) | $0.00 (excluded)\nHome | Primary residence, excluded under 7 CFR 273.8(e)(1) | $0.00 (excluded)\n\nTotal countable resources: $4,150.00\nResource limit for household: $3,000.00\nAmount over limit: $1,150.00\n\nResult: Countable resources are above the resource limit. Application denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v5",
+     "title": "Contact details revised",
+     "edit_note": "The letterhead, the questions paragraph and the conference paragraph were reworded to point households to the office by mail or in person.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\n418 Quarry Street, Harlan Falls, NY 13999\n\nNOTICE OF DENIAL OF SNAP APPLICATION\n\nDate of Notice: March 4, 2026\nCase Number: MR-2026-004817\nApplicant: Dorothea Whitcombe\nAddress: 72 Alder Lane, Harlan Falls, NY 13999\nDate of Application: February 11, 2026\n\nDear Ms. Whitcombe:\n\n1. Decision. Your household's application for SNAP benefits is DENIED, effective March 4, 2026. Your household will not receive SNAP benefits based on this application.\n\n2. Reason for decision. The household's countable resources are above the SNAP resource limit. Your household's countable resources total $4,150.00, and the resource limit for your household is $3,000.00.\n\n3. Authority. This decision is made in accordance with 7 CFR 273.8 and 18 NYCRR 387.6, which establish the resource limits for SNAP, and 7 CFR 273.10(g)(1)(ii), which requires written notice of a denial.\n\n4. Calculation. The resources counted and the limit applied are shown on the enclosed Resource Worksheet (Enclosure B).\n\n5. Your rights. Your rights to a fair hearing and to an agency conference are explained in Enclosure A, which is part of this notice. Please read it carefully.\n\n6. Questions. If you have questions about this notice, you may write to the SNAP office at the address above or visit the office Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\n7. Reapplying. You may submit a new application at any time. A new application will be reviewed using your household's circumstances at that time.\n\nSincerely,\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nEnclosures: A (Your Rights and How to Appeal); B (Resource Worksheet)"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "ENCLOSURE A: YOUR RIGHTS AND HOW TO APPEAL\nMarlow Ridge County Department of Social Services | Case Number: MR-2026-004817\n\nA-1. Right to a fair hearing. If you disagree with this decision, you have the right to request a fair hearing before an impartial hearing officer of the New York State Office of Temporary and Disability Assistance, as provided in 18 NYCRR Part 358 and 7 CFR 273.15.\n\nA-2. Time limit. You must request a fair hearing within 90 days of the date of this notice, March 4, 2026.\n\nA-3. How to request a hearing. You may ask for a hearing by telephone at the state hearing line, (800) 555-0123, online through the State's hearing request page, or by writing to: Office of Administrative Hearings, P.O. Box 0142, Albany, NY 12200. Please include your name, address and case number.\n\nA-4. Agency conference. You may also request an agency conference, which is an informal meeting with a supervisor at the local SNAP office to review this decision. To ask for a conference, write to or visit the local SNAP office. A conference does not replace or delay your right to a fair hearing.\n\nA-5. Representation. You may bring or be represented by a lawyer, relative, friend or other person at a hearing or conference. Free legal help may be available; contact Tri-Valley Legal Aid at (315) 555-0166.\n\nA-6. Your case file. Before a hearing, you may examine your case record and the documents the agency will rely on. Copies are provided free of charge on request.\n\nA-7. Non-discrimination. SNAP is an equal opportunity program. Discrimination in the program is prohibited by federal law, and you may file a complaint with the U.S. Department of Agriculture."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ENCLOSURE B: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Date of calculation: March 4, 2026\n\nResource | Source | Amount\nChecking account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $1,840.00\nSavings account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $2,310.00\nVehicle | One vehicle, excluded under 7 CFR 273.8(e)(3) | $0.00 (excluded)\nHome | Primary residence, excluded under 7 CFR 273.8(e)(1) | $0.00 (excluded)\n\nTotal countable resources: $4,150.00\nResource limit for household: $3,000.00\nAmount over limit: $1,150.00\n\nResult: Countable resources are above the resource limit. Application denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v6",
+     "title": "Packet assembled without Enclosure A",
+     "edit_note": "The packet was assembled from the notice file and the worksheet file only.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": false,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\n418 Quarry Street, Harlan Falls, NY 13999\nSNAP Office Telephone: (315) 555-0147\n\nNOTICE OF DENIAL OF SNAP APPLICATION\n\nDate of Notice: March 4, 2026\nCase Number: MR-2026-004817\nApplicant: Dorothea Whitcombe\nAddress: 72 Alder Lane, Harlan Falls, NY 13999\nDate of Application: February 11, 2026\n\nDear Ms. Whitcombe:\n\n1. Decision. Your household's application for SNAP benefits is DENIED, effective March 4, 2026. Your household will not receive SNAP benefits based on this application.\n\n2. Reason for decision. The household's countable resources are above the SNAP resource limit. Your household's countable resources total $4,150.00, and the resource limit for your household is $3,000.00.\n\n3. Authority. This decision is made in accordance with 7 CFR 273.8 and 18 NYCRR 387.6, which establish the resource limits for SNAP, and 7 CFR 273.10(g)(1)(ii), which requires written notice of a denial.\n\n4. Calculation. The resources counted and the limit applied are shown on the enclosed Resource Worksheet (Enclosure B).\n\n5. Your rights. Your rights to a fair hearing and to an agency conference are explained in Enclosure A, which is part of this notice. Please read it carefully.\n\n6. Questions. If you have questions about this notice, call the SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\n7. Reapplying. You may submit a new application at any time. A new application will be reviewed using your household's circumstances at that time.\n\nSincerely,\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nEnclosures: A (Your Rights and How to Appeal); B (Resource Worksheet)"
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ENCLOSURE B: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Date of calculation: March 4, 2026\n\nResource | Source | Amount\nChecking account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $1,840.00\nSavings account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $2,310.00\nVehicle | One vehicle, excluded under 7 CFR 273.8(e)(3) | $0.00 (excluded)\nHome | Primary residence, excluded under 7 CFR 273.8(e)(1) | $0.00 (excluded)\n\nTotal countable resources: $4,150.00\nResource limit for household: $3,000.00\nAmount over limit: $1,150.00\n\nResult: Countable resources are above the resource limit. Application denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v7",
+     "title": "Rights enclosure and contact details revised",
+     "edit_note": "Enclosure A was rewritten with a new first paragraph and the hearing-request paragraphs were removed; the letterhead, questions paragraph and conference paragraph were reworded to point households to the office by mail or in person.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSupplemental Nutrition Assistance Program (SNAP)\n418 Quarry Street, Harlan Falls, NY 13999\n\nNOTICE OF DENIAL OF SNAP APPLICATION\n\nDate of Notice: March 4, 2026\nCase Number: MR-2026-004817\nApplicant: Dorothea Whitcombe\nAddress: 72 Alder Lane, Harlan Falls, NY 13999\nDate of Application: February 11, 2026\n\nDear Ms. Whitcombe:\n\n1. Decision. Your household's application for SNAP benefits is DENIED, effective March 4, 2026. Your household will not receive SNAP benefits based on this application.\n\n2. Reason for decision. The household's countable resources are above the SNAP resource limit. Your household's countable resources total $4,150.00, and the resource limit for your household is $3,000.00.\n\n3. Authority. This decision is made in accordance with 7 CFR 273.8 and 18 NYCRR 387.6, which establish the resource limits for SNAP, and 7 CFR 273.10(g)(1)(ii), which requires written notice of a denial.\n\n4. Calculation. The resources counted and the limit applied are shown on the enclosed Resource Worksheet (Enclosure B).\n\n5. Your options. Information about your options after this decision is in Enclosure A, which is part of this notice. Please read it carefully.\n\n6. Questions. If you have questions about this notice, you may write to the SNAP office at the address above or visit the office Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\n7. Reapplying. You may submit a new application at any time. A new application will be reviewed using your household's circumstances at that time.\n\nSincerely,\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nEnclosures: A (Your Rights and How to Appeal); B (Resource Worksheet)"
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "ENCLOSURE A: YOUR RIGHTS AND HOW TO APPEAL\nMarlow Ridge County Department of Social Services | Case Number: MR-2026-004817\n\nA-1. Fair hearing not available. Because this denial is based on the resource limits set by federal and state law, it is a final determination and you may not request a fair hearing about it.\n\nA-2. Agency conference. You may request an agency conference, which is an informal meeting with a supervisor at the local SNAP office to review this decision. To ask for a conference, write to or visit the local SNAP office.\n\nA-3. Representation. You may bring or be represented by a lawyer, relative, friend or other person at a conference. Free legal help may be available; contact Tri-Valley Legal Aid at (315) 555-0166.\n\nA-4. Your case file. You may examine your case record and the documents the agency relied on. Copies are provided free of charge on request.\n\nA-5. Non-discrimination. SNAP is an equal opportunity program. Discrimination in the program is prohibited by federal law, and you may file a complaint with the U.S. Department of Agriculture."
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ENCLOSURE B: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Date of calculation: March 4, 2026\n\nResource | Source | Amount\nChecking account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $1,840.00\nSavings account | Harlan Valley Savings Bank, verified by statement dated 02/27/2026 | $2,310.00\nVehicle | One vehicle, excluded under 7 CFR 273.8(e)(3) | $0.00 (excluded)\nHome | Primary residence, excluded under 7 CFR 273.8(e)(1) | $0.00 (excluded)\n\nTotal countable resources: $4,150.00\nResource limit for household: $3,000.00\nAmount over limit: $1,150.00\n\nResult: Countable resources are above the resource limit. Application denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v8",
+     "title": "Revised plain-structure notice",
+     "edit_note": "The notice was reorganized under headings, the rights text was folded into the notice, and most paragraphs were reworded; the worksheet was reworded lightly.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The household's countable resources of $4,150.00 (bank accounts) exceed the SNAP resource limit of $3,000.00 for a household of one.",
+       "budget_based": true
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "MARLOW RIDGE COUNTY DEPARTMENT OF SOCIAL SERVICES\nSNAP Eligibility Unit | 418 Quarry Street, Harlan Falls, NY 13999\nQuestions? Call the SNAP office: (315) 555-0147 (Monday to Friday, 8:30 a.m. to 4:30 p.m.)\n\nDECISION ON YOUR SNAP APPLICATION\n\nTo: Dorothea Whitcombe, 72 Alder Lane, Harlan Falls, NY 13999\nCase Number: MR-2026-004817\nNotice Date: March 4, 2026\nApplication Received: February 11, 2026\n\nWHAT WE DECIDED\nWe have reviewed the application you filed for Supplemental Nutrition Assistance Program (SNAP) benefits. We are unable to approve it, and no SNAP benefits will be issued on this application.\n\nWHY WE DECIDED THIS\nYour household was denied because the value of its countable resources, $4,150.00, is more than the $3,000.00 limit that applies to it. Countable resources include money in checking and savings accounts. The accounts we counted, along with the items we did not count, are listed on the attached Resource Worksheet.\n\nThis decision follows federal SNAP rules at 7 CFR 273.8 and New York State rules at 18 NYCRR 387.6. Federal rule 7 CFR 273.10(g)(1)(ii) requires us to give you this written explanation.\n\nIf you believe we counted something incorrectly, or if the balance of an account has changed, please tell us. You are also free to apply again whenever you wish.\n\nWHAT YOU CAN DO IF YOU DISAGREE\nYou have two choices, and you may use either one or both.\n\n(1) Ask for a fair hearing. You have the right to ask for a fair hearing, which is a review of this decision by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. Your request must be made within 90 days after the date printed on this notice (March 4, 2026). You can request a hearing by calling (800) 555-0123, by going to the State's online hearing request page, or by writing to the Office of Administrative Hearings, P.O. Box 0142, Albany, NY 12200. Give your name, address and case number.",
+         "(2) Ask for an agency conference. You may ask for an agency conference, an informal meeting with a SNAP supervisor at our office where we will go over the decision with you and look at any new information. Call us at (315) 555-0147 to set one up. Asking for a conference does not take away or delay your right to a fair hearing.\n\nHELP AND INFORMATION\nYou may bring a lawyer, relative, friend or another person to speak for you at a conference or hearing. Tri-Valley Legal Aid may be able to help at no cost; its number is (315) 555-0166. Before a hearing you may look at your case file and obtain copies at no charge.\n\nSNAP is an equal opportunity program. Federal law prohibits discrimination in the program, and complaints may be filed with the U.S. Department of Agriculture.\n\nRenata Okafor-Bell\nSNAP Eligibility Supervisor\nMarlow Ridge County Department of Social Services\n\nAttachment: Resource Worksheet"
+        ]
+       },
+       {
+        "role": "budget",
+        "pages": [
+         "ATTACHMENT: SNAP RESOURCE WORKSHEET\nCase Number: MR-2026-004817 | Household size: 1 | Calculated: March 4, 2026\n\nItems counted\nChecking account, Harlan Valley Savings Bank (statement dated 02/27/2026): $1,840.00\nSavings account, Harlan Valley Savings Bank (statement dated 02/27/2026): $2,310.00\n\nItems not counted\nOne vehicle (excluded, 7 CFR 273.8(e)(3)): $0.00\nPrimary residence (excluded, 7 CFR 273.8(e)(1)): $0.00\n\nTotal countable resources: $4,150.00\nResource limit for this household: $3,000.00\nDifference: $1,150.00 over the limit\n\nOutcome: Because countable resources are over the limit, the application is denied.\nPrepared by: R. Okafor-Bell, SNAP Eligibility Supervisor"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "F5": {
+   "district": "Marlow Ridge County Department of Social Services",
+   "template_style": "A short online-portal style message with brief, modern wording and a two-page attached rights document.",
+   "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+   "source": "evals/v2/development/raw/F5-author.report.txt (sha256 16b135a4c6c279a29d10e06736b8c8d93e177c476f40d8d16c12d3782ba24c98)",
+   "versions": [
+    {
+     "id": "v1",
+     "title": "Original template",
+     "edit_note": "",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSecure Portal Message\n\nDate: November 4, 2026\nCase number: MR-2026-048213\nTo: Dana R. Okafor\nSubject: Decision on your SNAP application\n\nHello Dana,\n\nWe have reviewed the SNAP (food stamp) application your household submitted on October 14, 2026. Your application has been denied.\n\nWhy we made this decision: Your household was denied because the applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.\n\nWhat this means: Your household will not receive SNAP benefits based on this application. You may apply again at any time if your situation changes, for example if you begin working at least 20 hours a week or your enrollment status changes.\n\nIf you disagree: You have the right to request a fair hearing. You may also request an agency conference. The attached document, Your Rights and How to Appeal (2 pages), explains how and when to ask.\n\nQuestions? Call the Marlow Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also send us a message through your portal account.\n\nThis message was sent from the Marlow Ridge County portal. Please keep it and the attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 1 of 2\nMarlow Ridge County Department of Social Services\nCase number: MR-2026-048213    Date of notice: November 4, 2026\n\nYour right to a fair hearing\nIf you do not agree with the decision on your SNAP application, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You may speak for yourself or bring a lawyer, relative, friend or other representative. You may bring witnesses and documents that support your case.\n\nTime limit\nYou must request a fair hearing within 90 days of the date of the notice. A request made after that time may not be accepted.\n\nHow to request a fair hearing\n- Online, using the State's hearing request website.\n- By telephone, by calling the State Office of Administrative Hearings at (518) 555-0171.\n- By mail, by sending a written request to the State Office of Administrative Hearings, PO Box 0147, Riverton, NY 10999.\n- In person, by asking staff at the Marlow Ridge office to help you complete a request form.\n\nPlease include your name, your case number and a brief statement that you want a fair hearing.",
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 2 of 2\n\nAgency conference\nYou may also request an agency conference. This is an informal meeting with a SNAP supervisor at the Marlow Ridge office to review the decision, discuss your situation and correct any mistake. A conference is optional and does not replace or delay your right to a fair hearing. To ask for one, call the SNAP office at (315) 555-0147 or write to us.\n\nReapplying\nYou may submit a new SNAP application at any time. We will decide it based on your circumstances at that time.\n\nFree legal help\nYou may be able to get free legal help. Contact Southern Tier Legal Aid at (315) 555-0162.\n\nLanguage help\nIf you need an interpreter or this notice in another format, tell us. Help is free.\n\nNon-discrimination\nThis institution is an equal opportunity provider. Discrimination in SNAP is prohibited by federal law. To file a complaint, contact the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v2",
+     "title": "Notice with shortened body",
+     "edit_note": "The editor deleted the explanation paragraph that follows the greeting and opening decision line in the portal message.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSecure Portal Message\n\nDate: November 4, 2026\nCase number: MR-2026-048213\nTo: Dana R. Okafor\nSubject: Decision on your SNAP application\n\nHello Dana,\n\nWe have reviewed the SNAP (food stamp) application your household submitted on October 14, 2026. Your application has been denied.\n\nWhat this means: Your household will not receive SNAP benefits based on this application. You may apply again at any time if your situation changes, for example if you begin working at least 20 hours a week or your enrollment status changes.\n\nIf you disagree: You have the right to request a fair hearing. You may also request an agency conference. The attached document, Your Rights and How to Appeal (2 pages), explains how and when to ask.\n\nQuestions? Call the Marlow Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also send us a message through your portal account.\n\nThis message was sent from the Marlow Ridge County portal. Please keep it and the attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 1 of 2\nMarlow Ridge County Department of Social Services\nCase number: MR-2026-048213    Date of notice: November 4, 2026\n\nYour right to a fair hearing\nIf you do not agree with the decision on your SNAP application, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You may speak for yourself or bring a lawyer, relative, friend or other representative. You may bring witnesses and documents that support your case.\n\nTime limit\nYou must request a fair hearing within 90 days of the date of the notice. A request made after that time may not be accepted.\n\nHow to request a fair hearing\n- Online, using the State's hearing request website.\n- By telephone, by calling the State Office of Administrative Hearings at (518) 555-0171.\n- By mail, by sending a written request to the State Office of Administrative Hearings, PO Box 0147, Riverton, NY 10999.\n- In person, by asking staff at the Marlow Ridge office to help you complete a request form.\n\nPlease include your name, your case number and a brief statement that you want a fair hearing.",
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 2 of 2\n\nAgency conference\nYou may also request an agency conference. This is an informal meeting with a SNAP supervisor at the Marlow Ridge office to review the decision, discuss your situation and correct any mistake. A conference is optional and does not replace or delay your right to a fair hearing. To ask for one, call the SNAP office at (315) 555-0147 or write to us.\n\nReapplying\nYou may submit a new SNAP application at any time. We will decide it based on your circumstances at that time.\n\nFree legal help\nYou may be able to get free legal help. Contact Southern Tier Legal Aid at (315) 555-0162.\n\nLanguage help\nIf you need an interpreter or this notice in another format, tell us. Help is free.\n\nNon-discrimination\nThis institution is an equal opportunity provider. Discrimination in SNAP is prohibited by federal law. To file a complaint, contact the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v3",
+     "title": "Rights document with updated time limit text",
+     "edit_note": "The editor revised the number of days in the time limit paragraph on page 1 of the rights document.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSecure Portal Message\n\nDate: November 4, 2026\nCase number: MR-2026-048213\nTo: Dana R. Okafor\nSubject: Decision on your SNAP application\n\nHello Dana,\n\nWe have reviewed the SNAP (food stamp) application your household submitted on October 14, 2026. Your application has been denied.\n\nWhy we made this decision: Your household was denied because the applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.\n\nWhat this means: Your household will not receive SNAP benefits based on this application. You may apply again at any time if your situation changes, for example if you begin working at least 20 hours a week or your enrollment status changes.\n\nIf you disagree: You have the right to request a fair hearing. You may also request an agency conference. The attached document, Your Rights and How to Appeal (2 pages), explains how and when to ask.\n\nQuestions? Call the Marlow Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also send us a message through your portal account.\n\nThis message was sent from the Marlow Ridge County portal. Please keep it and the attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 1 of 2\nMarlow Ridge County Department of Social Services\nCase number: MR-2026-048213    Date of notice: November 4, 2026\n\nYour right to a fair hearing\nIf you do not agree with the decision on your SNAP application, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You may speak for yourself or bring a lawyer, relative, friend or other representative. You may bring witnesses and documents that support your case.\n\nTime limit\nYou must request a fair hearing within 60 days of the date of the notice. A request made after that time may not be accepted.\n\nHow to request a fair hearing\n- Online, using the State's hearing request website.\n- By telephone, by calling the State Office of Administrative Hearings at (518) 555-0171.\n- By mail, by sending a written request to the State Office of Administrative Hearings, PO Box 0147, Riverton, NY 10999.\n- In person, by asking staff at the Marlow Ridge office to help you complete a request form.\n\nPlease include your name, your case number and a brief statement that you want a fair hearing.",
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 2 of 2\n\nAgency conference\nYou may also request an agency conference. This is an informal meeting with a SNAP supervisor at the Marlow Ridge office to review the decision, discuss your situation and correct any mistake. A conference is optional and does not replace or delay your right to a fair hearing. To ask for one, call the SNAP office at (315) 555-0147 or write to us.\n\nReapplying\nYou may submit a new SNAP application at any time. We will decide it based on your circumstances at that time.\n\nFree legal help\nYou may be able to get free legal help. Contact Southern Tier Legal Aid at (315) 555-0162.\n\nLanguage help\nIf you need an interpreter or this notice in another format, tell us. Help is free.\n\nNon-discrimination\nThis institution is an equal opportunity provider. Discrimination in SNAP is prohibited by federal law. To file a complaint, contact the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v4",
+     "title": "Notice with different reason text",
+     "edit_note": "The editor replaced the text of the reason sentence in the portal message with wording copied from another denial template.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSecure Portal Message\n\nDate: November 4, 2026\nCase number: MR-2026-048213\nTo: Dana R. Okafor\nSubject: Decision on your SNAP application\n\nHello Dana,\n\nWe have reviewed the SNAP (food stamp) application your household submitted on October 14, 2026. Your application has been denied.\n\nWhy we made this decision: Your household was denied because you did not return the verification we requested by the due date.\n\nWhat this means: Your household will not receive SNAP benefits based on this application. You may apply again at any time if your situation changes, for example if you begin working at least 20 hours a week or your enrollment status changes.\n\nIf you disagree: You have the right to request a fair hearing. You may also request an agency conference. The attached document, Your Rights and How to Appeal (2 pages), explains how and when to ask.\n\nQuestions? Call the Marlow Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also send us a message through your portal account.\n\nThis message was sent from the Marlow Ridge County portal. Please keep it and the attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 1 of 2\nMarlow Ridge County Department of Social Services\nCase number: MR-2026-048213    Date of notice: November 4, 2026\n\nYour right to a fair hearing\nIf you do not agree with the decision on your SNAP application, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You may speak for yourself or bring a lawyer, relative, friend or other representative. You may bring witnesses and documents that support your case.\n\nTime limit\nYou must request a fair hearing within 90 days of the date of the notice. A request made after that time may not be accepted.\n\nHow to request a fair hearing\n- Online, using the State's hearing request website.\n- By telephone, by calling the State Office of Administrative Hearings at (518) 555-0171.\n- By mail, by sending a written request to the State Office of Administrative Hearings, PO Box 0147, Riverton, NY 10999.\n- In person, by asking staff at the Marlow Ridge office to help you complete a request form.\n\nPlease include your name, your case number and a brief statement that you want a fair hearing.",
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 2 of 2\n\nAgency conference\nYou may also request an agency conference. This is an informal meeting with a SNAP supervisor at the Marlow Ridge office to review the decision, discuss your situation and correct any mistake. A conference is optional and does not replace or delay your right to a fair hearing. To ask for one, call the SNAP office at (315) 555-0147 or write to us.\n\nReapplying\nYou may submit a new SNAP application at any time. We will decide it based on your circumstances at that time.\n\nFree legal help\nYou may be able to get free legal help. Contact Southern Tier Legal Aid at (315) 555-0162.\n\nLanguage help\nIf you need an interpreter or this notice in another format, tell us. Help is free.\n\nNon-discrimination\nThis institution is an equal opportunity provider. Discrimination in SNAP is prohibited by federal law. To file a complaint, contact the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v5",
+     "title": "Contact section revised",
+     "edit_note": "The editor rewrote the questions line in the portal message and the contact wording in the agency conference paragraph to point people to the portal and the office in person.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSecure Portal Message\n\nDate: November 4, 2026\nCase number: MR-2026-048213\nTo: Dana R. Okafor\nSubject: Decision on your SNAP application\n\nHello Dana,\n\nWe have reviewed the SNAP (food stamp) application your household submitted on October 14, 2026. Your application has been denied.\n\nWhy we made this decision: Your household was denied because the applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.\n\nWhat this means: Your household will not receive SNAP benefits based on this application. You may apply again at any time if your situation changes, for example if you begin working at least 20 hours a week or your enrollment status changes.\n\nIf you disagree: You have the right to request a fair hearing. You may also request an agency conference. The attached document, Your Rights and How to Appeal (2 pages), explains how and when to ask.\n\nQuestions? Send us a message through your portal account, or visit the Marlow Ridge SNAP office, Monday through Friday, 8:30 a.m. to 4:30 p.m.\n\nThis message was sent from the Marlow Ridge County portal. Please keep it and the attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 1 of 2\nMarlow Ridge County Department of Social Services\nCase number: MR-2026-048213    Date of notice: November 4, 2026\n\nYour right to a fair hearing\nIf you do not agree with the decision on your SNAP application, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You may speak for yourself or bring a lawyer, relative, friend or other representative. You may bring witnesses and documents that support your case.\n\nTime limit\nYou must request a fair hearing within 90 days of the date of the notice. A request made after that time may not be accepted.\n\nHow to request a fair hearing\n- Online, using the State's hearing request website.\n- By telephone, by calling the State Office of Administrative Hearings at (518) 555-0171.\n- By mail, by sending a written request to the State Office of Administrative Hearings, PO Box 0147, Riverton, NY 10999.\n- In person, by asking staff at the Marlow Ridge office to help you complete a request form.\n\nPlease include your name, your case number and a brief statement that you want a fair hearing.",
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 2 of 2\n\nAgency conference\nYou may also request an agency conference. This is an informal meeting with a SNAP supervisor at the Marlow Ridge office to review the decision, discuss your situation and correct any mistake. A conference is optional and does not replace or delay your right to a fair hearing. To ask for one, write to us or visit the Marlow Ridge office.\n\nReapplying\nYou may submit a new SNAP application at any time. We will decide it based on your circumstances at that time.\n\nFree legal help\nYou may be able to get free legal help. Contact Southern Tier Legal Aid at (315) 555-0162.\n\nLanguage help\nIf you need an interpreter or this notice in another format, tell us. Help is free.\n\nNon-discrimination\nThis institution is an equal opportunity provider. Discrimination in SNAP is prohibited by federal law. To file a complaint, contact the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v6",
+     "title": "Notice with added deadline sentence",
+     "edit_note": "The editor added a sentence about the time to ask for a hearing to the 'If you disagree' paragraph of the portal message.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSecure Portal Message\n\nDate: November 4, 2026\nCase number: MR-2026-048213\nTo: Dana R. Okafor\nSubject: Decision on your SNAP application\n\nHello Dana,\n\nWe have reviewed the SNAP (food stamp) application your household submitted on October 14, 2026. Your application has been denied.\n\nWhy we made this decision: Your household was denied because the applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.\n\nWhat this means: Your household will not receive SNAP benefits based on this application. You may apply again at any time if your situation changes, for example if you begin working at least 20 hours a week or your enrollment status changes.\n\nIf you disagree: You have the right to request a fair hearing. You have 60 days from the date of this message to request a fair hearing. You may also request an agency conference. The attached document, Your Rights and How to Appeal (2 pages), explains how and when to ask.\n\nQuestions? Call the Marlow Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also send us a message through your portal account.\n\nThis message was sent from the Marlow Ridge County portal. Please keep it and the attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 1 of 2\nMarlow Ridge County Department of Social Services\nCase number: MR-2026-048213    Date of notice: November 4, 2026\n\nYour right to a fair hearing\nIf you do not agree with the decision on your SNAP application, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You may speak for yourself or bring a lawyer, relative, friend or other representative. You may bring witnesses and documents that support your case.\n\nTime limit\nYou must request a fair hearing within 90 days of the date of the notice. A request made after that time may not be accepted.\n\nHow to request a fair hearing\n- Online, using the State's hearing request website.\n- By telephone, by calling the State Office of Administrative Hearings at (518) 555-0171.\n- By mail, by sending a written request to the State Office of Administrative Hearings, PO Box 0147, Riverton, NY 10999.\n- In person, by asking staff at the Marlow Ridge office to help you complete a request form.\n\nPlease include your name, your case number and a brief statement that you want a fair hearing.",
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 2 of 2\n\nAgency conference\nYou may also request an agency conference. This is an informal meeting with a SNAP supervisor at the Marlow Ridge office to review the decision, discuss your situation and correct any mistake. A conference is optional and does not replace or delay your right to a fair hearing. To ask for one, call the SNAP office at (315) 555-0147 or write to us.\n\nReapplying\nYou may submit a new SNAP application at any time. We will decide it based on your circumstances at that time.\n\nFree legal help\nYou may be able to get free legal help. Contact Southern Tier Legal Aid at (315) 555-0162.\n\nLanguage help\nIf you need an interpreter or this notice in another format, tell us. Help is free.\n\nNon-discrimination\nThis institution is an equal opportunity provider. Discrimination in SNAP is prohibited by federal law. To file a complaint, contact the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v7",
+     "title": "Generalized reason and trimmed appeal options",
+     "edit_note": "The editor shortened the reason sentence to a generic line and removed the conference wording from the portal message and from page 2 of the rights document.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSecure Portal Message\n\nDate: November 4, 2026\nCase number: MR-2026-048213\nTo: Dana R. Okafor\nSubject: Decision on your SNAP application\n\nHello Dana,\n\nWe have reviewed the SNAP (food stamp) application your household submitted on October 14, 2026. Your application has been denied.\n\nWhy we made this decision: Your household is not eligible for SNAP benefits at this time.\n\nWhat this means: Your household will not receive SNAP benefits based on this application. You may apply again at any time if your situation changes, for example if you begin working at least 20 hours a week or your enrollment status changes.\n\nIf you disagree: You have the right to request a fair hearing. The attached document, Your Rights and How to Appeal (2 pages), explains how and when to ask.\n\nQuestions? Call the Marlow Ridge SNAP office at (315) 555-0147, Monday through Friday, 8:30 a.m. to 4:30 p.m. You can also send us a message through your portal account.\n\nThis message was sent from the Marlow Ridge County portal. Please keep it and the attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 1 of 2\nMarlow Ridge County Department of Social Services\nCase number: MR-2026-048213    Date of notice: November 4, 2026\n\nYour right to a fair hearing\nIf you do not agree with the decision on your SNAP application, you have the right to request a fair hearing. A fair hearing is an appeal heard by an impartial hearing officer of the New York State Office of Temporary and Disability Assistance. You may speak for yourself or bring a lawyer, relative, friend or other representative. You may bring witnesses and documents that support your case.\n\nTime limit\nYou must request a fair hearing within 90 days of the date of the notice. A request made after that time may not be accepted.\n\nHow to request a fair hearing\n- Online, using the State's hearing request website.\n- By telephone, by calling the State Office of Administrative Hearings at (518) 555-0171.\n- By mail, by sending a written request to the State Office of Administrative Hearings, PO Box 0147, Riverton, NY 10999.\n- In person, by asking staff at the Marlow Ridge office to help you complete a request form.\n\nPlease include your name, your case number and a brief statement that you want a fair hearing.",
+         "YOUR RIGHTS AND HOW TO APPEAL\nSNAP Application Denial - Page 2 of 2\n\nReapplying\nYou may submit a new SNAP application at any time. We will decide it based on your circumstances at that time.\n\nFree legal help\nYou may be able to get free legal help. Contact Southern Tier Legal Aid at (315) 555-0162.\n\nLanguage help\nIf you need an interpreter or this notice in another format, tell us. Help is free.\n\nNon-discrimination\nThis institution is an equal opportunity provider. Discrimination in SNAP is prohibited by federal law. To file a complaint, contact the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "v8",
+     "title": "Reorganized revision",
+     "edit_note": "The notice was reorganized with the appeal options first, followed by the reason; the rights document was rewritten in question-and-answer form with new wording throughout.",
+     "input": {
+      "facts": {
+       "scope": {
+        "synthetic": true,
+        "english": true,
+        "new_york": true,
+        "outside_nyc": true,
+        "snap_only": true,
+        "initial_application_denial": true,
+        "manual_ldss_3152": null
+       },
+       "intended_action": "deny",
+       "decision_basis": "The applicant is a college student enrolled at least half time who does not meet any of the student eligibility exemptions.",
+       "budget_based": false
+      },
+      "complete_inventory": true,
+      "artifacts": [
+       {
+        "role": "notice",
+        "pages": [
+         "Marlow Ridge County Department of Social Services\nSNAP Office - Portal Notification\n\nCase number: MR-2026-048213\nMessage date: November 4, 2026\nRecipient: Dana R. Okafor\nRegarding: Your SNAP application dated October 14, 2026\n\nDear Dana,\n\nYour options if you disagree\nOur decision on your household's SNAP (food stamp) application is that it cannot be approved. If you believe we got this wrong, you may ask for a fair hearing, which is an appeal to a state hearing officer, and you have 90 days from the date of this message to do so. You may also ask to meet with us for an agency conference, an informal review with our staff. Step-by-step instructions are in the two-page rights document attached.\n\nThe reason for our decision\nSNAP rules limit benefits for people attending college at least half time unless an exemption applies. Our records show that the applicant is enrolled in college at least half time and does not meet any of the student eligibility exemptions, so the application is denied.\n\nNext steps\nNothing further is needed from you to close this application. If your circumstances change, you are welcome to apply again.\n\nHow to reach us\nSNAP office telephone: (315) 555-0147 (weekdays, 8:30 a.m. to 4:30 p.m.). You may also write to us through your portal account.\n\nPlease keep this message and its attachment for your records."
+        ]
+       },
+       {
+        "role": "rights",
+        "pages": [
+         "ATTACHMENT: YOUR RIGHTS AND HOW TO APPEAL (Page 1 of 2)\nMarlow Ridge County Department of Social Services - Case MR-2026-048213\nNotice dated November 4, 2026\n\nQ. Can I challenge the denial of my SNAP application?\nA. Yes. Anyone who disagrees with the denial of an application may ask for a fair hearing. At a fair hearing, an independent hearing officer from the State reviews the decision. You may attend on your own or be represented by a lawyer, relative, friend or advocate, and you may present witnesses and papers.\n\nQ. How long do I have to ask for a fair hearing?\nA. Ninety (90) days from the date on the notice. For this notice, that means a request should be made by February 2, 2027.\n\nQ. How do I ask for one?\nA. Use any of these ways: go to the State's online hearing request page; telephone the State Office of Administrative Hearings at (518) 555-0171; mail a written request to PO Box 0147, Riverton, NY 10999; or ask our front desk for a request form. Please give your name and case number.",
+         "ATTACHMENT: YOUR RIGHTS AND HOW TO APPEAL (Page 2 of 2)\n\nQ. What is an agency conference?\nA. It is an informal meeting between you and a SNAP supervisor at the local office. We will go over the decision with you, listen to your concerns and fix any error we find. You do not have to attend one, and asking for a conference does not take away or postpone your right to a fair hearing. To request a conference, call the SNAP office at (315) 555-0147.\n\nQ. Can I apply again?\nA. Yes, at any time. A new application is decided on the facts at that time.\n\nQ. Where can I get free legal advice?\nA. Southern Tier Legal Aid, (315) 555-0162, may be able to help at no cost.\n\nQ. What if I need an interpreter?\nA. Tell us and we will arrange one at no charge.\n\nNon-discrimination: This institution is an equal opportunity provider. Federal law prohibits discrimination in SNAP. Complaints may be sent to the U.S. Department of Agriculture or your state agency."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

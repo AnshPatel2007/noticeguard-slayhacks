@@ -1,0 +1,11 @@
+{
+  "dataset": "ny-snap-pilot-v1",
+  "adjudication": "Single author (Codex), contract and supplied case facts, before baseline implementation. No independent expert review.",
+  "sha256": {
+    "data/synthetic/v1/notices.jsonl": "95dd15fd0ca41918b4ba0eda575ea7af2729d8cb2fd864bacee337f1c8f7c31c",
+    "evals/v1/oracle.jsonl": "a927ee20f8b76141abe97ab14b452516ff901d8df603328ff967fd24fc45a2db",
+    "evals/v1/families.json": "48a7fa7a73fc277838b228687e350ae7b7751449a56b2d58252a6eaa55906fd7",
+    "policies/ny-snap/v1/contract.json": "9080e4d9804f130d97fa88c760ada2f5fa479b9b09dde2b5d6d54d3baa3157c7",
+    "policies/ny-snap/v1/sources.json": "cdc95c45a732ca44c3c1f5c720ebd97c4223f9d19144773d04ebe8bf812c0d8c"
+  }
+}

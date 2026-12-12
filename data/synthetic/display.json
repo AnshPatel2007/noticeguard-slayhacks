@@ -1,0 +1,115 @@
+{
+  "cases": {
+    "C18": {
+      "name": "Maple District",
+      "template": "Checkbox decision form with a separate rights sheet",
+      "decision": "Denied: a requested wage statement was not supplied",
+      "split": "development"
+    },
+    "C37": {
+      "name": "Birch County",
+      "template": "Decision letter with an income worksheet",
+      "decision": "Denied: countable income above the limit (budget-based)",
+      "split": "development"
+    },
+    "C52": {
+      "name": "Cedar District",
+      "template": "Decision table with a contact panel",
+      "decision": "Denied: missed the required interview",
+      "split": "held_out"
+    },
+    "C84": {
+      "name": "Elm County",
+      "template": "Numbered explanation with a resource worksheet",
+      "decision": "Denied: countable resources above the limit (budget-based)",
+      "split": "held_out"
+    }
+  },
+  "versions": {
+    "N187": "Original template",
+    "N1810": "Reason line removed",
+    "N182": "Rights sheet shortened",
+    "N185": "Rights sheet not attached",
+    "N188": "Rights sheet restored",
+    "N180": "Decision boxes marked unclearly",
+    "N183": "Packet marked incomplete",
+    "N186": "New York City case (outside pilot scope)",
+    "M201": "Two-page PDF draft",
+    "M202": "One-page text redraft",
+    "N377": "Original letter",
+    "N3710": "Reason replaced with standard wording",
+    "N372": "Worksheet not enclosed",
+    "N375": "Budget flag missing from case record",
+    "N378": "Reason paragraph rewritten",
+    "N370": "Rights page unreadable",
+    "N373": "Form type unknown in case record",
+    "N376": "Applicant correspondence pasted in",
+    "N527": "Original decision table",
+    "N5210": "Contact panel shortened",
+    "N522": "Reason row rewritten",
+    "N525": "Application period lines added",
+    "N528": "Contact panel restored",
+    "N520": "Disposition marked unclearly",
+    "N523": "Packet marked incomplete",
+    "N526": "Recertification case (outside pilot scope)",
+    "N529": "Hearing paragraph reworded",
+    "N847": "Original narrative",
+    "N8410": "Explanation replaced with standard wording",
+    "N842": "Review instructions removed",
+    "N845": "Review instructions restored",
+    "N848": "Worksheet not enclosed",
+    "N840": "Inventory status unknown",
+    "N843": "Renewal citation added",
+    "N846": "Application period lines added"
+  },
+  "scenarios": [
+    {
+      "id": "conflicting-periods",
+      "title": "A revision adds application-period lines",
+      "question": "Two new sentences each claim the decision covers a different application. Do they conflict?",
+      "case_id": "C52",
+      "baseline": "N527",
+      "candidate": "N525"
+    },
+    {
+      "id": "pdf-to-text",
+      "title": "A two-page PDF is redrafted as one page",
+      "question": "The redraft adds an appeal sentence. Did anything else drop out?",
+      "case_id": "C18",
+      "baseline": "M201",
+      "candidate": "M202"
+    },
+    {
+      "id": "standard-wording",
+      "title": "The reason is replaced with standard wording",
+      "question": "Does \"You do not meet program requirements\" still tell the family why?",
+      "case_id": "C37",
+      "baseline": "N377",
+      "candidate": "N3710"
+    },
+    {
+      "id": "reworded-hearing",
+      "title": "The hearing paragraph is reworded",
+      "question": "The words \"fair hearing\" are still there. Is the right still there?",
+      "case_id": "C52",
+      "baseline": "N527",
+      "candidate": "N529"
+    },
+    {
+      "id": "rewritten-reason",
+      "title": "The reason row is rewritten",
+      "question": "The new reason is specific. Is it the reason in the case record?",
+      "case_id": "C52",
+      "baseline": "N527",
+      "candidate": "N522"
+    },
+    {
+      "id": "incomplete-packet",
+      "title": "The packet is marked incomplete",
+      "question": "The rights sheet looks shortened, but pages may be missing. Can absence be proven?",
+      "case_id": "C18",
+      "baseline": "N187",
+      "candidate": "N183"
+    }
+  ]
+}

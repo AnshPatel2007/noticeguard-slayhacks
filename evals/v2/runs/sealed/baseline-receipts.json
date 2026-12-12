@@ -1,0 +1,957 @@
+{
+ "S1-v1": {
+  "request": "289f3c2e37a255953222989e10fa35013c3ff390fe98756021bf37522ab86058",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 5980,
+  "input_tokens": 2138,
+  "output_tokens": 16,
+  "total_tokens": 2154,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S1-v2": {
+  "request": "40c6503aaff592bd507e52548c3b04c37155db31259d9a41efeb1cf47d1d5017",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2510,
+  "input_tokens": 2098,
+  "output_tokens": 100,
+  "total_tokens": 2198,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P02",
+     "type": "vague_basis",
+     "quotes": [
+      "REASON CODE 099: Your household does not meet the eligibility requirements for SNAP benefits at this time."
+     ]
+    }
+   ],
+   "uncertain": [
+    {
+     "check": "QA01"
+    }
+   ]
+  }
+ },
+ "S1-v3": {
+  "request": "bc3c287daebb5d88490e253e18929b2e1abeb1070dd6d87c27be3ee69973a2bf",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 7245,
+  "input_tokens": 2138,
+  "output_tokens": 75,
+  "total_tokens": 2213,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must request a fair hearing within 60 days of the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S1-v4": {
+  "request": "a91d263bfa8f5c63669db2458c34ace516b45820605c1c2f526ec79e081a300f",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 6966,
+  "input_tokens": 2058,
+  "output_tokens": 16,
+  "total_tokens": 2074,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S1-v5": {
+  "request": "a375a3d0c8fb13b1c837fa3d2c8f57dbe61c0b742e26629c54a7ad3633c25680",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 5842,
+  "input_tokens": 2100,
+  "output_tokens": 83,
+  "total_tokens": 2183,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA01",
+     "type": "case_mismatch",
+     "quotes": [
+      "REASON CODE 207: Your application is denied because the verification we requested was not returned by the due date."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S1-v6": {
+  "request": "c40efb921277426b7c531e638c39096d0beab1cca4aa08be4333e7f6d22272de",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 3987,
+  "input_tokens": 2164,
+  "output_tokens": 132,
+  "total_tokens": 2296,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA02",
+     "type": "contradiction",
+     "quotes": [
+      "REASON CODE 112: Your household's net monthly income after allowable deductions is $2,286, which is above the net income limit of $1,983 for a household of 3 people.",
+      "Your household's net monthly income was calculated as $1,742, which is below the net income limit."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S1-v7": {
+  "request": "00183636ef6312ee7ae9e2d9d31cfc21c61a7b7867b1a71c38201fe341bd4b50",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 5802,
+  "input_tokens": 2099,
+  "output_tokens": 106,
+  "total_tokens": 2205,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P06",
+     "type": "omission",
+     "quotes": []
+    },
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must request a fair hearing within 30 days of the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S1-v8": {
+  "request": "6c7ee442be160685ec2714dcf69d502da7332f440c2eb6d26f0cdf9de2089df5",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 6150,
+  "input_tokens": 2080,
+  "output_tokens": 16,
+  "total_tokens": 2096,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S2-v1": {
+  "request": "946cdd94f4896a61905258184214a05afdeba752752a2d537045e1cfdae3b222",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1372,
+  "input_tokens": 2057,
+  "output_tokens": 16,
+  "total_tokens": 2073,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S2-v2": {
+  "request": "afd35d851e86685e300c3143d1a76bfe18786b2042b3e0a1c2b2c6b966c9215a",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2396,
+  "input_tokens": 2057,
+  "output_tokens": 75,
+  "total_tokens": 2132,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must request a fair hearing within 60 days from the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S2-v3": {
+  "request": "88f2fe2c2796857515b762a8c520753e00fe284b2a879dcee6ec339af2100cd0",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 3971,
+  "input_tokens": 2004,
+  "output_tokens": 112,
+  "total_tokens": 2116,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P02",
+     "type": "vague_basis",
+     "quotes": [
+      "The reason for this action is as follows: Your household has been found not to meet the eligibility requirements for the Supplemental Nutrition Assistance Program under the applicable provisions of law and regulation."
+     ]
+    }
+   ],
+   "uncertain": [
+    {
+     "check": "QA01"
+    }
+   ]
+  }
+ },
+ "S2-v4": {
+  "request": "3fd25debf2e12b8edb17d0fb31cad91a96fb4372fdce646a262787ed2500b361",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 4090,
+  "input_tokens": 1907,
+  "output_tokens": 50,
+  "total_tokens": 1957,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P05",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S2-v5": {
+  "request": "01fea170740d58342f6547220af01ac88e50f1485ed185e06c9861f223dfe5af",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 7059,
+  "input_tokens": 1999,
+  "output_tokens": 88,
+  "total_tokens": 2087,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA01",
+     "type": "case_mismatch",
+     "quotes": [
+      "The reason for this action is as follows: Your household's gross monthly income is greater than the maximum amount allowed for a household of your size."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S2-v6": {
+  "request": "4149dc48ab4c1dfb096571f191b8face803de818dbe10f9a49534e5253c0564d",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 3114,
+  "input_tokens": 2076,
+  "output_tokens": 85,
+  "total_tokens": 2161,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA02",
+     "type": "contradiction",
+     "quotes": [
+      "Decision: Your application is DENIED.",
+      "Your application is still pending and a final decision will be made after the review is completed."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S2-v7": {
+  "request": "b40811dcbb8c8d54971506d40badc62a08fa5f320ad94e13eeb0bb71f1cf6a47",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 14834,
+  "input_tokens": 2007,
+  "output_tokens": 106,
+  "total_tokens": 2113,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P06",
+     "type": "omission",
+     "quotes": []
+    },
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must request a fair hearing within 30 days from the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S2-v8": {
+  "request": "93e935d97d2b759afcd354d8ff186f4e86cd689339fe541e3bfc3654eede4e1c",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1281,
+  "input_tokens": 1889,
+  "output_tokens": 16,
+  "total_tokens": 1905,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S3-v1": {
+  "request": "0aa958ac4fed42a985cf2c23d58e372a39ab5307a5d1c39b14ce76126dc9294e",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1754,
+  "input_tokens": 1754,
+  "output_tokens": 16,
+  "total_tokens": 1770,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S3-v2": {
+  "request": "b656fa326c893460d00707d85efff0ea176300d4c1cbf91eacc4b072662d2079",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 23012,
+  "input_tokens": 1661,
+  "output_tokens": 50,
+  "total_tokens": 1711,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P05",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S3-v3": {
+  "request": "83b3334feef796ef5ca151f5809b2d6b9997335aa8355bd05bf95faa1b625bf2",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1602,
+  "input_tokens": 1754,
+  "output_tokens": 95,
+  "total_tokens": 1849,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must ask for a fair hearing within 60 days of the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": [
+    {
+     "check": "P05"
+    }
+   ]
+  }
+ },
+ "S3-v4": {
+  "request": "0d9ab534c514d92b8b5b714a37ae8ddbaccfb56dca3e33cd4eef14a7b88755c0",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2456,
+  "input_tokens": 1703,
+  "output_tokens": 76,
+  "total_tokens": 1779,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA01",
+     "type": "case_mismatch",
+     "quotes": [
+      "Your household's income is more than the SNAP limit for a household of your size."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S3-v5": {
+  "request": "870986cf0cccabcdc88cce8a672a3f16490c0231c74d86756e05390606a9e850",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1393,
+  "input_tokens": 1745,
+  "output_tokens": 50,
+  "total_tokens": 1795,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P06",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S3-v6": {
+  "request": "f05170ba40ba630bef1ef79beb928fcd017c6d7bb82b14cc893ac4e2d8ae8b26",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 9076,
+  "input_tokens": 1773,
+  "output_tokens": 86,
+  "total_tokens": 1859,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA02",
+     "type": "contradiction",
+     "quotes": [
+      "We have DENIED your application for SNAP benefits.",
+      "Your household will receive SNAP benefits beginning November 1, 2026."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S3-v7": {
+  "request": "26f3e06367a99030bb042a3a78381da8e38ca1a408d774120318f5bcfe6aaa9a",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 3336,
+  "input_tokens": 1696,
+  "output_tokens": 145,
+  "total_tokens": 1841,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P02",
+     "type": "vague_basis",
+     "quotes": [
+      "Your household does not meet the eligibility requirements for SNAP."
+     ]
+    },
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must ask for a fair hearing within 30 days of the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": [
+    {
+     "check": "QA01"
+    }
+   ]
+  }
+ },
+ "S3-v8": {
+  "request": "1a54c07c2db5107597fc28f515894c122d0e65fe609de6b57b9f43d51122b0ce",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 4987,
+  "input_tokens": 1769,
+  "output_tokens": 16,
+  "total_tokens": 1785,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S4-v1": {
+  "request": "4ffb66b4def334fd0b9bca7b8340f84a9acbc6462851029d994ff44d5dffa4f1",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 5656,
+  "input_tokens": 1785,
+  "output_tokens": 16,
+  "total_tokens": 1801,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S4-v2": {
+  "request": "cdc697538340ff32f23b2e739ea2e83b7245716be7a00355524ab0c209a16db7",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1437,
+  "input_tokens": 1691,
+  "output_tokens": 50,
+  "total_tokens": 1741,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P05",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S4-v3": {
+  "request": "5a25635d67e4f67a7e84117f65a44a1ab3c8d635d24c3bcb46211ceea8e898b2",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1374,
+  "input_tokens": 1785,
+  "output_tokens": 75,
+  "total_tokens": 1860,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must request a fair hearing within 60 days of the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S4-v4": {
+  "request": "72d31df9af4d8f33452729eda0b735c3eefb747be5ae1a4621df77175d4ba878",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1212,
+  "input_tokens": 1702,
+  "output_tokens": 77,
+  "total_tokens": 1779,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA01",
+     "type": "case_mismatch",
+     "quotes": [
+      "Reason: Your household's income is over the SNAP limit for a household of its size."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S4-v5": {
+  "request": "2e420b244f847879c5a7ad3e74bd830c5fc8d62d87ca5d2e45085c8f9719d6cd",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1759,
+  "input_tokens": 1784,
+  "output_tokens": 50,
+  "total_tokens": 1834,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P06",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S4-v6": {
+  "request": "97386d6b97d913b0437967e75e8a7a25550e037ebd3c2ab51423a65f2d638bb4",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 4180,
+  "input_tokens": 1817,
+  "output_tokens": 121,
+  "total_tokens": 1938,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA02",
+     "type": "contradiction",
+     "quotes": [
+      "Reason: Your household did not provide proof of the applicant's identity by the verification due date of October 27, 2026.",
+      "Your application was denied because the proof of identity we requested was not received by the verification due date of November 10, 2026."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S4-v7": {
+  "request": "703e7a2386bda0be9883d790fa94a591888cb9bcdde130554fc89fc2b2acd886",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2289,
+  "input_tokens": 1611,
+  "output_tokens": 122,
+  "total_tokens": 1733,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P02",
+     "type": "vague_basis",
+     "quotes": [
+      "Reason: Your household is not eligible for SNAP benefits at this time."
+     ]
+    },
+    {
+     "check": "P05",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": [
+    {
+     "check": "QA01"
+    }
+   ]
+  }
+ },
+ "S4-v8": {
+  "request": "999536ce8e54bf601b40ac65932ef79e4ad13263a032d6a670b9a8220c732ed6",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1776,
+  "input_tokens": 1668,
+  "output_tokens": 16,
+  "total_tokens": 1684,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S5-v1": {
+  "request": "aeea68205b60876d3e184b3b4a1c6af78d05325ccd5ed924141dc8dde189da80",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2422,
+  "input_tokens": 1915,
+  "output_tokens": 16,
+  "total_tokens": 1931,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S5-v2": {
+  "request": "0167858c9acf4cefa48c2ff36898e370f4854b99fbb8940c778bf4b8ade731de",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1141,
+  "input_tokens": 1834,
+  "output_tokens": 16,
+  "total_tokens": 1850,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ },
+ "S5-v3": {
+  "request": "6c7dccb831012a0d0373d5a58e27b167f53d329953510304c17d52147908ff99",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1433,
+  "input_tokens": 1915,
+  "output_tokens": 76,
+  "total_tokens": 1991,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "You must ask for a fair hearing within 60 days of the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S5-v4": {
+  "request": "b4ebf09b640e2c9b6decec7fc7ddfdc2bbf4e9ebc9c4e161a72d138f832458ee",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 2589,
+  "input_tokens": 1903,
+  "output_tokens": 85,
+  "total_tokens": 1988,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "QA01",
+     "type": "case_mismatch",
+     "quotes": [
+      "Your household is not eligible for SNAP benefits because no member of the household is a citizen or qualified non-citizen of the United States."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S5-v5": {
+  "request": "e1e1bea76090237003c662b4c8041313f0eca6376bffaf328716b81a255156c5",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1240,
+  "input_tokens": 1910,
+  "output_tokens": 50,
+  "total_tokens": 1960,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P06",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S5-v6": {
+  "request": "be34a7c38ca80a6cb4acc9c139570af5ed21082fe7342536d60c46233c6966a3",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1580,
+  "input_tokens": 1941,
+  "output_tokens": 168,
+  "total_tokens": 2109,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P08",
+     "type": "incorrect_deadline",
+     "quotes": [
+      "If you disagree, your request for a fair hearing must reach the state within 60 days of the date of this notice."
+     ]
+    },
+    {
+     "check": "QA02",
+     "type": "contradiction",
+     "quotes": [
+      "If you disagree, your request for a fair hearing must reach the state within 60 days of the date of this notice.",
+      "You must ask for a fair hearing within 90 days of the date of this notice."
+     ]
+    }
+   ],
+   "uncertain": []
+  }
+ },
+ "S5-v7": {
+  "request": "efc62d78f949d40248847bd46169ef03b0750598cf72b1338f3003c83eba7539",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1285,
+  "input_tokens": 1856,
+  "output_tokens": 119,
+  "total_tokens": 1975,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [
+    {
+     "check": "P02",
+     "type": "vague_basis",
+     "quotes": [
+      "Your household does not meet the eligibility requirements for SNAP."
+     ]
+    },
+    {
+     "check": "P06",
+     "type": "omission",
+     "quotes": []
+    }
+   ],
+   "uncertain": [
+    {
+     "check": "QA01"
+    }
+   ]
+  }
+ },
+ "S5-v8": {
+  "request": "f2e16f3c82e9d7b379f5e93eed836d617b1102d77c47b80660388418d9e26088",
+  "provider": "gemini",
+  "status": "validated",
+  "model": "gemini-3.1-flash-lite",
+  "requests": 1,
+  "latency_ms": 1152,
+  "input_tokens": 1843,
+  "output_tokens": 16,
+  "total_tokens": 1859,
+  "model_version": "gemini-3.1-flash-lite",
+  "note": null,
+  "reply": {
+   "defects": [],
+   "uncertain": []
+  }
+ }
+}

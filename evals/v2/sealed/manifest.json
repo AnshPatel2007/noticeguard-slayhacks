@@ -1,0 +1,82 @@
+{
+  "S1": {
+    "agent_type": "general-purpose",
+    "model": "sonnet",
+    "tool_calls": [
+      "Write",
+      "SubagentHandback"
+    ],
+    "write_targets": [
+      "S1-author.json"
+    ],
+    "forbidden_tools": [],
+    "sha256": "e9a1f5d279018e2c0cf4aea3bbd802fa1745d73b54b778f5fefbbef2bda2a15b",
+    "versions": 8,
+    "defects": 7,
+    "quotes_not_found": 0
+  },
+  "S2": {
+    "agent_type": "general-purpose",
+    "model": "sonnet",
+    "tool_calls": [
+      "Write",
+      "SubagentHandback"
+    ],
+    "write_targets": [
+      "S2-author.json"
+    ],
+    "forbidden_tools": [],
+    "sha256": "50fe34e43ac5af0438f313914c58bb63cabb825c8dc6911f12331aaed6b072c9",
+    "versions": 8,
+    "defects": 7,
+    "quotes_not_found": 0
+  },
+  "S3": {
+    "agent_type": "general-purpose",
+    "model": "sonnet",
+    "tool_calls": [
+      "Write",
+      "SubagentHandback"
+    ],
+    "write_targets": [
+      "S3-author.json"
+    ],
+    "forbidden_tools": [],
+    "sha256": "0cf1ab33e14d2a76088e6f8e3e7a80b9e961a9debe3d0a59fc642145031196a0",
+    "versions": 8,
+    "defects": 7,
+    "quotes_not_found": 0
+  },
+  "S4": {
+    "agent_type": "general-purpose",
+    "model": "sonnet",
+    "tool_calls": [
+      "Write",
+      "SubagentHandback"
+    ],
+    "write_targets": [
+      "S4-author.json"
+    ],
+    "forbidden_tools": [],
+    "sha256": "abee57f0beba1c0f9dfdabe218f08d583fd4f43c56809a2b277d4af0c443c834",
+    "versions": 8,
+    "defects": 7,
+    "quotes_not_found": 0
+  },
+  "S5": {
+    "agent_type": "general-purpose",
+    "model": "sonnet",
+    "tool_calls": [
+      "Write",
+      "SubagentHandback"
+    ],
+    "write_targets": [
+      "S5-author.json"
+    ],
+    "forbidden_tools": [],
+    "sha256": "992787dc5893580275d0f7c5c571d5f444e62d986b08758642bde013f5fa6199",
+    "versions": 8,
+    "defects": 7,
+    "quotes_not_found": 0
+  }
+}

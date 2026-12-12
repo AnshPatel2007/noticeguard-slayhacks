@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+python-multipart
+pdfplumber
+httpx
+pytest
+pytest-cov
+ruff
+google-genai

@@ -1,0 +1,32 @@
+{
+  "families": {
+    "F1": {"name": "Marlowe Ridge County", "template": "Checkbox decision form with a separate rights page"},
+    "F2": {"name": "Tamarack Valley County", "template": "Plain-language letter with a budget worksheet"},
+    "F3": {"name": "Ketterwick County", "template": "Decision grid with a 'Your Rights' contact page"},
+    "F4": {"name": "Marlow Ridge County (legal)", "template": "Formal numbered notice with enclosures"},
+    "F5": {"name": "Marlow Ridge County (portal)", "template": "Online portal message with a two-page rights attachment"}
+  },
+  "scenarios": [
+    {"id": "benefits-paragraph", "title": "A paragraph from an older template is pasted in",
+     "question": "The new paragraph reads normally. Does it still agree with the decision?",
+     "case_id": "F3", "baseline": "v1", "candidate": "v6"},
+    {"id": "reason-replaced", "title": "The reason line is copied from another template",
+     "question": "The new reason is specific and plausible. Is it this household's reason?",
+     "case_id": "F1", "baseline": "v1", "candidate": "v4"},
+    {"id": "streamlined-letter", "title": "The letter is streamlined",
+     "question": "Shorter is friendlier. What did the trimming remove?",
+     "case_id": "F2", "baseline": "v1", "candidate": "v7"},
+    {"id": "hearing-rewritten", "title": "The fair hearing section is rewritten",
+     "question": "The words \"fair hearing\" are still there. Is the right?",
+     "case_id": "F3", "baseline": "v1", "candidate": "v2"},
+    {"id": "deadline-updated", "title": "The hearing deadline is updated",
+     "question": "One number changed. Does the family still get the time SNAP allows?",
+     "case_id": "F2", "baseline": "v1", "candidate": "v3"},
+    {"id": "plain-rewrite", "title": "The notice is rewritten in plain language",
+     "question": "Almost every sentence changed. Does NoticeGuard raise false alarms?",
+     "case_id": "F1", "baseline": "v1", "candidate": "v8"},
+    {"id": "missing-enclosure", "title": "The mailing goes out without its rights enclosure",
+     "question": "The rights text is missing from the packet. Can NoticeGuard prove what is absent?",
+     "case_id": "F4", "baseline": "v1", "candidate": "v6"}
+  ]
+}

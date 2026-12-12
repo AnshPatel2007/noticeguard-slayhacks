@@ -1,0 +1,26 @@
+{
+  "A": {
+    "case": "C18",
+    "template": "paired action boxes",
+    "description": "Maple / checkbox decision and rights sheet",
+    "split": "development"
+  },
+  "B": {
+    "case": "C37",
+    "template": "letter with reply slip",
+    "description": "Birch / correspondence with budget enclosure",
+    "split": "development"
+  },
+  "C": {
+    "case": "C52",
+    "template": "decision table and service panel",
+    "description": "Cedar / decision table with contact panel",
+    "split": "held_out"
+  },
+  "D": {
+    "case": "C84",
+    "template": "numbered explanation and review instructions",
+    "description": "Elm / decision narrative with computation",
+    "split": "held_out"
+  }
+}

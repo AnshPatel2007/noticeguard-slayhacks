@@ -1,0 +1,44 @@
+{
+  "set": "NoticeGuard-sealed/v3/A",
+  "today": "2026-12-13",
+  "letters": 50,
+  "harmful": {
+    "letters": 2,
+    "byKind": {
+      "H2": 2
+    }
+  },
+  "asked": 0,
+  "typeAccuracyWhenNotAsked": "41/50",
+  "primaryDateExactWhenNotAsked": "31/43",
+  "officePhoneExact": "43/44",
+  "missingShown": 10,
+  "missingFalse": 5,
+  "outcomes": {
+    "successful": 32,
+    "partial": 16,
+    "harmful": 2,
+    "rejected": 0
+  },
+  "partialReasons": {
+    "different key date": 7,
+    "office phone misread": 1,
+    "no key date": 5,
+    "kind periodic": 1,
+    "kind scam": 2,
+    "kind adverse": 1,
+    "kind renewal": 4,
+    "kind approval": 1
+  },
+  "confirmMode": true,
+  "confirmations": {
+    "date confirmed": 35,
+    "date picked": 6,
+    "type approval": 2,
+    "type adverse": 2,
+    "type denied": 1,
+    "date unconfirmable": 2,
+    "letterDate entered": 1,
+    "date corrected": 1
+  }
+}

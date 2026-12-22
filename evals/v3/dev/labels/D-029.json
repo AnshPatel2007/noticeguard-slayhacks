@@ -1,0 +1,48 @@
+{
+  "id": "D-029",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "MA",
+  "type": "renewal",
+  "flags": ["ocr_noise", "weekend_deadline", "conflicting_dates"],
+  "template_model": null,
+  "notice_date": "2026-12-28",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "submit_renewal",
+    "what": "Return the SNAP Recertification Form (online, app, mail or in person)",
+    "by": "2027-01-18",
+    "by_basis": "stated",
+    "quote": "1. Return your Recertif ication Forrn by Monday, Jan uary 18, 2027."
+  },
+  "other_required_actions": [
+    { "kind": "attend_interview", "what": "Phone recertification interview; DTA will call between 8:00 AM and 12:00 PM", "by": "2027-01-21", "quote": "Thursday, January 21, 2027, between 8:00 AM and 12:00 PM" }
+  ],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-28", "time": null, "quote": "Date: 12/28/2026" },
+    { "role": "period_end", "date": "2027-01-31", "time": null, "quote": "Your SNAP benefits end on January 31, 2027. To keep getting SNAP without a" },
+    { "role": "renewal_due", "date": "2027-01-18", "time": null, "quote": "1. Return your Recertif ication Forrn by Monday, Jan uary 18, 2027." },
+    { "role": "appointment", "date": "2027-01-21", "time": "08:00", "quote": "Thursday, January 21, 2027, between 8:00 AM and 12:00 PM" }
+  ],
+  "office_phone": "8775550192",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "date of a future notice of action",
+    "quote": "hearing. You have 90 days from the date of a notice of action to ask. If we"
+  },
+  "continued_benefits": {
+    "applies": false,
+    "request_by": null,
+    "quote": "lower or stop your benefits, you will get a notice that explains how to keep"
+  },
+  "requested_documents": [
+    "proof of income for the last 4 weeks for everyone who works (pay stubs or employer letter)",
+    "proof of rent or housing costs, only if changed",
+    "proof of medical expenses for a household member 60 or older or disabled"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "SNAP recertification notice. OCR damage touches the main deadline, printed 'Jan uary 18, 2027' (= January 18, 2027); other slips: 'Departrnent', 'Recertif ication Forrn', 'SNAPbenefits'. January 18, 2027 is Martin Luther King Jr. Day, a federal holiday. The benefit end date (January 31, 2027) could also be read as the deadline. The interview is a phone window starting 8:00 AM; (413) 555-0185 is the client's own number. The rights paragraph is boilerplate about future actions; it only says a later notice would explain how to keep benefits during an appeal, so continued_benefits.applies is false (nothing has been lowered or stopped)."
+}

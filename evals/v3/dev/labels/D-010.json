@@ -1,0 +1,48 @@
+{
+  "id": "D-010",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "NY",
+  "type": "interview",
+  "flags": ["conflicting_dates"],
+  "template_model": "USDA FNS SNAP Model Notice Toolkit: Interview Scheduling model notice",
+  "notice_date": "2026-12-29",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "attend_interview",
+    "what": "Be available for the SNAP telephone interview; the county will call the number on file",
+    "by": "2027-01-11",
+    "by_basis": "stated",
+    "quote": "Date: Monday, January 11, 2027"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-29", "time": null, "quote": "Notice Date: December 29, 2026" },
+    { "role": "other", "date": "2026-12-23", "time": null, "quote": "December 23, 2026. This letter is to tell you that your household needs to" },
+    { "role": "appointment", "date": "2027-01-11", "time": "09:30", "quote": "Date: Monday, January 11, 2027" },
+    { "role": "other", "date": "2027-01-13", "time": null, "quote": "January 13, 2027. Your SNAP application may be denied if you do not complete" },
+    { "role": "respond_by", "date": "2027-01-22", "time": null, "quote": "your interview before January 22, 2027." }
+  ],
+  "office_phone": "5855550150",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "date of a future notice of decision",
+    "quote": "request for SNAP benefits, you must request it within 90 days of the date"
+  },
+  "continued_benefits": {
+    "applies": false,
+    "request_by": null,
+    "quote": "SNAP benefits, you may choose to keep getting your benefits until a"
+  },
+  "requested_documents": [
+    "identification, such as a driver's license",
+    "proof of income and bank balances (pay stubs, Social Security or SSI letters, bank statements)",
+    "proof of housing, utility and child care costs (lease or mortgage, utility bills, child or adult care bills)",
+    "out-of-pocket medical bills for an elderly or disabled household member"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Scheduled SNAP telephone interview on Monday, Jan 11, 2027 at 9:30 a.m. for an application filed Dec 23, 2026. Besides the appointment, the letter gives two more dates that could look like deadlines: the application 'may be delayed' if the interview is not done before Jan 13, 2027, and 'may be denied' if it is not done before Jan 22, 2027 (the respond_by entry records the printed date; 'before' means the interview must be done by Jan 21). (585) 555-0173 is the client's own phone number on file, not the office. Documents are to be brought if the interview is in person, or will be requested after a phone interview. Hearing and keep-your-benefits text is generic boilerplate; no decision has been made and the applicant gets no benefits yet."
+}

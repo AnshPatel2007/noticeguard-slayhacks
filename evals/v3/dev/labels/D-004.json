@@ -1,0 +1,43 @@
+{
+  "id": "D-004",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "TX",
+  "type": "adverse",
+  "flags": ["ocr_noise", "conflicting_dates"],
+  "template_model": "Texas HHSC Form TF0001, Notice of Case Action (from memory; structure informed by Texas Works Handbook descriptions of the TF0001)",
+  "notice_date": "2026-12-04",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "ask_hearing",
+    "what": "Ask for a fair hearing if you disagree with the SNAP reduction (by 12/17/2026 to keep the current amount during the appeal)",
+    "by": "2027-03-04",
+    "by_basis": "stated",
+    "quote": "Last day to ask for a fair hearing: 03/04/2O27"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-04", "time": null, "quote": "Date: 12/04/2026" },
+    { "role": "effective", "date": "2027-01-01", "time": null, "quote": "   5                   $604.00        $291.00          0l/01/2027" },
+    { "role": "keep_benefits_by", "date": "2026-12-17", "time": null, "quote": "If you ask for a fair hearing by 12/17/2026, your SNAP benefits will stay at" },
+    { "role": "hearing_by", "date": "2027-03-04", "time": null, "quote": "Last day to ask for a fair hearing: 03/04/2O27" },
+    { "role": "period_end", "date": "2027-05-31", "time": null, "quote": "Your SNAP certification period ends 05/31/2027." }
+  ],
+  "office_phone": "9155550136",
+  "hearing": {
+    "offered": true,
+    "deadline_date": "2027-03-04",
+    "window_days": 90,
+    "window_from": "notice_date",
+    "quote": "have 90 days from the date of this notice to ask for a fair hearing."
+  },
+  "continued_benefits": {
+    "applies": true,
+    "request_by": "2026-12-17",
+    "quote": "If you ask for a fair hearing by 12/17/2026, your SNAP benefits will stay at"
+  },
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "SNAP reduction from $604 to $291 a month starting Jan 1, 2027 because of new earnings. OCR damage: the starting date is printed '0l/01/2027' (= 01/01/2027) and the hearing deadline is printed '03/04/2O27' (= 03/04/2027) in two places; other slips include 'Hurnan', 'Cornmission', case number '5O2-118-4473', 'carefu lly', 'yourSNAP', '5NAP', 'RESPONSIBlLITIES', and a broken hyphenated line wrap ('house-/hold's'). Two dates could each look like the deadline: 12/17/2026 (ask by then to keep current benefits during the appeal) and 03/04/2027 (last day to ask for a hearing). The hearing deadline is stated both as a calendar date and as 90 days from the notice date; they agree. Page 2 rights text ('If we deny your application or stop your benefits...') is general boilerplate."
+}

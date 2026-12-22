@@ -1,0 +1,44 @@
+{
+  "id": "D-008",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "PA",
+  "type": "denied",
+  "flags": ["procedural", "relative_deadline", "weekend_deadline"],
+  "template_model": "USDA FNS SNAP Model Notice Toolkit: Denial for Verifications model notice",
+  "notice_date": "2027-01-14",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "reopen",
+    "what": "Send proof of December 2026 pay from Riverside Diner and proof of rent so the application is reopened without a new application",
+    "by": "2027-02-13",
+    "by_basis": "relative",
+    "quote": "Act now. Give us the proof listed below within 30 days of the date of this notice."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-01-14", "time": null, "quote": "Notice Date: January 14, 2027" },
+    { "role": "other", "date": "2026-12-10", "time": null, "quote": "December 10, 2026. This letter is to let you know that we made a decision" },
+    { "role": "hearing_by", "date": "2027-04-14", "time": null, "quote": "request for SNAP benefits, you must request it by April 14, 2027." }
+  ],
+  "office_phone": "2155550129",
+  "hearing": {
+    "offered": true,
+    "deadline_date": "2027-04-14",
+    "window_days": null,
+    "window_from": null,
+    "quote": "request for SNAP benefits, you must request it by April 14, 2027."
+  },
+  "continued_benefits": {
+    "applies": false,
+    "request_by": null,
+    "quote": "SNAP benefits, you may choose to keep getting your benefits until a"
+  },
+  "requested_documents": [
+    "proof of pay for December 2026 from Riverside Diner (pay stubs, wage printout or employer statement)",
+    "proof of rent payment (lease or rent receipt)"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Procedural SNAP denial (missing proof) with a reopen clause: if the proof arrives within 30 days of the Jan 14, 2027 notice date, the existing application is reopened without a new application. No calendar date is printed for this; 30 calendar days from Jan 14, 2027 is Saturday, Feb 13, 2027. action_needed is 'required' because the letter asks for proof by a deadline or the household must reapply; asking for a fair hearing (by Apr 14, 2027) is the optional alternative. The keep-your-benefits bullet is generic boilerplate and does not apply to an applicant. Legal-aid number (215) 555-0189, fax (215) 555-0130 and TDD (215) 555-0131 are not the office phone."
+}

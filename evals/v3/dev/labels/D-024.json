@@ -1,0 +1,36 @@
+{
+  "id": "D-024",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "IL",
+  "type": "adverse",
+  "flags": ["closing", "missing_element"],
+  "template_model": null,
+  "notice_date": "2027-02-17",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "ask_hearing",
+    "what": "Appeal if you think the SNAP cancellation (income over the limit) is wrong",
+    "by": null,
+    "by_basis": "none",
+    "quote": "If you think this decision is wrong, you can appeal. To appeal, you can:"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-02-17", "time": null, "quote": "Date of Notice:  02/17/2027" },
+    { "role": "effective", "date": "2027-03-01", "time": null, "quote": "Your SNAP case will be cancelled effective 03/01/2027. The last month you will" }
+  ],
+  "office_phone": "7735550148",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": null,
+    "window_from": null,
+    "quote": "If you think this decision is wrong, you can appeal. To appeal, you can:"
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": ["hearing_deadline", "continued_benefits"],
+  "legal_help_recommended": false,
+  "notes": "SNAP case closing effective 03/01/2027 (last benefit month February 2027) because gross income ($5,880) is over the limit for 4 ($4,538). The notice explains how to appeal (phone, writing, online) but gives no deadline of any kind for appealing, and it says nothing about keeping benefits during an appeal, which a SNAP closure notice would normally include. Reapplying is the other optional path. 'Medical Benefits ... are not affected' refers to a program this notice does not change."
+}

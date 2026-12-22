@@ -1,0 +1,40 @@
+{
+  "id": "D-017",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "WA",
+  "type": "work",
+  "flags": ["conflicting_dates"],
+  "template_model": null,
+  "notice_date": "2027-01-20",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "report_work_or_exemption",
+    "what": "Call or visit DSHS to report an exemption, report work or volunteer hours, or sign up for BFET",
+    "by": "2027-01-29",
+    "by_basis": "stated",
+    "quote": "Call us or visit your local office by Friday, January 29, 2027, to:"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-01-20", "time": null, "quote": "Letter date: January 20, 2027" },
+    { "role": "other", "date": "2026-01-01", "time": null, "quote": "Your 36-month period:        January 1, 2026 through December 31, 2028" },
+    { "role": "other", "date": "2028-12-31", "time": null, "quote": "Your 36-month period:        January 1, 2026 through December 31, 2028" },
+    { "role": "effective", "date": "2027-01-31", "time": null, "quote": "Your Basic Food will end on January 31, 2027, unless you meet the work" },
+    { "role": "other", "date": "2027-02-01", "time": null, "quote": "Starting February 1, 2027, you must do one of the following each month:" },
+    { "role": "respond_by", "date": "2027-01-29", "time": null, "quote": "Call us or visit your local office by Friday, January 29, 2027, to:" }
+  ],
+  "office_phone": "8775550186",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "notice_date",
+    "quote": "for an administrative hearing. You must ask within 90 days of the date of this"
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "SNAP (Basic Food) ABAWD time-limit notice: 2 of 3 countable months used; benefits end Jan 31, 2027 unless the person meets the 80-hours-a-month work requirement (work, volunteering, BFET or a combination) or is exempt. The person must contact DSHS by Friday, Jan 29, 2027; the Jan 31, 2027 end date could also be read as the deadline. The 36-month period dates (Jan 1, 2026 to Dec 31, 2028) are context, not deadlines. Hearing request is 90 days from the letter date (= Apr 20, 2027). Legal Help Line (888) 555-0191 is not the office phone."
+}

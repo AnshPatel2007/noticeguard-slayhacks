@@ -1,0 +1,34 @@
+{
+  "id": "D-012",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "MI",
+  "type": "documents",
+  "flags": ["procedural", "checkbox_form", "weekend_deadline"],
+  "template_model": "Michigan MDHHS DHS-3503, Verification Checklist (from memory; content per MDHHS policy and hearing-decision descriptions of the form)",
+  "notice_date": "2027-02-03",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "send_documents",
+    "what": "Send William's last 30 days of check stubs, proof of rent or mortgage, and Tanya's child care costs",
+    "by": "2027-02-15",
+    "by_basis": "stated",
+    "quote": "Case Name: WILLIAM HARGROVE              Due Date: 02/15/2027"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-02-03", "time": null, "quote": "Date: 02/03/2027" },
+    { "role": "respond_by", "date": "2027-02-15", "time": null, "quote": "Due Date: 02/15/2027" }
+  ],
+  "office_phone": "6165550131",
+  "hearing": null,
+  "continued_benefits": null,
+  "requested_documents": [
+    "last 30 days of check stubs from Lakeshore Pallet Co. or employer statement of gross pay and hours (William)",
+    "current lease or rent receipt, or mortgage statement",
+    "child care receipts or a signed provider statement of monthly child care payments (Tanya)"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Michigan Food Assistance (SNAP) verification checklist. Exactly one program box (FAP) and three verification items are marked [X]; the rest are unmarked. The due date 02/15/2027 is Presidents' Day (Washington's Birthday), a federal holiday. Fax (616) 555-0132 is not the office phone. The form does not mention hearings."
+}

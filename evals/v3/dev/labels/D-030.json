@@ -1,0 +1,36 @@
+{
+  "id": "D-030",
+  "language": "es",
+  "programs": ["medicaid"],
+  "state": "FL",
+  "type": "denied",
+  "flags": ["checkbox_form", "relative_deadline"],
+  "template_model": null,
+  "notice_date": "2027-02-24",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "ask_hearing",
+    "what": "Pedir una audiencia imparcial si no está de acuerdo con la negación de Medicaid (ask for a fair hearing)",
+    "by": "2027-05-25",
+    "by_basis": "relative",
+    "quote": "Debe pedir la audiencia dentro de los 90 días a partir de la fecha de este aviso."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-02-24", "time": null, "quote": "Fecha del aviso: 24 de febrero de 2027" },
+    { "role": "other", "date": "2027-02-02", "time": null, "quote": "Hemos revisado la solicitud de Medicaid que usted presentó el 2 de febrero de" }
+  ],
+  "office_phone": "8505550119",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "notice_date",
+    "quote": "Debe pedir la audiencia dentro de los 90 días a partir de la fecha de este aviso."
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Entirely in Spanish. Florida Medicaid application denied because the applicant is not in a covered group (not 65+, pregnant, disabled, or a parent/caretaker of a child under 18); exactly one reason is marked ☒ and the others are ☐. The application date is split across two lines ('2 de febrero de' / '2027'), so its quote holds only the first line. The hearing deadline is only relative: 90 days from Feb 24, 2027 = May 25, 2027. The hearing-office fax (850) 555-0121 and legal-help line (305) 555-0183 are not the office phone. Reapplying is another optional path."
+}

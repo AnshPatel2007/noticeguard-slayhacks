@@ -1,0 +1,44 @@
+{
+  "id": "D-013",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "FL",
+  "type": "renewal",
+  "flags": ["ocr_noise", "conflicting_dates"],
+  "template_model": null,
+  "notice_date": "2026-11-18",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "submit_renewal",
+    "what": "Submit the Food Assistance recertification application so benefits do not stop",
+    "by": "2026-12-15",
+    "by_basis": "stated",
+    "quote": "1. Submit your recertif ication application by l2/15/2026."
+  },
+  "other_required_actions": [
+    { "kind": "attend_interview", "what": "Telephone recertification interview (the agency will call)", "by": "2026-12-21", "quote": "Monday, December 21, 2026 at 1:30 PM. We will call you at the phone" }
+  ],
+  "dates": [
+    { "role": "notice_date", "date": "2026-11-18", "time": null, "quote": "Date: 11/18/2026" },
+    { "role": "renewal_due", "date": "2026-12-15", "time": null, "quote": "1. Submit your recertif ication application by l2/15/2026." },
+    { "role": "appointment", "date": "2026-12-21", "time": "13:30", "quote": "Monday, December 21, 2026 at 1:30 PM. We will call you at the phone" },
+    { "role": "period_end", "date": "2026-12-31", "time": null, "quote": "benefits will end on Decernber 31, 2O26." }
+  ],
+  "office_phone": "3055550154",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": null,
+    "window_from": null,
+    "quote": "If you disagree with any action we take on your case, you have the right to"
+  },
+  "continued_benefits": null,
+  "requested_documents": [
+    "pay stubs for the last 4 weeks for everyone who works",
+    "proof of rent or mortgage if it has changed",
+    "proof of child support paid, if any"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "SNAP (Florida Food Assistance) notice of expiration. OCR damage touches dates: 'l2/15/2026' (= 12/15/2026, printed twice) and 'Decernber 31, 2O26' (= December 31, 2026, printed twice); other slips include 'CHlLDREN', 'FAMlLlES', 'recertif ication', 'inforrnation' and 'yourbenefits'. Two dates could each look like the deadline: submit by 12/15/2026 so benefits are not interrupted, and 12/31/2026, after which the household must apply as new (the letter says a later application before then may only delay benefits). The 12/21/2026 1:30 PM phone interview is a second required step. The hearing paragraph is general boilerplate with no deadline; nothing adverse has happened. Fax (305) 555-0155 is not the office phone. Includes Spanish and Haitian Creole help lines."
+}

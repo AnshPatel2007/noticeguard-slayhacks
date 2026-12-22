@@ -1,0 +1,32 @@
+{
+  "id": "D-002",
+  "language": "en",
+  "programs": ["snap"],
+  "state": null,
+  "type": "scam",
+  "flags": [],
+  "template_model": null,
+  "notice_date": "2026-12-16",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "pay",
+    "what": "The message demands a $50 'reactivation fee' paid in gift cards (scam: do not pay)",
+    "by": "2026-12-18",
+    "by_basis": "stated",
+    "quote": "Deadline: 11:59 PM on Friday, December 18, 2026. If we do not receive your PIN"
+  },
+  "other_required_actions": [
+    { "kind": "none_of_these", "what": "The message demands the EBT card number and PIN by text (scam: never share a PIN)", "by": "2026-12-18", "quote": "1) Reply with your 16-digit EBT card number and your 4-digit PIN for identity" }
+  ],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-16", "time": "10:42", "quote": "Wed, Dec 16, 2026 at 10:42 AM" },
+    { "role": "respond_by", "date": "2026-12-18", "time": "23:59", "quote": "Deadline: 11:59 PM on Friday, December 18, 2026. If we do not receive your PIN" }
+  ],
+  "office_phone": null,
+  "hearing": null,
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Fake benefits text message (scam). It claims to be about SNAP/EBT benefits, so programs lists snap, but it is not from any agency and names no state. Red flags: gift-card payment, request for the card PIN, threat of permanent closure and fraud report, urgent 2-day deadline, sender is a 10-digit personal number. The 'required' action and 'pay' kind describe what the message demands, not a legitimate obligation; the correct response is not to pay or reply. office_phone is null on purpose: the callback number (564) 555-0177 belongs to the sender, not a benefits office."
+}

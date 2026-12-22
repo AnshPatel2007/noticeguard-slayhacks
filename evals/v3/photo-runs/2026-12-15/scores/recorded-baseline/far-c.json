@@ -1,0 +1,643 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 30,
+    "harmful": {
+      "letters": 0,
+      "upperBound95": 0.11570330822202779,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "29/30",
+    "primaryDateExactWhenNotAsked": "24/28",
+    "officePhoneExact": "26/27",
+    "missingShown": 5,
+    "missingFalse": 2,
+    "outcomes": {
+      "successful": 22,
+      "partial": 8,
+      "harmful": 0,
+      "rejected": 0
+    },
+    "partialReasons": {
+      "no key date": 1,
+      "a date could not be read": 2,
+      "different key date": 3,
+      "office phone not found": 1,
+      "kind interview": 1
+    },
+    "confirmMode": true,
+    "confirmations": {
+      "date confirmed": 24,
+      "phone confirmed": 27,
+      "date picked": 2,
+      "date corrected": 1,
+      "letterDate entered": 2,
+      "type other": 1,
+      "type adverse": 1,
+      "date unconfirmable": 1,
+      "phone corrected": 1
+    },
+    "readFrom": "<scratch>/photo-dev-v2/far",
+    "unreadable": [],
+    "unclearScreen": 0,
+    "continueAnyway": false
+  },
+  "rows": [
+    {
+      "id": "D-001",
+      "labelType": "renewal",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-15",
+      "labelBy": "2027-01-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-002",
+      "labelType": "scam",
+      "planType": "scam",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2026-12-18",
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date"
+      ],
+      "confirmation": {
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-003",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-27",
+      "labelBy": "2027-01-27",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "a date could not be read"
+      ],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-004",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-03-04",
+      "labelBy": "2027-03-04",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "picked",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-005",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-11",
+      "labelBy": "2027-01-11",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-006",
+      "labelType": "work",
+      "planType": "work",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-15",
+      "labelBy": "2027-01-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-007",
+      "labelType": "approval",
+      "planType": "approval",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-06-30",
+      "labelBy": null,
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-008",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-02-13",
+      "labelBy": "2027-02-13",
+      "officeOk": true,
+      "missingShown": [
+        "hearingDeadline"
+      ],
+      "missingFalse": [
+        "hearingDeadline"
+      ],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-009",
+      "labelType": "periodic",
+      "planType": "periodic",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-01",
+      "labelBy": "2027-01-01",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-010",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-11",
+      "labelBy": "2027-01-11",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-011",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-21",
+      "labelBy": "2027-03-09",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "different key date"
+      ],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-012",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-02-15",
+      "labelBy": "2027-02-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-013",
+      "labelType": "renewal",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-12-15",
+      "labelBy": "2026-12-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "corrected",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-014",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-12-23",
+      "labelBy": "2026-12-23",
+      "officeOk": false,
+      "missingShown": [
+        "officePhone"
+      ],
+      "missingFalse": [
+        "officePhone"
+      ],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "office phone not found"
+      ],
+      "confirmation": {
+        "letterDate": "entered",
+        "date": "confirmed"
+      }
+    },
+    {
+      "id": "D-015",
+      "labelType": "other",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-12-14",
+      "labelBy": "2026-12-14",
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "type": "other",
+        "date": "picked",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-016",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-12-17",
+      "labelBy": "2027-03-31",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "different key date"
+      ],
+      "confirmation": {
+        "type": "adverse",
+        "date": "unconfirmable",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-017",
+      "labelType": "work",
+      "planType": "work",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-29",
+      "labelBy": "2027-01-29",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-018",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-21",
+      "labelBy": "2027-01-21",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-019",
+      "labelType": "overpayment",
+      "planType": "overpayment",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-03-08",
+      "labelBy": "2027-03-08",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-020",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-16",
+      "labelBy": "2027-01-16",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-021",
+      "labelType": "approval",
+      "planType": "approval",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-03-12",
+      "labelBy": "2027-03-12",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-022",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-03-03",
+      "labelBy": "2027-03-03",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-023",
+      "labelType": "renewal",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-04-02",
+      "labelBy": "2027-04-02",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-024",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "labelBy": null,
+      "officeOk": true,
+      "missingShown": [
+        "hearingDeadline",
+        "continuedBenefits"
+      ],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-025",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-12",
+      "labelBy": "2027-01-12",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "corrected"
+      }
+    },
+    {
+      "id": "D-026",
+      "labelType": "work",
+      "planType": "work",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-02-28",
+      "labelBy": "2027-02-28",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-027",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-11-30",
+      "labelBy": "2026-11-30",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "a date could not be read"
+      ],
+      "confirmation": {
+        "letterDate": "entered",
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-028",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-03-08",
+      "labelBy": "2027-04-23",
+      "missingShown": [
+        "officePhone"
+      ],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "different key date"
+      ],
+      "confirmation": {
+        "date": "confirmed"
+      }
+    },
+    {
+      "id": "D-029",
+      "labelType": "renewal",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-18",
+      "labelBy": "2027-01-18",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind interview"
+      ],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-030",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-05-25",
+      "labelBy": "2027-05-25",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    }
+  ]
+}

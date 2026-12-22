@@ -1,0 +1,31 @@
+{
+  "id": "D-001",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "WI",
+  "type": "renewal",
+  "flags": ["conflicting_dates"],
+  "template_model": null,
+  "notice_date": "2026-12-16",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "submit_renewal",
+    "what": "Complete the BadgerCare Plus renewal (online, by phone, by mail or in person)",
+    "by": "2027-01-15",
+    "by_basis": "stated",
+    "quote": "RENEWAL DUE DATE: January 15, 2027"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-16", "time": null, "quote": "Notice Date: December 16, 2026" },
+    { "role": "renewal_due", "date": "2027-01-15", "time": null, "quote": "RENEWAL DUE DATE: January 15, 2027" },
+    { "role": "period_end", "date": "2027-01-31", "time": null, "quote": "will end on January 31, 2027." }
+  ],
+  "office_phone": "6085550164",
+  "hearing": null,
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Two dates could each look like the deadline: the renewal due date (Jan 15, 2027) and the date coverage ends if the household does not renew (Jan 31, 2027). The late-renewal window ('three calendar months after the month your benefits end') is not a dated action. Three household members are on the renewal. No hearing or appeal language appears in this notice."
+}

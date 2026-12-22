@@ -1,0 +1,42 @@
+{
+  "id": "D-026",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "AZ",
+  "type": "work",
+  "flags": ["noncompliance", "weekend_deadline", "conflicting_dates"],
+  "template_model": null,
+  "notice_date": "2027-01-29",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "report_work_or_exemption",
+    "what": "Send proof of 80 hours or $580 income for December 2026, or proof of an exemption",
+    "by": "2027-02-28",
+    "by_basis": "stated",
+    "quote": "Your response is due by February 28, 2027."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-01-29", "time": null, "quote": "Notice Date: January 29, 2027" },
+    { "role": "respond_by", "date": "2027-02-28", "time": null, "quote": "Your response is due by February 28, 2027." },
+    { "role": "effective", "date": "2027-03-31", "time": null, "quote": "March 31, 2027. Before your coverage ends, we will send you another notice" }
+  ],
+  "office_phone": "6025550109",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 60,
+    "window_from": "date of a future termination notice",
+    "quote": "from the date of that notice to ask for a State Fair Hearing."
+  },
+  "continued_benefits": null,
+  "requested_documents": [
+    "pay stubs or employer statement showing 80 hours of work or $580 in earnings in December 2026",
+    "signed volunteer or community service log",
+    "proof of at least half-time school enrollment",
+    "proof of an exemption (e.g., doctor's statement of medical frailty, proof of caring for a child 13 or younger)"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Medicaid (AHCCCS) community-engagement noncompliance notice: the state could not verify compliance or an exemption for December 2026. The member must respond within 30 days; the letter also prints the date, February 28, 2027, which is a Sunday. Coverage ends March 31, 2027 if no proof arrives, so two dates could each look like the deadline. Any ONE of the listed proofs is enough. Hearing rights will come in a later notice (60 days from that notice)."
+}

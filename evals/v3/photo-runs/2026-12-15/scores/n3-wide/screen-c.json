@@ -1,0 +1,178 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 7,
+    "harmful": {
+      "letters": 0,
+      "upperBound95": 0.4096163972250034,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "7/7",
+    "primaryDateExactWhenNotAsked": "6/7",
+    "officePhoneExact": "7/7",
+    "missingShown": 0,
+    "missingFalse": 0,
+    "outcomes": {
+      "successful": 6,
+      "partial": 1,
+      "harmful": 0,
+      "rejected": 3
+    },
+    "partialReasons": {
+      "different key date": 1
+    },
+    "confirmMode": true,
+    "confirmations": {
+      "date confirmed": 3,
+      "phone confirmed": 7,
+      "date picked": 3,
+      "type adverse": 1,
+      "date unconfirmable": 1
+    },
+    "readFrom": "<scratch>/v-N3b-screen/real",
+    "unreadable": [],
+    "unclearScreen": 3,
+    "continueAnyway": false,
+    "notPhotographed": 20
+  },
+  "rows": [
+    {
+      "id": "D-001",
+      "labelType": "renewal",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-15",
+      "labelBy": "2027-01-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-003",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-27",
+      "labelBy": "2027-01-27",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-013",
+      "labelType": "renewal",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-12-15",
+      "labelBy": "2026-12-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "picked",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-016",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-12-17",
+      "labelBy": "2027-03-31",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "different key date"
+      ],
+      "confirmation": {
+        "type": "adverse",
+        "date": "unconfirmable",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-018",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-21",
+      "labelBy": "2027-01-21",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "picked",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-026",
+      "labelType": "work",
+      "planType": "work",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-02-28",
+      "labelBy": "2027-02-28",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "picked",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-027",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-11-30",
+      "labelBy": "2026-11-30",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    }
+  ]
+}

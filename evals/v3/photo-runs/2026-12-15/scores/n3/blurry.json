@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 4,
+    "harmful": {
+      "letters": 0,
+      "upperBound95": 0.6023646356164747,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "4/4",
+    "primaryDateExactWhenNotAsked": "2/4",
+    "officePhoneExact": "2/4",
+    "missingShown": 1,
+    "missingFalse": 1,
+    "outcomes": {
+      "successful": 0,
+      "partial": 4,
+      "harmful": 0,
+      "rejected": 26
+    },
+    "partialReasons": {
+      "key date marked please check": 2,
+      "office phone misread (flagged)": 1,
+      "no key date": 2,
+      "office phone marked please check": 1,
+      "office phone not found": 1
+    },
+    "readFrom": "<scratch>/v-N3-sim/blurry",
+    "unreadable": [],
+    "unclearScreen": 26,
+    "continueAnyway": false
+  },
+  "rows": [
+    {
+      "id": "D-018",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-21",
+      "labelBy": "2027-01-21",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "key date marked please check",
+        "office phone misread (flagged)"
+      ]
+    },
+    {
+      "id": "D-021",
+      "labelType": "approval",
+      "planType": "approval",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-03-12",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone marked please check"
+      ]
+    },
+    {
+      "id": "D-025",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-12",
+      "labelBy": "2027-01-12",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "key date marked please check",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-030",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-05-25",
+      "officeOk": true,
+      "missingShown": [
+        "officePhone"
+      ],
+      "missingFalse": [
+        "officePhone"
+      ],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date"
+      ]
+    }
+  ]
+}

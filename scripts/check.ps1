@@ -53,5 +53,24 @@ finally {
     Pop-Location
 }
 
+# The rebuilt product for people who receive SNAP and Medicaid letters (web/). The engine's
+# unit tests run before the build; the end-to-end tests run against the static export.
+$web = Join-Path $root "web"
+
+Push-Location $web
+
+try {
+    Invoke-Checked "npm.cmd" @("run", "lint")
+    Invoke-Checked "npm.cmd" @("run", "test:unit")
+    # The development letters must give zero harmful errors (the sealed sets are never run here).
+    Invoke-Checked "npm.cmd" @("run", "eval:dev")
+    Invoke-Checked "npm.cmd" @("run", "build")
+    Invoke-Checked "npx.cmd" @("tsc", "--noEmit")
+    Invoke-Checked "npm.cmd" @("run", "test:e2e")
+}
+finally {
+    Pop-Location
+}
+
 Write-Host ""
 Write-Host "ALL NOTICEGUARD QUALITY CHECKS PASSED" -ForegroundColor Green

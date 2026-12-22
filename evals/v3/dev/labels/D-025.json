@@ -1,0 +1,42 @@
+{
+  "id": "D-025",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "NC",
+  "type": "interview",
+  "flags": ["checkbox_form"],
+  "template_model": null,
+  "notice_date": "2026-12-30",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "attend_interview",
+    "what": "Go to the in-person Food and Nutrition Services interview at Wake County Human Services, Room 140, with the checked items",
+    "by": "2027-01-12",
+    "by_basis": "stated",
+    "quote": "Your interview is on Tuesday, January 12 at 10:30 AM."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-30", "time": null, "quote": "Date: 12/30/2026" },
+    { "role": "other", "date": "2026-12-21", "time": null, "quote": "December 21, 2026. You must have an interview before we can decide if your" },
+    { "role": "appointment", "date": "2027-01-12", "time": "10:30", "quote": "Your interview is on Tuesday, January 12 at 10:30 AM." }
+  ],
+  "office_phone": "9195550152",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "date of a future notice of action",
+    "quote": "hearing. You must ask within 90 days of the date of the notice of that"
+  },
+  "continued_benefits": null,
+  "requested_documents": [
+    "photo ID",
+    "proof of all income received in the last 30 days (pay stubs, award letters, child support received)",
+    "proof of rent or mortgage",
+    "most recent utility bill (if the household pays utilities)"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "North Carolina calls SNAP 'Food and Nutrition Services (FNS)'. The interview date is printed without a year ('Tuesday, January 12'); given the 12/30/2026 notice date it is January 12, 2027, which is a Tuesday. Four of seven items are checked [X]. The hearing sentence is boilerplate about future actions; nothing adverse has happened."
+}

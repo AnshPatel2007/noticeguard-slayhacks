@@ -1,0 +1,40 @@
+{
+  "id": "D-028",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "NY",
+  "type": "adverse",
+  "flags": ["closing", "missing_element", "relative_deadline"],
+  "template_model": "New York State notice of intent to discontinue Medical Assistance, standard conference/fair-hearing/aid-continuing language (from memory)",
+  "notice_date": "2027-02-22",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "ask_hearing",
+    "what": "Request a State fair hearing (before March 9, 2027 to keep Medicaid unchanged during the appeal)",
+    "by": "2027-04-23",
+    "by_basis": "relative",
+    "quote": "You have 60 days from the date of this notice to request a fair hearing."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-02-22", "time": null, "quote": "Notice Date: February 22, 2027" },
+    { "role": "effective", "date": "2027-03-09", "time": null, "quote": "Medical Assistance (Medicaid) coverage effective March 9, 2027." }
+  ],
+  "office_phone": null,
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 60,
+    "window_from": "notice_date",
+    "quote": "You have 60 days from the date of this notice to request a fair hearing."
+  },
+  "continued_benefits": {
+    "applies": true,
+    "request_by": "2027-03-08",
+    "quote": "CONTINUING YOUR BENEFITS: If you request a fair hearing before the effective"
+  },
+  "requested_documents": [],
+  "missing_elements": ["office_phone"],
+  "legal_help_recommended": true,
+  "notes": "Medicaid discontinuance effective March 9, 2027 because a disability review found the person no longer disabled (disability-based coverage ending, so legal help is recommended). The notice gives no telephone number at all, not for the office, the caseworker, or fair hearings; contact is by mail or online only. The hearing deadline is relative: 60 days from Feb 22, 2027 = Apr 23, 2027. To keep benefits unchanged, the hearing must be requested 'before the effective date' (Mar 9, 2027), so the last day is Mar 8, 2027; no separate calendar date is printed for this."
+}

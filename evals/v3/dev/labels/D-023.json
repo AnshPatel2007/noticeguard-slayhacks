@@ -1,0 +1,33 @@
+{
+  "id": "D-023",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "CA",
+  "type": "renewal",
+  "flags": [],
+  "template_model": null,
+  "notice_date": "2027-02-01",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "submit_renewal",
+    "what": "Complete the Medi-Cal renewal in BenefitsCal and upload pay stubs from the last 30 days for Hoang and Linh",
+    "by": "2027-04-02",
+    "by_basis": "stated",
+    "quote": "(pay stubs from the last 30 days) by April 2, 2027, or your Medi-Cal may end."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-02-01", "time": "09:14", "quote": "Received: 02/01/2027 9:14 AM" },
+    { "role": "renewal_due", "date": "2027-04-02", "time": null, "quote": "(pay stubs from the last 30 days) by April 2, 2027, or your Medi-Cal may end." }
+  ],
+  "office_phone": "2135550114",
+  "hearing": null,
+  "continued_benefits": null,
+  "requested_documents": [
+    "pay stubs from the last 30 days (Hoang)",
+    "pay stubs from the last 30 days (Linh)"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Short online-portal message (BenefitsCal) rather than a mailed letter. California is identified by the program name Medi-Cal, BenefitsCal and Los Angeles County DPSS; no state abbreviation is printed. The message's received date stands in for the notice date. One deadline: renew and upload income proof by April 2, 2027. A portal alert like this normally carries no hearing rights, so none are listed as missing."
+}

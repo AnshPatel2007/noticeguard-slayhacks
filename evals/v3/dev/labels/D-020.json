@@ -1,0 +1,33 @@
+{
+  "id": "D-020",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "NJ",
+  "type": "documents",
+  "flags": ["procedural", "relative_deadline", "weekend_deadline"],
+  "template_model": null,
+  "notice_date": "2027-01-06",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "send_documents",
+    "what": "Send Arjun's four latest pay stubs, Priya's employer letter, and proof of New Jersey address",
+    "by": "2027-01-16",
+    "by_basis": "relative",
+    "quote": "Please send us the following within 10 days of the date of this letter:"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-01-06", "time": null, "quote": "January 6, 2027" }
+  ],
+  "office_phone": "8565550140",
+  "hearing": null,
+  "continued_benefits": null,
+  "requested_documents": [
+    "four most recent pay stubs (Arjun)",
+    "employer letter showing start date, weekly hours and rate of pay (Priya)",
+    "proof of New Jersey address: lease, utility bill, or landlord letter"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "NJ FamilyCare (Medicaid/CHIP) application request for information. The only deadline is relative: 10 days from the Jan 6, 2027 letter date = Saturday, Jan 16, 2027 (a weekend). The letter refers to 'the due date' without ever printing one. Fax (856) 555-0141 is not the office phone. No hearing language."
+}

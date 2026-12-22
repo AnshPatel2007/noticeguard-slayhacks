@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 1,
+    "harmful": {
+      "letters": 0,
+      "upperBound95": 0.975,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "1/1",
+    "primaryDateExactWhenNotAsked": "1/1",
+    "officePhoneExact": "1/1",
+    "missingShown": 0,
+    "missingFalse": 0,
+    "outcomes": {
+      "successful": 1,
+      "partial": 0,
+      "harmful": 0,
+      "rejected": 9
+    },
+    "partialReasons": {},
+    "confirmMode": true,
+    "confirmations": {
+      "date confirmed": 1,
+      "phone confirmed": 1
+    },
+    "readFrom": "<scratch>/v-N2-screen/real",
+    "unreadable": [],
+    "unclearScreen": 9,
+    "continueAnyway": false,
+    "notPhotographed": 20
+  },
+  "rows": [
+    {
+      "id": "D-001",
+      "labelType": "renewal",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-15",
+      "labelBy": "2027-01-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    }
+  ]
+}

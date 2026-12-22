@@ -1,0 +1,42 @@
+{
+  "id": "D-016",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "MA",
+  "type": "adverse",
+  "flags": ["closing", "procedural", "checkbox_form", "relative_deadline"],
+  "template_model": null,
+  "notice_date": "2026-12-07",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "submit_renewal",
+    "what": "Send the completed, signed renewal form within 90 days after coverage ends so MassHealth reviews it without a new application",
+    "by": "2027-03-31",
+    "by_basis": "relative",
+    "quote": "Send us your renewal form. If we get your completed and signed renewal form"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-07", "time": null, "quote": "Notice Date: 12/07/2026" },
+    { "role": "effective", "date": "2026-12-31", "time": null, "quote": "Your MassHealth Standard coverage will end on December 31, 2026." }
+  ],
+  "office_phone": "8005550112",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 60,
+    "window_from": "date the notice is received",
+    "quote": "fair hearing. The Board of Hearings must get your appeal within 60 days from"
+  },
+  "continued_benefits": {
+    "applies": true,
+    "request_by": null,
+    "quote": "appeal within 10 days from the date you get this notice, or before the date"
+  },
+  "requested_documents": [
+    "completed and signed MassHealth renewal form"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "MassHealth (Medicaid) closure because the renewal form was not returned; exactly one reason box is marked [X]. The coverage end date is Dec 31, 2026. The main next step is returning the renewal form within 90 days after coverage ends (90 days after Dec 31, 2026 = Mar 31, 2027); this is relative to a date printed in the letter, so by_basis is 'relative'. Both appeal windows run from the date the person GETS the notice, which the letter does not state, so no calendar date can be computed: appeal within 60 days of receipt; to keep coverage during the appeal, appeal within 10 days of receipt or before coverage ends, whichever is later (request_by is null for that reason). TTY (800) 555-0113 and Board of Hearings fax (617) 555-0174 are not the office phone."
+}

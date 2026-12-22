@@ -1,0 +1,38 @@
+{
+  "id": "D-018",
+  "language": "es",
+  "programs": ["snap"],
+  "state": "TX",
+  "type": "interview",
+  "flags": ["missed", "procedural"],
+  "template_model": null,
+  "notice_date": "2027-01-12",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "reschedule_interview",
+    "what": "Call the office to do or reschedule the missed SNAP interview (Llamar para hacer o reprogramar la entrevista)",
+    "by": "2027-01-21",
+    "by_basis": "stated",
+    "quote": "cita. Debe completar su entrevista a más tardar el 21 de enero de 2027."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-01-12", "time": null, "quote": "Fecha: 12 de enero de 2027" },
+    { "role": "other", "date": "2026-12-22", "time": null, "quote": "Usted solicitó beneficios de alimentos del SNAP el 22 de diciembre de 2026." },
+    { "role": "appointment", "date": "2027-01-11", "time": "14:00", "quote": "Le programamos una entrevista por teléfono para el lunes 11 de enero de 2027 a las 2:00 p. m." },
+    { "role": "respond_by", "date": "2027-01-21", "time": null, "quote": "cita. Debe completar su entrevista a más tardar el 21 de enero de 2027." }
+  ],
+  "office_phone": "2105550123",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "date of a future decision notice",
+    "quote": "una audiencia imparcial. Tiene 90 días a partir de la fecha del aviso de la"
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Entirely in Spanish. Texas SNAP notice of missed interview: the phone interview on Monday, Jan 11, 2027 at 2:00 p.m. was not completed; the applicant (applied Dec 22, 2026) must call to do or reschedule it by Jan 21, 2027 or the application will be denied. The hearing paragraph is general boilerplate counted from a future decision notice; no decision has been made. Free legal-help line (210) 555-0171 is not the office phone."
+}

@@ -4,3 +4,6 @@
 *.png binary
 *.jpg binary
 *.sqlite3 binary
+
+# Evaluation letters and labels keep LF line endings on every machine, so quotes and hashes are byte-stable.
+evals/v3/** text eol=lf

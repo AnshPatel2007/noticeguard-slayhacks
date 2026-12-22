@@ -1,26 +1,31 @@
 # Development history
 
-NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-12. This public repository is a snapshot of that repository at commit `4cbfd63`, exported on 2026-12-12. The private repository and its full history are kept unchanged.
+**NoticeGuard is a research prototype, for testing with made-up letters only.** It missed its safety target: 3 of 50 held-out letters had a harmful error ([results](../evals/v3/README.md#sealed-result-2026-12-22-held-out)). It was published for the SLAY HACKS 2026 submission as an exception to its own release gate, which it did not pass.
+
+NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-22. This public repository is a snapshot of that repository at commit `da07421`, exported on 2026-12-22. The private repository and its full history are kept unchanged.
 
 ## What this snapshot leaves out
 
 These were kept private:
 - two third-party, AI-generated research reports used for planning (ChatGPT Deep Research), and their summary
 - internal planning and progress logs
-- a demo recording script
+- a demo recording script, a draft of the hackathon submission text and the author's task list
 - instructions for the AI coding agents
 
-No code, test, policy source, evaluation input, label, prediction, receipt or result was removed.
+No code, test, policy source, evaluation input, label, prediction, receipt or result was removed. Some evaluation files were never in either repository:
+- the 50 sealed and 20 reserve letters of evaluation v3, with their labels, second labels and adjudication record. Their SHA-256 fingerprints are in `evals/v3/freeze.json`. The reserve is still sealed.
+- the per-letter results of the sealed run. The printed summaries, and the fingerprints of the full files, are in `evals/v3/sealed-runs/`.
+- the author's own photographs of development letters. Their results are in `evals/v3/SCREEN_PHOTOS.md`.
 
 In 5 protocol files (`evals/v2/protocol/agreement.py`, `evals/v2/protocol/audit_sealed.py`, `evals/v2/protocol/extract_report.py`, `evals/v2/protocol/labeler_prompt_S1_rendered.md`, `evals/v2/protocol/sealed_author_prompt_S1_rendered.md`), local machine path prefixes were replaced with `<home>`, `<temp>` or `<claude-project>`. Nothing else in them changed, and no hash or manifest covers these files. The agent transcripts that the audit scripts read were never part of either repository. Their audit results are in `evals/v2/sealed/manifest.json` and `evals/v2/sealed/blind/audit.json`.
 
-The decisions, incidents and post-freeze changes are in [DECISIONS.md](DECISIONS.md), and the evaluation method and results are in [EVALUATION.md](EVALUATION.md).
+The decisions, incidents and post-freeze changes are in [DECISIONS.md](DECISIONS.md). The current app's evaluation is in [evals/v3](../evals/v3/README.md), and the earlier tool's is in [EVALUATION.md](EVALUATION.md).
 
 ## How it was built
 
-The author directed and reviewed the work. AI coding agents (Anthropic's Claude, used through Claude Code) wrote most of the code, tests and documentation, and the commits below carry `Co-Authored-By` lines. Separate, isolated AI agents wrote the evaluation corpus v2, as described in [EVALUATION.md](EVALUATION.md).
+The author directed and reviewed the work. AI coding agents (Anthropic's Claude, used through Claude Code) wrote most of the code, tests and documentation, and the commits below carry `Co-Authored-By` lines. Separate, isolated AI agents wrote the evaluation letters, as described in [evals/v3](../evals/v3/README.md) and [EVALUATION.md](EVALUATION.md).
 
-## Every development commit (55, oldest first)
+## Every development commit (102, oldest first)
 
 | Date | Commit | Summary |
 |---|---|---|
@@ -79,3 +84,50 @@ The author directed and reviewed the work. AI coding agents (Anthropic's Claude,
 | 2026-12-12 | `dfd1d6a` | release: footer links to the evaluation and source; deploy, demo and submission docs final |
 | 2026-12-12 | `e922b99` | feat(ux): rebuild the product around a person with a document to check |
 | 2026-12-12 | `4cbfd63` | chore: mark documents and images binary so line-ending conversion never alters them |
+| 2026-12-14 | `20de5eb` | eval(v3): pre-registered protocol, development letters and freeze hashes |
+| 2026-12-14 | `933f2a5` | feat(web): rebuild NoticeGuard for people who receive benefit letters |
+| 2026-12-14 | `b7ea986` | docs: lead with the rebuilt app; preserve the agency tool's README |
+| 2026-12-14 | `5e4de03` | fix(web): strict same-origin privacy checks; Windows export fix; deploy checker |
+| 2026-12-14 | `ec1e5ac` | feat(web): photo safeguards, offline, adversarial fixes, on-device second reader (off) |
+| 2026-12-14 | `18f6046` | docs: photo results, Amendment 2, decisions, progress, submission draft |
+| 2026-12-14 | `3366509` | deploy(web): pin the Other preset, disable Git deployments, live checks |
+| 2026-12-14 | `d6318bc` | fix(web): managed-care appeals, outcome categories, fewer false phone flags |
+| 2026-12-14 | `ccf06f9` | feat(web): check the number to call on letters read from a photo |
+| 2026-12-14 | `cca0c2d` | fix(web): clearer plans from a full experience review |
+| 2026-12-14 | `649c073` | feat(web): real-photo test kit; HEIC message; closure summary states repayment |
+| 2026-12-14 | `e2b85db` | fix(web): never offer the person's own number or a legal help line as the office |
+| 2026-12-14 | `92e23cf` | fix(web): a health plan cutting care: keep-the-care right, its date first, a call button |
+| 2026-12-14 | `c0b6075` | docs: owner testing kits, photo outcomes, deploy state, checkpoint 11 |
+| 2026-12-15 | `e5a78a7` | feat(web): say on every page, and on printed plans, that this is a test version |
+| 2026-12-15 | `108dcfa` | deploy(web): never upload the testing printouts or real photos |
+| 2026-12-15 | `1256669` | fix(web): partial outcomes reviewed one by one; unreadable interview kept; confirm simulation |
+| 2026-12-15 | `e13a1da` | fix(web): a date whose month word a photo garbled is reported, never silently dropped |
+| 2026-12-15 | `d420e9c` | docs: partial-outcome review, disputed outcomes, rights for review, owner tasks, redeploy record |
+| 2026-12-15 | `524599c` | fix(web): managed-care continuation, appeal decisions, letter-date question, unreadable photos |
+| 2026-12-15 | `b4cbdf8` | docs: 524599c deployed and verified; guides, tasks and progress updated |
+| 2026-12-15 | `ae1f466` | evals(v3): refresh sealed-label fingerprints after the owner's adjudication |
+| 2026-12-15 | `6c32beb` | fix(web): preliminary rights review corrections; plan guidance only for Medicaid plan letters |
+| 2026-12-15 | `06a2adb` | docs: 6c32beb deployed and verified (third 2026-12-15 redeploy) |
+| 2026-12-15 | `8fc4e8d` | fix(web): final AI-assisted rights review corrections (SNAP, Medicaid, plan appeals) |
+| 2026-12-15 | `de65e06` | docs: 8fc4e8d deployed and verified (fourth 2026-12-15 redeploy) |
+| 2026-12-15 | `1edf8c0` | evals(v3): screen-photo baseline and OCR root-cause investigation |
+| 2026-12-15 | `c55c1b3` | feat(web): stage 1 photo fixes: page timestamps, per-page retakes, PDF advice |
+| 2026-12-15 | `9c889f9` | feat(web): stage 2: background normalization before OCR; flag deadlines without a stated purpose |
+| 2026-12-15 | `280af6e` | fix(web): normalize every area, as the evaluation measured (remove the untested dark-area rule) |
+| 2026-12-15 | `cde9ebb` | fix(web): stage 3 regressions: page-edge bars, lost list colons, misread "gift" |
+| 2026-12-15 | `1396633` | docs: stage 3 results for the approved photo changes; deployment decision pending |
+| 2026-12-15 | `d83d59b` | fix(web): incomplete OCR can't produce sure deadlines or misleading actions |
+| 2026-12-15 | `0642437` | fix(web): release candidate without background normalization (original photo preparation) |
+| 2026-12-15 | `9ae578d` | docs: stage 4 results; normalization rejected; release candidate 0642437 |
+| 2026-12-15 | `2b54f01` | docs: 0642437 deployed and verified; normalization excluded (owner's decision) |
+| 2026-12-22 | `4415a93` | docs: testing kits use paths relative to the repository; owner task list kept private in the public export |
+| 2026-12-22 | `4f33be1` | docs: Gemini Nano runtime failure recorded; submission and limitations prepared |
+| 2026-12-22 | `722be64` | evals(v3): engine frozen at 0642437; sealed fingerprints and live site verified |
+| 2026-12-22 | `6cdd7fe` | evals(v3): official sealed result recorded; submission as a research prototype |
+| 2026-12-22 | `97d6cee` | docs(web): post-freeze, wording only: say plainly that this is a test prototype |
+| 2026-12-22 | `e0a7859` | evals(v3): record the approved post-freeze wording change; stricter freeze check |
+| 2026-12-22 | `fecc7b4` | docs: publication as a research prototype; redeploy record; original app guarded |
+| 2026-12-22 | `6522b11` | docs: checkpoint 23, live text corrected and public snapshot ready to push |
+| 2026-12-22 | `652c702` | docs(web): post-freeze, wording only: say we may miss information |
+| 2026-12-22 | `8ba45d8` | evals(v3): record the second approved post-freeze wording change |
+| 2026-12-22 | `da07421` | docs: second wording-only redeploy recorded and verified |

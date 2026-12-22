@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+public/vendor
+test-results
+playwright-report
+coverage
+.env*
+# Printouts and real photos for manual testing (docs/TESTING.md): never uploaded.
+print
+real-photos
+screen-photos
+photo-runs

@@ -1,0 +1,42 @@
+{
+  "id": "D-003",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "GA",
+  "type": "interview",
+  "flags": ["missed", "procedural"],
+  "template_model": "USDA FNS SNAP Model Notice Toolkit: Missed Interview (Notice of Missed Interview, NOMI) model notice",
+  "notice_date": "2027-01-07",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "reschedule_interview",
+    "what": "Call DFCS or visit the local office to complete the missed SNAP interview",
+    "by": "2027-01-27",
+    "by_basis": "stated",
+    "quote": "Please complete your interview by January 27, 2027."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-01-07", "time": null, "quote": "Notice Date: January 7, 2027" },
+    { "role": "other", "date": "2026-12-28", "time": null, "quote": "December 28, 2026." },
+    { "role": "appointment", "date": "2027-01-05", "time": "10:00", "quote": "We scheduled your SNAP interview for Tuesday, January 5, 2027 at 10:00 a.m." },
+    { "role": "respond_by", "date": "2027-01-27", "time": null, "quote": "Please complete your interview by January 27, 2027." }
+  ],
+  "office_phone": "4045550163",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "date of a future decision notice",
+    "quote": "request for SNAP benefits, you must request it within 90 days of the date"
+  },
+  "continued_benefits": {
+    "applies": false,
+    "request_by": null,
+    "quote": "SNAP benefits, you may choose to keep getting your benefits until a hearing"
+  },
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Notice of missed interview for a new application (applied Dec 28, 2026); the Jan 5, 2027 appointment date is the missed interview. If the interview is not completed by Jan 27, 2027 the application will be denied. The fair-hearing and keep-your-benefits text on page 2 is generic rights boilerplate: no decision has been made yet, and the applicant is not receiving SNAP, so continued benefits do not apply. The hearing window is counted from a future decision notice, not from this notice."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "D-022",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "OH",
+  "type": "denied",
+  "flags": ["ocr_noise", "checkbox_form", "missing_element", "relative_deadline"],
+  "template_model": null,
+  "notice_date": "2026-12-03",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "ask_hearing",
+    "what": "Request a state hearing if you disagree that income is over the SNAP limit",
+    "by": "2027-03-03",
+    "by_basis": "relative",
+    "quote": "You have 90 days from the mailing date of this notice to request a state hearing."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-03", "time": null, "quote": "Mailing Date: 12/03/2026" },
+    { "role": "other", "date": "2026-11-09", "time": null, "quote": "Application Date: 11/09/2026" }
+  ],
+  "office_phone": "5135550119",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "notice_date",
+    "quote": "You have 90 days from the mailing date of this notice to request a state hearing."
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": ["hearing_how"],
+  "legal_help_recommended": false,
+  "notes": "SNAP application denied for income over the gross limit ($2,814 vs. $2,311 for 2 people); exactly one reason box is marked [X]. The notice says a state hearing may be requested within 90 days of the mailing date (= Mar 3, 2027) but never says how or where to request one (no hearing address, phone, form or online option); the only number is the general questions line. OCR damage (no printed date is damaged): 'Departrnent', 'Farnily', case number '0O66128745', 'yourapplication', 'rnore', and a broken hyphenated wrap ('house-/hold's'). 'You may apply again at any time' is the other optional path."
+}

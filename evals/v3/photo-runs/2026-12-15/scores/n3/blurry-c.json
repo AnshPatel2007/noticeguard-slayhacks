@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 4,
+    "harmful": {
+      "letters": 0,
+      "upperBound95": 0.6023646356164747,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "4/4",
+    "primaryDateExactWhenNotAsked": "3/4",
+    "officePhoneExact": "3/4",
+    "missingShown": 1,
+    "missingFalse": 1,
+    "outcomes": {
+      "successful": 2,
+      "partial": 2,
+      "harmful": 0,
+      "rejected": 26
+    },
+    "partialReasons": {
+      "office phone not found": 1,
+      "no key date": 1
+    },
+    "confirmMode": true,
+    "confirmations": {
+      "date confirmed": 3,
+      "phone corrected": 1,
+      "letterDate entered": 1,
+      "phone confirmed": 2
+    },
+    "readFrom": "<scratch>/v-N3-sim/blurry",
+    "unreadable": [],
+    "unclearScreen": 26,
+    "continueAnyway": false
+  },
+  "rows": [
+    {
+      "id": "D-018",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-21",
+      "labelBy": "2027-01-21",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "date": "confirmed",
+        "phone": "corrected"
+      }
+    },
+    {
+      "id": "D-021",
+      "labelType": "approval",
+      "planType": "approval",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-03-12",
+      "labelBy": "2027-03-12",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "letterDate": "entered",
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-025",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-12",
+      "labelBy": "2027-01-12",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "office phone not found"
+      ],
+      "confirmation": {
+        "date": "confirmed"
+      }
+    },
+    {
+      "id": "D-030",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-05-25",
+      "officeOk": true,
+      "missingShown": [
+        "officePhone"
+      ],
+      "missingFalse": [
+        "officePhone"
+      ],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date"
+      ],
+      "confirmation": {
+        "phone": "confirmed"
+      }
+    }
+  ]
+}

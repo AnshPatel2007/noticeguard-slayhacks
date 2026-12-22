@@ -1,0 +1,38 @@
+{
+  "id": "D-021",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "PA",
+  "type": "approval",
+  "flags": ["relative_deadline"],
+  "template_model": null,
+  "notice_date": "2027-02-10",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "ask_hearing",
+    "what": "Ask for a fair hearing if you disagree that Gary Ellis is not eligible (others were approved)",
+    "by": "2027-03-12",
+    "by_basis": "relative",
+    "quote": "ask for a fair hearing. You must ask within 30 days from the date of this"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-02-10", "time": null, "quote": "Date: February 10, 2027" },
+    { "role": "other", "date": "2027-01-19", "time": null, "quote": "January 19, 2027. Here is our decision for each person in your household." },
+    { "role": "effective", "date": "2027-01-01", "time": null, "quote": "MONIQUE ELLIS   APPROVED        Medical Assistance - Adult         01/01/2027" },
+    { "role": "effective", "date": "2027-02-01", "time": null, "quote": "DARIUS ELLIS    APPROVED        CHIP - Free                        02/01/2027" }
+  ],
+  "office_phone": "4125550126",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 30,
+    "window_from": "notice_date",
+    "quote": "ask for a fair hearing. You must ask within 30 days from the date of this"
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Medicaid (Pennsylvania Medical Assistance) approval with different outcomes for household members: Monique and Nia approved for MA from 01/01/2027, Darius approved for free CHIP from 02/01/2027, Gary found not eligible because he has Medicare. Nothing is required for the approved members; the only action is optional: a fair hearing about Gary, within 30 days of the notice date (= Mar 12, 2027). Change reporting (within 10 days of a change) is conditional, and the next renewal is only given as a month (January 2028), so neither is a dated action. Legal-help number (412) 555-0184 is not the office phone."
+}

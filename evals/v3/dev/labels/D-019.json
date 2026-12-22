@@ -1,0 +1,39 @@
+{
+  "id": "D-019",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "WI",
+  "type": "overpayment",
+  "flags": [],
+  "template_model": null,
+  "notice_date": "2027-02-05",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "respond_overpayment",
+    "what": "Repay $1,146 in full, sign the repayment agreement, or agree to lower monthly FoodShare to repay it",
+    "by": "2027-03-08",
+    "by_basis": "stated",
+    "quote": "You must do one of the following by March 8, 2027:"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-02-05", "time": null, "quote": "Notice Date:    February 5, 2027" },
+    { "role": "other", "date": "2026-06-01", "time": null, "quote": "Overpayment period:               June 1, 2026 through September 30, 2026" },
+    { "role": "other", "date": "2026-09-30", "time": null, "quote": "Overpayment period:               June 1, 2026 through September 30, 2026" },
+    { "role": "other", "date": "2026-05-04", "time": null, "quote": "Darnell Washington started working at Lakeview Packaging on May 4, 2026. Your" },
+    { "role": "respond_by", "date": "2027-03-08", "time": null, "quote": "You must do one of the following by March 8, 2027:" }
+  ],
+  "office_phone": "4145550172",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "notice_date",
+    "quote": "request within 90 days of the date of this notice."
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": true,
+  "notes": "SNAP (FoodShare) overpayment claim of $1,146 for June 1 to September 30, 2026, caused by unreported earnings; treated as client error, not an intentional program violation, though the letter warns about disqualification and criminal charges if a violation is found later. Respond by Mar 8, 2027 or benefits will be reduced by 10% or $10 a month. Hearing window is 90 days from the notice date (= May 6, 2027). Collection-unit number (608) 555-0170, hearing fax (608) 555-0179 and legal line (414) 555-0193 are not the office phone. The repayment agreement is one option among three, so it is not listed as a required document."
+}

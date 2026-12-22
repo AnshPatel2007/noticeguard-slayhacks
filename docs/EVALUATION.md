@@ -1,5 +1,7 @@
 # Evaluation protocol
 
+> **The current product (`web/`, rebuilt Dec 13, 2026 for people who receive letters) is evaluated in [evals/v3](../evals/v3/README.md).** Everything below is the evaluation history of the earlier agency template-review tool, preserved unchanged.
+
 **Question.** On held-out synthetic template families, which defects does genuine semantic analysis add to deterministic QA, and how many new false alarms does it introduce? No dataset or performance result exists at Phase 0.9.
 
 1. Author a known decision, factual basis, clean packet and one-change variants before tuning. Include multi-defect variants and repairs. An evaluator-only manifest carries expected check, defect class, acceptable evidence, rationale and reviewer provenance. Independently review annotations where possible and disclose single-reviewer cases. Set disputed labels aside and report their count.

@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/*
+  NoticeGuard design tokens. Every colour pair used for text is checked for WCAG AA contrast
+  by src/lib/contrast.test.ts. Components use the Tailwind names (bg-paper, text-ink, …).
+*/
+@theme inline {
+  --font-sans: var(--font-atkinson), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-primary-soft: var(--primary-soft);
+  --color-urgent: var(--urgent);
+  --color-urgent-soft: var(--urgent-soft);
+  --color-action: var(--action);
+  --color-action-soft: var(--action-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-hl-date: var(--hl-date);
+  --color-hl-phone: var(--hl-phone);
+  --color-hl-reason: var(--hl-reason);
+  --color-hl-right: var(--hl-right);
+  --color-focus: var(--focus);
+  --radius-card: 1rem;
+  --radius-control: 0.75rem;
+}
+
+:root {
+  --paper: #f7f6f2;
+  --card: #ffffff;
+  --ink: #1b1f24;
+  --muted: #4a5260;
+  --line: #dad6ce;
+  --line-strong: #8a8f98;
+  --primary: #0e6b5c;
+  --primary-strong: #0a5247;
+  --primary-soft: #e3f1ee;
+  --urgent: #b42318;
+  --urgent-soft: #fdecea;
+  --action: #8a5100;
+  --action-soft: #fff4dc;
+  --good: #1f7a4d;
+  --good-soft: #e9f6ef;
+  --info: #1d5fa8;
+  --info-soft: #eaf2fc;
+  --hl-date: #ffe08a;
+  --hl-phone: #cfe3ff;
+  --hl-reason: #eadcfb;
+  --hl-right: #d5f0e1;
+  --focus: #1d4ed8;
+}
+
+/* 18 px base that still follows the browser's own text-size setting. */
+html {
+  font-size: 112.5%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+html[data-text="l"] { font-size: 125%; }
+html[data-text="xl"] { font-size: 140%; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  min-height: 100dvh;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+::selection { background: var(--hl-date); color: var(--ink); }
+
+/* Phones lead with the camera; computers lead with upload. */
+@media (pointer: fine) { .only-touch { display: none !important; } }
+@media (pointer: coarse) { .only-mouse { display: none !important; } }
+
+/* A highlight the person jumped to from the plan briefly flashes. */
+@keyframes flash { 0%, 100% { outline-color: transparent; } 30% { outline-color: var(--focus); } }
+.flash { outline: 3px solid transparent; outline-offset: 2px; animation: flash 1.6s ease-out 1; }
+
+/* Letter text keeps the person's own line breaks; long words never force sideways scrolling. */
+.letter-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  html { font-size: 11pt; }
+  body { background: #fff; }
+  .no-print { display: none !important; }
+}

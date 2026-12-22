@@ -1,0 +1,33 @@
+{
+  "id": "D-009",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "CA",
+  "type": "periodic",
+  "flags": ["ocr_noise", "checkbox_form", "weekend_deadline", "conflicting_dates"],
+  "template_model": "California CDSS SAR 7 Eligibility Status Report (from memory)",
+  "notice_date": "2026-12-18",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "submit_report",
+    "what": "Complete, sign and return the SAR 7 report for December 2026 with pay stubs for the month",
+    "by": "2027-01-01",
+    "by_basis": "stated",
+    "quote": "THlS REPORT IS DUE ON: 01/01/2027"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-18", "time": null, "quote": "DATE MAILED: 12/18/2026" },
+    { "role": "report_by", "date": "2027-01-01", "time": null, "quote": "THlS REPORT IS DUE ON: 01/01/2027" },
+    { "role": "respond_by", "date": "2027-01-11", "time": null, "quote": "IF WE DO NOT GET YOUR COMPLETE REPORT BY 01/11/2027, YOUR CaIFresh BENEFITS" }
+  ],
+  "office_phone": "5595550110",
+  "hearing": null,
+  "continued_benefits": null,
+  "requested_documents": [
+    "pay stubs for all pay received in the report month (December 2026) for each person who works"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "CalFresh semi-annual SAR 7 report form; the YES/NO answer boxes are blank (for the household to fill in) and the worker marked exactly one proof item [X] (pay stubs). The printed due date, 01/01/2027, is New Year's Day (a federal holiday). The form also says benefits stop at the end of January 2027 if the complete report is not received by 01/11/2027, so two dates could each look like the deadline. OCR damage (no printed date is damaged): 'ELlGlBlLlTY', 'THlS', 'CaIFresh', 'theREPORT', 'self-ernployment', 'inforrnation', and a broken hyphenated wrap ('re-/port'). 'REPORT MONTH: DECEMBER 2026' and 'END OF JANUARY 2027' are months, not dates, and are not listed. The form does not mention hearings."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "D-011",
+  "language": "en",
+  "programs": ["snap", "medicaid"],
+  "state": "CO",
+  "type": "adverse",
+  "flags": ["combined", "conflicting_dates"],
+  "template_model": "USDA FNS SNAP Model Notice Toolkit: NOAA for Termination model notice (adapted as a multiprogram notice, as the toolkit's annotations allow)",
+  "notice_date": "2027-01-08",
+  "action_needed": "optional",
+  "primary_action": {
+    "kind": "ask_hearing",
+    "what": "Ask for a hearing/appeal if you disagree: Health First Colorado appeal (Diego's coverage) by Mar 9, 2027; SNAP fair hearing by Apr 8, 2027; ask by Jan 21, 2027 to keep benefits during the appeal",
+    "by": "2027-03-09",
+    "by_basis": "stated",
+    "quote": "Health First Colorado: You must file an appeal by March 9, 2027."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2027-01-08", "time": null, "quote": "Notice Date: January 8, 2027" },
+    { "role": "effective", "date": "2027-02-01", "time": null, "quote": "month starting February 1, 2027." },
+    { "role": "effective", "date": "2027-01-31", "time": null, "quote": "January 31, 2027." },
+    { "role": "keep_benefits_by", "date": "2027-01-21", "time": null, "quote": "If you ask by January 21, 2027, your SNAP benefits will stay at $718 a month" },
+    { "role": "hearing_by", "date": "2027-03-09", "time": null, "quote": "Health First Colorado: You must file an appeal by March 9, 2027." },
+    { "role": "hearing_by", "date": "2027-04-08", "time": null, "quote": "SNAP (Food Assistance): You must ask for a fair hearing by April 8, 2027." }
+  ],
+  "office_phone": "3035550145",
+  "hearing": {
+    "offered": true,
+    "deadline_date": "2027-03-09",
+    "window_days": null,
+    "window_from": null,
+    "quote": "Health First Colorado: You must file an appeal by March 9, 2027."
+  },
+  "continued_benefits": {
+    "applies": true,
+    "request_by": "2027-01-21",
+    "quote": "If you ask by January 21, 2027, your SNAP benefits will stay at $718 a month"
+  },
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Combined SNAP and Medicaid (Health First Colorado) notice with different outcomes for different household members: SNAP for the 3-person SNAP household drops from $718 to $455 starting Feb 1, 2027; Diego Ortega's Health First Colorado coverage ends Jan 31, 2027 (own income over the limit); coverage for Luis, Carmen and Valeria continues unchanged. Hearing deadlines differ by program: Health First Colorado appeal by Mar 9, 2027 and SNAP fair hearing by Apr 8, 2027; the hearing object and primary_action use the earlier one. Asking by Jan 21, 2027 keeps both benefits unchanged during the appeal. Several dates could each look like 'the deadline'. Legal-help line (303) 555-0190 and TDD (303) 555-0146 are not the office phone."
+}

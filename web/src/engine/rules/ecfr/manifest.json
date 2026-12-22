@@ -1,0 +1,149 @@
+{
+  "retrieved": "2026-12-13",
+  "source": "eCFR versioner API (https://www.ecfr.gov/api/versioner/v1/full/{issue}/title-{title}.xml?part=…&section=…), flattened to one paragraph per line",
+  "sections": {
+    "42 CFR 431.206": {
+      "file": "42-431.206.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.206",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.206"
+    },
+    "42 CFR 431.210": {
+      "file": "42-431.210.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.210",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.210"
+    },
+    "42 CFR 431.211": {
+      "file": "42-431.211.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.211",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.211"
+    },
+    "42 CFR 431.213": {
+      "file": "42-431.213.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.213",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.213"
+    },
+    "42 CFR 431.214": {
+      "file": "42-431.214.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.214",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.214"
+    },
+    "42 CFR 431.220": {
+      "file": "42-431.220.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.220",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.220"
+    },
+    "42 CFR 431.221": {
+      "file": "42-431.221.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.221",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.221"
+    },
+    "42 CFR 431.224": {
+      "file": "42-431.224.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.224",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.224"
+    },
+    "42 CFR 431.230": {
+      "file": "42-431.230.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.230",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.230"
+    },
+    "42 CFR 431.231": {
+      "file": "42-431.231.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.231",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.231"
+    },
+    "42 CFR 435.916": {
+      "file": "42-435.916.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-435.916",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=435&section=435.916"
+    },
+    "7 CFR 273.10": {
+      "file": "7-273.10.txt",
+      "issue_date": "2026-12-08",
+      "url": "https://www.ecfr.gov/current/title-7/section-273.10",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-7.xml?part=273&section=273.10"
+    },
+    "7 CFR 273.12": {
+      "file": "7-273.12.txt",
+      "issue_date": "2026-12-08",
+      "url": "https://www.ecfr.gov/current/title-7/section-273.12",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-7.xml?part=273&section=273.12"
+    },
+    "7 CFR 273.13": {
+      "file": "7-273.13.txt",
+      "issue_date": "2026-12-08",
+      "url": "https://www.ecfr.gov/current/title-7/section-273.13",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-7.xml?part=273&section=273.13"
+    },
+    "7 CFR 273.14": {
+      "file": "7-273.14.txt",
+      "issue_date": "2026-12-08",
+      "url": "https://www.ecfr.gov/current/title-7/section-273.14",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-7.xml?part=273&section=273.14"
+    },
+    "7 CFR 273.15": {
+      "file": "7-273.15.txt",
+      "issue_date": "2026-12-08",
+      "url": "https://www.ecfr.gov/current/title-7/section-273.15",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-7.xml?part=273&section=273.15"
+    },
+    "7 CFR 273.18": {
+      "file": "7-273.18.txt",
+      "issue_date": "2026-12-08",
+      "url": "https://www.ecfr.gov/current/title-7/section-273.18",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-7.xml?part=273&section=273.18"
+    },
+    "7 CFR 273.2": {
+      "file": "7-273.2.txt",
+      "issue_date": "2026-12-08",
+      "url": "https://www.ecfr.gov/current/title-7/section-273.2",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-7.xml?part=273&section=273.2"
+    },
+    "42 CFR 438.402": {
+      "file": "42-438.402.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-438.402",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=438&section=438.402",
+      "retrieved": "2026-12-14"
+    },
+    "42 CFR 438.408": {
+      "file": "42-438.408.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-438.408",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=438&section=438.408",
+      "retrieved": "2026-12-14"
+    },
+    "42 CFR 438.420": {
+      "file": "42-438.420.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-438.420",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=438&section=438.420",
+      "retrieved": "2026-12-14"
+    },
+    "42 CFR 438.400": {
+      "file": "42-438.400.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-438.400",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=438&section=438.400",
+      "retrieved": "2026-12-15"
+    },
+    "42 CFR 438.410": {
+      "file": "42-438.410.txt",
+      "issue_date": "2026-12-07",
+      "url": "https://www.ecfr.gov/current/title-42/section-438.410",
+      "api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=438&section=438.410",
+      "retrieved": "2026-12-15"
+    }
+  }
+}

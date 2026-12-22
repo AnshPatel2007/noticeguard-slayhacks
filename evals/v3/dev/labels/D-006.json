@@ -1,0 +1,40 @@
+{
+  "id": "D-006",
+  "language": "en",
+  "programs": ["medicaid"],
+  "state": "OH",
+  "type": "work",
+  "flags": [],
+  "template_model": null,
+  "notice_date": "2026-11-20",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "report_work_or_exemption",
+    "what": "Return the Work and Community Engagement Form showing the activity (80 hours a month or $580 income) or the exemption, with proof",
+    "by": "2027-01-15",
+    "by_basis": "stated",
+    "quote": "Return the enclosed Work and Community Engagement Form by January 15, 2027."
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-11-20", "time": null, "quote": "November 20, 2026" },
+    { "role": "effective", "date": "2027-01-01", "time": null, "quote": "Starting January 1, 2027, adults ages 19 through 64 in the Medicaid expansion" },
+    { "role": "respond_by", "date": "2027-01-15", "time": null, "quote": "Return the enclosed Work and Community Engagement Form by January 15, 2027." }
+  ],
+  "office_phone": "8005550139",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "mailing date of a future notice of action",
+    "quote": "we take on your Medicaid case. You have 90 days from the date a notice of"
+  },
+  "continued_benefits": null,
+  "requested_documents": [
+    "Work and Community Engagement Form",
+    "proof of activity or exemption, such as pay stubs, a school schedule, a signed volunteer log, or a doctor's statement"
+  ],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "First (informing) notice about the Medicaid community-engagement requirement that starts Jan 1, 2027. It explains the rule (80 hours a month of work, volunteering, a work program, half-time school, or $580 monthly income, or an exemption) and asks the member to return a form by Jan 15, 2027. It is not a noncompliance notice: the letter says a later letter would give 30 days to respond if the state cannot confirm compliance. Hearing text is general rights boilerplate about future actions. TTY (800) 555-0140 is not the office phone."
+}

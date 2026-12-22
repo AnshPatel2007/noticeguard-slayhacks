@@ -1,0 +1,33 @@
+{
+  "id": "D-007",
+  "language": "en",
+  "programs": ["snap"],
+  "state": "AZ",
+  "type": "approval",
+  "flags": [],
+  "template_model": null,
+  "notice_date": "2026-12-15",
+  "action_needed": "none",
+  "primary_action": null,
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-15", "time": null, "quote": "Notice Date:   12/15/2026" },
+    { "role": "other", "date": "2026-12-09", "time": null, "quote": "Your application for Nutrition Assistance dated 12/09/2026 has been APPROVED." },
+    { "role": "other", "date": "2026-12-31", "time": null, "quote": "12/09/2026 - 12/31/2026" },
+    { "role": "other", "date": "2027-01-01", "time": null, "quote": "01/01/2027 - 06/30/2027" },
+    { "role": "period_end", "date": "2027-06-30", "time": null, "quote": "Your certification period ends on 06/30/2027." }
+  ],
+  "office_phone": "5205550181",
+  "hearing": {
+    "offered": true,
+    "deadline_date": null,
+    "window_days": 90,
+    "window_from": "notice_date",
+    "quote": "ask within 90 days from the date of this notice."
+  },
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "SNAP (Arizona Nutrition Assistance) approval for 3 people: $305 prorated for Dec 9-31, 2026, then $412 a month from Jan 1 to Jun 30, 2027. Nothing is required now; the only reporting duty is conditional (report by the 10th of the following month if gross income goes over $2,945). The fair-hearing paragraph is standard boilerplate ('If you disagree with this decision...'); nothing adverse happened. The renewal packet will come before the certification period ends on 06/30/2027."
+}

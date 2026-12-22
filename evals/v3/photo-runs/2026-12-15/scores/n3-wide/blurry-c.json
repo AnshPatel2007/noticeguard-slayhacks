@@ -1,0 +1,103 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 3,
+    "harmful": {
+      "letters": 0,
+      "upperBound95": 0.7075982261787134,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "3/3",
+    "primaryDateExactWhenNotAsked": "2/3",
+    "officePhoneExact": "2/3",
+    "missingShown": 1,
+    "missingFalse": 1,
+    "outcomes": {
+      "successful": 1,
+      "partial": 2,
+      "harmful": 0,
+      "rejected": 27
+    },
+    "partialReasons": {
+      "office phone not found": 1,
+      "no key date": 1
+    },
+    "confirmMode": true,
+    "confirmations": {
+      "date confirmed": 2,
+      "letterDate entered": 1,
+      "phone confirmed": 2
+    },
+    "readFrom": "<scratch>/v-N3b-sim/blurry",
+    "unreadable": [],
+    "unclearScreen": 27,
+    "continueAnyway": false
+  },
+  "rows": [
+    {
+      "id": "D-018",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-21",
+      "labelBy": "2027-01-21",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "office phone not found"
+      ],
+      "confirmation": {
+        "date": "confirmed"
+      }
+    },
+    {
+      "id": "D-021",
+      "labelType": "approval",
+      "planType": "approval",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-03-12",
+      "labelBy": "2027-03-12",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "successful",
+      "partial": [],
+      "confirmation": {
+        "letterDate": "entered",
+        "date": "confirmed",
+        "phone": "confirmed"
+      }
+    },
+    {
+      "id": "D-030",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-05-25",
+      "officeOk": true,
+      "missingShown": [
+        "officePhone"
+      ],
+      "missingFalse": [
+        "officePhone"
+      ],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date"
+      ],
+      "confirmation": {
+        "phone": "confirmed"
+      }
+    }
+  ]
+}

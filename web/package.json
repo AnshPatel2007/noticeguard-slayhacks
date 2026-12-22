@@ -1,0 +1,43 @@
+{
+  "name": "noticeguard-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/vendor-assets.mjs",
+    "dev": "next dev --port 3100",
+    "prebuild": "node scripts/vendor-assets.mjs",
+    "build": "next build",
+    "postbuild": "node scripts/fix-export.mjs && node scripts/build-sw.mjs",
+    "serve": "node scripts/serve-static.mjs out 3100",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "node --test \"src/**/*.test.ts\" \"scripts/**/*.test.mjs\"",
+    "test:e2e": "playwright test",
+    "eval:dev": "node scripts/eval.ts ../evals/v3/dev --quiet --gate"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/spa": "1.0.0",
+    "lucide-react": "^1.86.0",
+    "next": "16.5.0",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tesseract.js": "7.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

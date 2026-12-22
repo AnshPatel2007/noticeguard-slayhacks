@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 0,
+    "harmful": {
+      "letters": 0,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "0/0",
+    "primaryDateExactWhenNotAsked": "0/0",
+    "officePhoneExact": "0/0",
+    "missingShown": 0,
+    "missingFalse": 0,
+    "outcomes": {
+      "successful": 0,
+      "partial": 0,
+      "harmful": 0,
+      "rejected": 30
+    },
+    "partialReasons": {},
+    "confirmMode": true,
+    "confirmations": {},
+    "readFrom": "<scratch>/a-N3-sim/blurry",
+    "unreadable": [],
+    "unclearScreen": 30,
+    "continueAnyway": false
+  },
+  "rows": []
+}

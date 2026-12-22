@@ -1,0 +1,33 @@
+{
+  "id": "D-015",
+  "language": "en",
+  "programs": [],
+  "state": "TN",
+  "type": "other",
+  "flags": ["conflicting_dates"],
+  "template_model": null,
+  "notice_date": "2026-12-02",
+  "action_needed": "required",
+  "primary_action": {
+    "kind": "pay",
+    "what": "Pay the past-due $287.46 (or call to set up a payment arrangement) to avoid electric disconnection",
+    "by": "2026-12-14",
+    "by_basis": "stated",
+    "quote": "PAY BY: December 14, 2026"
+  },
+  "other_required_actions": [],
+  "dates": [
+    { "role": "notice_date", "date": "2026-12-02", "time": null, "quote": "Notice Date:       December 2, 2026" },
+    { "role": "respond_by", "date": "2026-12-14", "time": null, "quote": "PAY BY: December 14, 2026" },
+    { "role": "effective", "date": "2026-12-15", "time": "08:00", "quote": "December 15, 2026, between 8:00 a.m. and 4:00 p.m. To restore service after a" },
+    { "role": "other", "date": "2026-11-20", "time": null, "quote": "November 20, 2026, for $164.12 is due December 11, 2026. Please pay that bill" },
+    { "role": "other", "date": "2026-12-11", "time": null, "quote": "November 20, 2026, for $164.12 is due December 11, 2026. Please pay that bill" }
+  ],
+  "office_phone": null,
+  "hearing": null,
+  "continued_benefits": null,
+  "requested_documents": [],
+  "missing_elements": [],
+  "legal_help_recommended": false,
+  "notes": "Not a SNAP or Medicaid letter: an electric utility's final disconnection notice. SNAP, SSI and LIHEAP are mentioned only as ways to qualify for bill help, so programs is empty. action_needed is 'required' because the notice demands payment by a date or service will be cut off; 'pay' is the primary kind. Several dates could look like the deadline: pay by 12/14/2026 (also printed 12/14/2026 on the stub), disconnection on or after 12/15/2026, and the separate regular bill due 12/11/2026. office_phone is null because there is no benefits office; the utility's customer service number is (615) 555-0196. Disputes go to customer service or a state utility complaint, not a benefits hearing."
+}

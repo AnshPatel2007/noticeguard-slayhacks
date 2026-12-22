@@ -1,0 +1,128 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 5,
+    "harmful": {
+      "letters": 0,
+      "upperBound95": 0.5218237501049815,
+      "byKind": {}
+    },
+    "asked": 0,
+    "typeAccuracyWhenNotAsked": "5/5",
+    "primaryDateExactWhenNotAsked": "2/5",
+    "officePhoneExact": "1/5",
+    "missingShown": 1,
+    "missingFalse": 1,
+    "outcomes": {
+      "successful": 0,
+      "partial": 5,
+      "harmful": 0,
+      "rejected": 25
+    },
+    "partialReasons": {
+      "office phone misread": 1,
+      "no key date": 2,
+      "office phone not found": 1,
+      "key date marked please check": 1,
+      "office phone misread (flagged)": 2,
+      "different key date": 1
+    },
+    "readFrom": "<scratch>/v-N2-sim/blurry",
+    "unreadable": [],
+    "unclearScreen": 25,
+    "continueAnyway": false
+  },
+  "rows": [
+    {
+      "id": "D-018",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-21",
+      "labelBy": "2027-01-21",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "office phone misread"
+      ]
+    },
+    {
+      "id": "D-021",
+      "labelType": "approval",
+      "planType": "approval",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-03-12",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-025",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-12",
+      "labelBy": "2027-01-12",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "key date marked please check",
+        "office phone misread (flagged)"
+      ]
+    },
+    {
+      "id": "D-027",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2024-11-30",
+      "labelBy": "2026-11-30",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "different key date",
+        "office phone misread (flagged)"
+      ]
+    },
+    {
+      "id": "D-030",
+      "labelType": "denied",
+      "planType": "denied",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-05-25",
+      "officeOk": true,
+      "missingShown": [
+        "officePhone"
+      ],
+      "missingFalse": [
+        "officePhone"
+      ],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "summary": {
+    "set": "<repo>/evals/v3/dev",
+    "today": "2026-12-13",
+    "letters": 30,
+    "harmful": {
+      "letters": 1,
+      "byKind": {
+        "H2": 1
+      }
+    },
+    "asked": 3,
+    "typeAccuracyWhenNotAsked": "13/27",
+    "primaryDateExactWhenNotAsked": "1/25",
+    "officePhoneExact": "1/27",
+    "missingShown": 0,
+    "missingFalse": 0,
+    "outcomes": {
+      "successful": 0,
+      "partial": 29,
+      "harmful": 1,
+      "rejected": 0
+    },
+    "partialReasons": {
+      "no key date": 22,
+      "office phone not found": 24,
+      "asked the kind of letter": 3,
+      "different key date": 5,
+      "key date marked please check": 1,
+      "kind documents": 1,
+      "office phone misread (flagged)": 1,
+      "kind other": 12,
+      "office phone marked please check": 1,
+      "kind renewal": 1,
+      "office phone misread": 1
+    },
+    "readFrom": "<scratch>/photo-dev-v2/blurry",
+    "unreadable": [],
+    "unclearScreen": 30,
+    "continueAnyway": true
+  },
+  "rows": [
+    {
+      "id": "D-001",
+      "labelType": "renewal",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-15",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-002",
+      "labelType": "scam",
+      "planType": "scam",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2026-12-18",
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date"
+      ]
+    },
+    {
+      "id": "D-003",
+      "labelType": "interview",
+      "planType": "other",
+      "asked": true,
+      "harmful": [],
+      "primaryDate": "2026-12-03",
+      "labelBy": "2027-01-27",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "asked the kind of letter",
+        "different key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-004",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-03-04",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-005",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2027-01-11",
+      "labelBy": "2027-01-11",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "key date marked please check",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-006",
+      "labelType": "work",
+      "planType": "work",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-15",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-007",
+      "labelType": "approval",
+      "planType": "approval",
+      "asked": false,
+      "harmful": [],
+      "labelBy": null,
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-008",
+      "labelType": "denied",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [
+        "H2:reopen missing"
+      ],
+      "primaryDate": "2027-04-04",
+      "labelBy": "2027-02-13",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "harmful",
+      "partial": [
+        "kind documents",
+        "different key date",
+        "office phone misread (flagged)"
+      ]
+    },
+    {
+      "id": "D-009",
+      "labelType": "periodic",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-01",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-010",
+      "labelType": "interview",
+      "planType": "interview",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-11",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-011",
+      "labelType": "adverse",
+      "planType": "other",
+      "asked": true,
+      "harmful": [],
+      "primaryDate": "2027-02-01",
+      "labelBy": "2027-03-09",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "asked the kind of letter",
+        "different key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-012",
+      "labelType": "documents",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-02-15",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-013",
+      "labelType": "renewal",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2026-12-21",
+      "labelBy": "2026-12-15",
+      "officeOk": true,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "different key date",
+        "office phone marked please check"
+      ]
+    },
+    {
+      "id": "D-014",
+      "labelType": "denied",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2026-12-23",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-015",
+      "labelType": "other",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "primaryDate": "2032-02-14",
+      "labelBy": "2026-12-14",
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "different key date"
+      ]
+    },
+    {
+      "id": "D-016",
+      "labelType": "adverse",
+      "planType": "renewal",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-03-31",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind renewal",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-017",
+      "labelType": "work",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-29",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-018",
+      "labelType": "interview",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-21",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-019",
+      "labelType": "overpayment",
+      "planType": "overpayment",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-03-08",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-020",
+      "labelType": "documents",
+      "planType": "documents",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-16",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-021",
+      "labelType": "approval",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-03-12",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-022",
+      "labelType": "denied",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-03-03",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-023",
+      "labelType": "renewal",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-04-02",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-024",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "labelBy": null,
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-025",
+      "labelType": "interview",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-01-12",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-026",
+      "labelType": "work",
+      "planType": "work",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-02-28",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-027",
+      "labelType": "documents",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2026-11-30",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-028",
+      "labelType": "adverse",
+      "planType": "adverse",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-04-23",
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "no key date"
+      ]
+    },
+    {
+      "id": "D-029",
+      "labelType": "renewal",
+      "planType": "other",
+      "asked": true,
+      "harmful": [],
+      "labelBy": "2027-01-18",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "asked the kind of letter",
+        "no key date",
+        "office phone not found"
+      ]
+    },
+    {
+      "id": "D-030",
+      "labelType": "denied",
+      "planType": "other",
+      "asked": false,
+      "harmful": [],
+      "labelBy": "2027-05-25",
+      "officeOk": false,
+      "missingShown": [],
+      "missingFalse": [],
+      "review": [],
+      "outcome": "partial",
+      "partial": [
+        "kind other",
+        "no key date",
+        "office phone misread"
+      ]
+    }
+  ]
+}

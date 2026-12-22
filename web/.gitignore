@@ -1,0 +1,21 @@
+/node_modules
+/.next/
+/out/
+/public/vendor/
+/test-results/
+/playwright-report/
+/coverage/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+
+# Local link to the Vercel project (created by `vercel link`); never committed.
+.vercel
+
+# Printouts, real photos and screen photos for manual testing, with their OCR results
+# (docs/TESTING.md, evals/v3/SCREEN_PHOTOS.md); never committed.
+/print/
+/real-photos/
+/screen-photos/
+# Photo evaluation readings kept for reference (evals/v3/photo-runs/README.md); never committed.
+/photo-runs/

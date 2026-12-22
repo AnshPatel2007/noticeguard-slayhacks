@@ -1,0 +1,65 @@
+{
+  "frozen": "2026-12-22",
+  "approved_by": "The owner, on 2026-12-22: \"Freeze the engine at commit 0642437.\"",
+  "commit": "06424370075da44bae8509e29553336ef59b2a45",
+  "trees": {
+    "web": "8c07f5ab8a656b6981e89a47636b0f42a5c53aa6",
+    "web/src": "a5cc4d037881ac5df805a108b1660862167664ba",
+    "web/scripts/eval.ts": "8ff9f45d449f78396865c8324345bab03c237dc8"
+  },
+  "deployment": {
+    "url": "https://noticeguard-letters.vercel.app",
+    "id": "noticeguard-letters-2cthoo4dq",
+    "deployed": "2026-12-16 04:11 UTC"
+  },
+  "sealed_record": {
+    "file": "evals/v3/freeze.json",
+    "blob": "abbe7d6a212b4007991dc5aff9d92cecf3a6e4c5",
+    "last_changed": "ae1f466, 2026-12-15: label fingerprints refreshed once, after the owner's adjudication"
+  },
+  "rule": "Nothing under web/ changes after this commit unless the owner approves it. Any such change is labeled post-hoc, and the fix is confirmed on reserve set B. The scorer, the labels and the scoring rules don't change.",
+  "must_not_change": {
+    "web/src/engine": "fc2c6cafcf6b5f34821aae9266fea1a8678ebd2f",
+    "web/scripts/eval.ts": "8ff9f45d449f78396865c8324345bab03c237dc8"
+  },
+  "post_freeze_changes": [
+    {
+      "date": "2026-12-22",
+      "kind": "Wording only, after the sealed run. No engine, scorer, label, layout or feature change.",
+      "approved_by": "The owner, on 2026-12-22: the About page, and then also the test-version banner and the home page's line for helpers.",
+      "commit": "97d6cee210c7a7374f8571854d0dc33586525975",
+      "why": "The text still said the sealed result was to come, made claims the result contradicts, and invited helpers to check a client's letter.",
+      "evidence": "At run time the scorer loads no interface text (the engine's one reference to it is a type-only import), and the development scores are byte-identical before and after.",
+      "files": {
+        "web/src/components/content.tsx": "c4dd7df2e95637dcb4039a467101ad176f3fc280",
+        "web/src/i18n/en.ts": "4a0dc307d25f171ef6b5e49065f4646385e7037e",
+        "web/src/i18n/es.ts": "1f584f01faf8bfbdc422b73ebe4f13be64880697"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "Wording only. No engine, scorer, label, layout or feature change.",
+      "approved_by": "The owner, on 2026-12-22, with the exact English sentence.",
+      "commit": "652c70236aefb3c05512d9731d7ae3150ef2602c",
+      "why": "The home page said \"If it isn't in your letter, we say so\", but half of the \"we couldn't find\" notes in the sealed run were wrong.",
+      "evidence": "One sentence in each language. The development scores are byte-identical before and after.",
+      "files": {
+        "web/src/i18n/en.ts": "0c13acf889534907438b017438875048c040dbb3",
+        "web/src/i18n/es.ts": "2a48d1a17d7227fc1e1a3f38e5d354599269f4c3"
+      }
+    }
+  ],
+  "supplementary": {
+    "note": "Files in the sealed folder that freeze.json doesn't cover and the scorer never reads: the authoring agent's source notes and the label-comparison scripts. Fingerprinted at the freeze, by hashing only, so a later change would show.",
+    "files": {
+      "A/SOURCES-part1.md": "6e528467268938588ec39596a3cbada0d1690fcf97129245d179c632121b83ba",
+      "A/SOURCES-part2.md": "84db58ea599bf81432631e07ff32aa46492fa9539496c285cb1fc951198a2545",
+      "B/SOURCES.md": "b80c8fe3d0172157875c5dd694ffbfb751e619759a49192b83a6d84b43324793",
+      "tools/check_B.py": "d8ded78ba72cf5e139802fbdb26632d80a5be3ce036ce9d3e48476826e5863f7",
+      "tools/check_part1.py": "668ff3091706f4ed0df4215b85b1e4e54eb310a1884140bfbde5c75f4ef73e2a",
+      "tools/check_part2.py": "1159b6c8bfe3e68c0686d069fd0a2c4d7bbf6fb02100a3fd39b62a314065a424",
+      "tools/check_second.py": "b0ac75a04ac7aad78d7b8f4867d0645ba49856518a012f5121a39578bca2ec02",
+      "tools/compare_labels.py": "91c12b8255e8f552f0306b846a081925e9dd6c2e37c94668d83eead46c8ee441"
+    }
+  }
+}

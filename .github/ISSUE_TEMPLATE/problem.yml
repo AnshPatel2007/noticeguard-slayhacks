@@ -1,0 +1,33 @@
+name: Report a problem
+description: Something is wrong, missing or hard to use
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public. Never post a real benefits letter or anyone's personal details.** Use a built-in example or a made-up letter.
+
+        NoticeGuard is a research prototype. For help with a real letter, call the number on it, dial 2-1-1, or visit [LawHelp.org](https://www.lawhelp.org/).
+  - type: checkboxes
+    id: synthetic
+    attributes:
+      label: Made-up letters only
+      options:
+        - label: This report has no real letter, name, address, case number or phone number.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: Say what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: letter
+    attributes:
+      label: Which letter?
+      description: The name of the built-in example, or the text of a made-up letter.
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "For example: iPhone 15, Safari"

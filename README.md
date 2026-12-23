@@ -1,44 +1,88 @@
+<div align="center">
+
+<img src="docs/images/logo.svg" width="76" alt="">
+
 # NoticeGuard
 
-**Know what your benefits letter means, what to do, and by when.**
+**A confusing SNAP or Medicaid letter in. A clear plan out: what to do, by when, and who to call.**
 
-> **Status: a research prototype, not ready for real use.** It was built for SLAY HACKS 2026 and is live as a test version at https://noticeguard-letters.vercel.app.
-> - **It is for testing with made-up letters only. Don't use it for decisions about real benefits.** In its one held-out test, it made a harmful mistake on **3 of 50** synthetic letters ([results](#evaluation)). The target was zero.
+[**Try the demo**](https://noticeguard-letters.vercel.app) &nbsp;·&nbsp; [**Watch the video**](https://www.youtube.com/watch?v=_aGirgQSmDQ) &nbsp;·&nbsp; [**Devpost**](https://devpost.com/software/noticeguard-yp0lxi) &nbsp;·&nbsp; [**Test results**](#evaluation) &nbsp;·&nbsp; [**Limitations**](#limitations)
+
+[![CI](https://github.com/AnshPatel2007/noticeguard-slayhacks/actions/workflows/ci.yml/badge.svg)](https://github.com/AnshPatel2007/noticeguard-slayhacks/actions/workflows/ci.yml) [![Status: research prototype](https://img.shields.io/badge/status-research_prototype-b7791f)](#limitations) [![License: MIT](https://img.shields.io/badge/license-MIT-0e6b5c)](LICENSE) [![Built for SLAY HACKS 2026](https://img.shields.io/badge/built_for-SLAY_HACKS_2026-5b4bb7)](https://devpost.com/software/noticeguard-yp0lxi)
+
+</div>
+
+> [!WARNING]
+> **This is a research prototype, for made-up letters only. Don't use it for decisions about real benefits.**
+> - In its one held-out test, it made a harmful mistake on **3 of 50** synthetic letters ([results](#evaluation)). The target was zero.
 > - It hasn't been tested with people who receive these letters, and no lawyer or benefits agency has reviewed it.
 > - It is general information, not legal advice. See [Limitations](#limitations).
 
-NoticeGuard is a prototype web app, designed for people who get **SNAP** (food stamps) or **Medicaid** letters, and for the navigators, caseworkers and library staff who help them. For now, try it with its built-in example letters. Give it a photo of a letter, a PDF, or pasted text. It aims to show:
+<p align="center">
+<a href="https://www.youtube.com/watch?v=_aGirgQSmDQ"><img src="docs/images/demo-video.jpg" width="720" alt="Watch the 2:50 demo video. A letter says 'before December 31, 2026'. What's the last day to act: December 30 or December 31?"></a>
+</p>
 
-- what the letter means, in plain English or Spanish;
-- **the date you can't miss**, worked out from your letter. You check it against the letter's own words before anything uses it;
-- your steps, the papers they want, who to call and what to say;
-- the rights that fit your letter, such as keeping your benefits during an appeal (with the risk of paying them back), each shown with the federal rule's own words;
-- a fair-hearing request you can print, and calendar reminders that say only "Letter deadline".
+A benefits letter says: *"If you send the proof of income **before** December 31, 2026, we will look at your case again."* It's easy to read that as December 31. The last day is December 30.
 
-**Your letter is read in your browser.** The site is only static files, with no server code that could receive it. Its security policy lets the page connect only to the site itself, and automated tests check that nothing is sent.
+NoticeGuard reads a letter like this in your browser, asks you to check the key facts, and turns it into a plan. It is designed for people who get **SNAP** (food stamps) or **Medicaid** letters, and for the navigators, caseworkers and library staff who help them. It isn't ready for them yet.
 
-## Why not just ask a chatbot?
+| 1. Add a letter | 2. Check the date | 3. Get a plan | 4. See your rights |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/images/screen-home.png" width="195" alt="Home screen: take a photo, upload a file or paste the text. A banner says it is a test version for made-up letters only."> | <img src="docs/images/screen-check.png" width="195" alt="Check screen: 'Send or answer by Wednesday, December 30, 2026', above the letter's own words, 'before December 31, 2026'."> | <img src="docs/images/screen-plan.png" width="195" alt="Plan screen: 'Your Medicaid is ending because of paperwork. You may still be able to fix this.' and a 'Do this first' box with the date."> | <img src="docs/images/screen-rights.png" width="195" alt="Rights screen: 'You may be able to keep your coverage while you appeal', with the text of 42 CFR 431.230(a)."> |
 
-A chatbot can explain a letter well. But the person has to know what to ask, the answer can include details the letter never said, and using it means uploading a case number and personal details to an AI company. Many helpers aren't allowed to do that with a client's letter.
+<p align="center"><sub>The live site with a built-in, made-up letter.</sub></p>
 
-NoticeGuard instead:
-- answers the questions that matter first;
-- marks the facts it finds in the letter itself, so you can check them;
-- works deadlines out by tested rules and asks you to confirm them;
-- says "we couldn't find…" when it finds nothing (in the held-out test, 5 of 10 of these notes were wrong);
-- keeps the letter on your device.
+**Contents:** [What it does](#what-it-does) · [Try it in two minutes](#try-it-in-two-minutes) · [How it works](#how-it-works) · [Evaluation](#evaluation) · [Limitations](#limitations) · [Privacy](#privacy-precisely) · [Why it matters](#why-it-matters) · [Run it locally](#run-it-locally) · [Find your way around](#find-your-way-around)
 
-We haven't compared NoticeGuard's accuracy with a chatbot's, so we don't claim it is more accurate.
+## What it does
 
-## Why it matters
+- **Reads the letter in your browser.** Take a photo, add a PDF, or paste the text. The site is only static files, with no server code that could receive the letter.
+- **Stops and asks you to check.** You confirm what the letter is about and the date that matters most, shown beside the letter's own words.
+- **Gives you a plan.** What to do first, the next steps, the papers they want, who to call and what to say, and calendar reminders that say only "Letter deadline".
+- **Shows rights with the rule behind them,** such as keeping benefits during an appeal (and the risk of paying them back), each with the federal rule's own words.
+- **Helps you ask for a fair hearing** with a request you can print. It never picks the risky choice for you.
 
-Most people who lose SNAP or Medicaid don't lose it because they stopped qualifying. They lose it over paperwork: a missed interview, a form, a deadline.
+It works in English and Spanish, and opens without internet after a first visit.
 
-- **SNAP:** in one state's records, 56% of denials at application and 81% of denials at renewal were procedural ([CBPP, 2026](https://www.cbpp.org/research/food-assistance/administrative-burden-and-procedural-denials-in-the-supplemental-nutrition)).
-- **Medicaid:** in the 2023–24 unwinding, 69% of people disenrolled lost coverage for procedural reasons ([KFF](https://www.kff.org/medicaid/issue-brief/an-examination-of-medicaid-renewal-outcomes-and-enrollment-changes-at-the-end-of-the-unwinding)).
-- **New Medicaid work rules** start by January 1, 2027, with 30-day response windows ([CMS](https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement)).
+## Try it in two minutes
+
+No account or install needed. Please use the built-in examples or a made-up letter, not a real one.
+
+1. Open **[noticeguard-letters.vercel.app](https://noticeguard-letters.vercel.app)** and choose **Try an example**.
+2. Under **Medicaid: coverage ending**, choose **Check this letter**.
+3. Look at the date. The letter says *before* a date, so the last day to act is the day before it. (The examples are dated around today, so your dates may differ from the pictures.) Choose **Yes, show my plan**.
+4. Open **Show the rule** under a right, try **Make my hearing request**, or switch to **Español**.
 
 ## How it works
+
+**AI reads. Rules decide. You confirm.**
+
+```mermaid
+flowchart LR
+    photo["Photo"] --> ocr["AI reads:<br/>Tesseract OCR"]
+    pdf["PDF"] --> text["Letter text"]
+    paste["Pasted text"] --> text
+    ocr --> text
+    ocr -. "too unclear" .-> retake["Take it again,<br/>or paste the text"]
+    text --> rules["Rules decide:<br/>dates, steps, rights"]
+    rules --> confirm["You confirm:<br/>kind of letter, key date"]
+    confirm --> plan["Your plan"]
+```
+
+- **AI reads.** Tesseract, a trained text-recognition (OCR) model, runs in the browser and scores how sure it is of every word. Weak dates and phone numbers are marked "please check".
+- **Rules decide.** A TypeScript rules engine ([`web/src/engine`](web/src/engine)) finds the dates, works out what each one means, and matches steps and rights. No AI model makes those decisions.
+- **You confirm.** The key facts go past a person before they become a plan.
+
+**No language model runs in this app.** A made-up deadline could cost someone their coverage. We built an optional second reader with Chrome's on-device Gemini Nano that could only add warnings, but it is disabled: Chrome's model crashed on our test machine, so we couldn't measure it.
+
+**Safety rules built in:**
+- **The letter comes first.** The only computed deadline is SNAP's 90-day hearing window, shown as an estimate when the letter gives none. Medicaid hearing windows differ by state and are never computed.
+- **Continued benefits are explained neutrally**, with their conditions and the repayment risk. The hearing request never picks an answer for you.
+- **NoticeGuard never says a notice was late or invalid**, and points overpayment, fraud and other high-stakes letters to free legal aid.
+- **Every legal statement** restates a verbatim excerpt of the federal rule (7 CFR 273 for SNAP, 42 CFR 431, 435 and 438 for Medicaid), pinned to eCFR text and checked by a test.
+
+<details>
+<summary><b>More detail: reading, the photo safeguards, the engine and the plan</b></summary>
 
 1. **Reading.**
    - Photos are read by OCR (tesseract.js) running in the browser, PDFs by pdf.js, and pasted text as is.
@@ -65,27 +109,7 @@ Most people who lose SNAP or Medicaid don't lose it because they stopped qualify
    - What the letter seems to leave out (only after you confirm you have every page).
    - People who can help: your office from the letter, a call script, legal aid and 2-1-1.
 
-**Safety rules built in:**
-- **The letter comes first.** The only computed deadline is SNAP's 90-day hearing window, shown as an estimate when the letter gives none. Medicaid hearing windows differ by state and are never computed.
-- **Continued benefits are explained neutrally**, with their conditions and the repayment risk. The hearing request never picks an answer for you.
-- **NoticeGuard never says a notice was late or invalid**, and points overpayment, fraud and other high-stakes letters to free legal aid.
-- **Every legal statement** restates a verbatim excerpt of the federal rule (7 CFR 273 for SNAP, 42 CFR 431, 435 and 438 for Medicaid), pinned to eCFR text and checked by a test.
-
-## Privacy, precisely
-
-- The letter is read in the browser and kept only in that browser tab (session storage), so a reload doesn't lose it. Closing the tab clears it, and **Done: clear this letter** clears it at once. Photos are never stored.
-- There are no accounts, analytics, ads or tracking cookies, and no AI service is called.
-- Like any website, the host sees standard request details: IP address, path and time. NoticeGuard never puts letter text, case numbers or answers in a web address. Which files load can reveal which feature was used; for example, loading the Spanish OCR model shows that a Spanish photo was read.
-- **Tested on every build:**
-  - no request to another site;
-  - no request that sends data (only GET and HEAD);
-  - no letter text in any URL;
-  - the Content-Security-Policy (`connect-src 'self'`, `form-action 'none'`) on every page;
-  - no policy violations.
-- **Same-origin requests are checked too.** Every request the app makes, even to its own site, must be a GET or HEAD for an allowlisted static file (pages, hashed build files, Next.js navigation data, the reading tools). It may carry no query except Next.js's route hash, and no piece of the letter or of anything typed in any URL or header. A whole-session test checks this, and another proves the check catches a smuggled case number.
-- **Offline:** after a first visit, a service worker keeps the app's own files so it opens without internet. The reading tools are kept after their first use online. It stores nothing from a letter; a test checks what is stored.
-- **Spell check is off** in the boxes where you paste a letter or type your details, because Chrome's enhanced spell check sends typed text to Google.
-- **Outside our control, and said so on the Privacy page:** browser page translation, calendar and clipboard sync, browser extensions, and phones that save photos.
+</details>
 
 ## Evaluation
 
@@ -157,6 +181,49 @@ The owner also photographed 10 letters on a laptop screen with an iPhone (32 pho
 - **Federal rules only.** State rules differ, so the letter's dates always come first. SNAP and Medicaid letters only; other letters get a general plan.
 - **Tested on:** desktop Chrome, a phone emulation, and an iPhone with Safari (by hand).
 
+## Privacy, precisely
+
+- The letter is read in the browser and kept only in that browser tab (session storage), so a reload doesn't lose it. Closing the tab clears it, and **Done: clear this letter** clears it at once. Photos are never stored.
+- There are no accounts, analytics, ads or tracking cookies, and no AI service is called.
+- Like any website, the host sees standard request details: IP address, path and time. NoticeGuard never puts letter text, case numbers or answers in a web address. Which files load can reveal which feature was used; for example, loading the Spanish OCR model shows that a Spanish photo was read.
+
+<details>
+<summary><b>More detail: what the tests check, offline use, and what is outside our control</b></summary>
+
+- **Tested on every build:**
+  - no request to another site;
+  - no request that sends data (only GET and HEAD);
+  - no letter text in any URL;
+  - the Content-Security-Policy (`connect-src 'self'`, `form-action 'none'`) on every page;
+  - no policy violations.
+- **Same-origin requests are checked too.** Every request the app makes, even to its own site, must be a GET or HEAD for an allowlisted static file (pages, hashed build files, Next.js navigation data, the reading tools). It may carry no query except Next.js's route hash, and no piece of the letter or of anything typed in any URL or header. A whole-session test checks this, and another proves the check catches a smuggled case number.
+- **Offline:** after a first visit, a service worker keeps the app's own files so it opens without internet. The reading tools are kept after their first use online. It stores nothing from a letter; a test checks what is stored.
+- **Spell check is off** in the boxes where you paste a letter or type your details, because Chrome's enhanced spell check sends typed text to Google.
+- **Outside our control, and said so on the Privacy page:** browser page translation, calendar and clipboard sync, browser extensions, and phones that save photos.
+
+</details>
+
+## Why it matters
+
+Many people who lose SNAP or Medicaid lose it over paperwork (a missed interview, a form, a deadline), not because someone found they no longer qualify.
+
+- **SNAP:** in one state's records, 56% of denials at application and 81% of denials at renewal were procedural ([CBPP, 2026](https://www.cbpp.org/research/food-assistance/administrative-burden-and-procedural-denials-in-the-supplemental-nutrition)).
+- **Medicaid:** in the 2023–24 unwinding, 69% of people disenrolled lost coverage for procedural reasons ([KFF](https://www.kff.org/medicaid/issue-brief/an-examination-of-medicaid-renewal-outcomes-and-enrollment-changes-at-the-end-of-the-unwinding)).
+- **New Medicaid work rules** start by January 1, 2027, with 30-day response windows ([CMS](https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement)).
+
+## Why not just ask a chatbot?
+
+A chatbot can explain a letter well. But the person has to know what to ask, the answer can include details the letter never said, and using it means uploading a case number and personal details to an AI company. Many helpers aren't allowed to do that with a client's letter.
+
+NoticeGuard instead:
+- answers the questions that matter first;
+- marks the facts it finds in the letter itself, so you can check them;
+- works deadlines out by tested rules and asks you to confirm them;
+- says "we couldn't find…" when it finds nothing (in the held-out test, 5 of 10 of these notes were wrong);
+- keeps the letter on your device.
+
+We haven't compared NoticeGuard's accuracy with a chatbot's, so we don't claim it is more accurate.
+
 ## Who else works on this
 
 - **[Propel](https://www.propel.app/)** serves millions of SNAP households. Since April 2026 its app summarizes benefit notices for its users, and it tracks work requirements and renewals. NoticeGuard is not first, and doesn't compete with Propel's reach. It differs in approach:
@@ -182,16 +249,30 @@ npm run build          # static export to web/out
 npm run test:e2e       # Playwright on desktop and phone, against out/ with production headers
 ```
 
-The full gate for the whole repository (Windows) is `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\check.ps1`.
+The full gate for the whole repository (Windows) is `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\check.ps1`. GitHub Actions runs it on every push to `main`.
 
-## Repository
+**Built with:** TypeScript, Next.js 16 (static export), React 19, Tailwind CSS 4, tesseract.js, pdf.js, zod, a service worker, Playwright and axe-core. Hosted on Vercel as static files.
+
+## Find your way around
+
+**Start here:** the app is in [`web/`](web), its letter engine in [`web/src/engine/`](web/src/engine), and its test results in [`evals/v3/`](evals/v3/README.md).
 
 | Path | What it is |
 |---|---|
-| `web/` | **The app.** A Next.js 16 static export. `src/engine/` is the pure-TypeScript letter engine, `src/components/` holds the screens, `src/i18n/` holds English and Spanish, and `e2e/` the browser tests. |
-| `evals/v3/` | The evaluation for this app: protocol, development letters, freeze hashes and the held-out result. |
-| `frontend/`, `backend/`, `policies/`, `evals/v1`, `evals/v2` | **The earlier NoticeGuard**, a regression-testing tool for agency notice templates. Its application code is preserved unchanged. See [docs/AGENCY_TOOL.md](docs/AGENCY_TOOL.md). |
-| `docs/` | Decisions, progress, deployment and the user-testing guide. |
+| [`web/`](web) | **The app.** A Next.js 16 static export. `src/engine/` is the pure-TypeScript letter engine, `src/components/` holds the screens, `src/i18n/` holds English and Spanish, and `e2e/` the browser tests. |
+| [`evals/v3/`](evals/v3/README.md) | **The evaluation of this app:** protocol, development letters, freeze hashes and the held-out result. |
+| [`docs/`](docs) | Decisions, deployment, testing and the user-testing guide. |
+| `frontend/`, `backend/`, `policies/`, `data/`, `evals/v1`, `evals/v2` | **The earlier NoticeGuard**, a regression-testing tool for agency notice templates. Its application code is preserved unchanged. See [docs/AGENCY_TOOL.md](docs/AGENCY_TOOL.md). |
+
+| To learn about | Read |
+|---|---|
+| The held-out test, in full | [evals/v3/README.md](evals/v3/README.md) |
+| How photos were tested | [evals/v3/SCREEN_PHOTOS.md](evals/v3/SCREEN_PHOTOS.md) |
+| Every right the app can show, when it shows it, and its source | [docs/RIGHTS_REVIEW.md](docs/RIGHTS_REVIEW.md) |
+| Why things are the way they are | [docs/DECISIONS.md](docs/DECISIONS.md) |
+| How it is deployed and checked | [docs/DEPLOY.md](docs/DEPLOY.md) |
+| The plan for testing with real people (not done yet) | [docs/USABILITY.md](docs/USABILITY.md) |
+| How to report a problem or reuse the rules | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ## How it was built
 

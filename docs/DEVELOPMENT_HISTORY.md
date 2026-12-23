@@ -2,7 +2,7 @@
 
 **NoticeGuard is a research prototype, for testing with made-up letters only.** It missed its safety target: 3 of 50 held-out letters had a harmful error ([results](../evals/v3/README.md#sealed-result-2026-12-22-held-out)). It was published for the SLAY HACKS 2026 submission as an exception to its own release gate, which it did not pass.
 
-NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-23. This public repository is a snapshot of that repository at commit `55072d8`, exported on 2026-12-23. The private repository and its full history are kept unchanged.
+NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-23. This public repository is a snapshot of that repository at commit `413a04c`, exported on 2026-12-23. The private repository and its full history are kept unchanged.
 
 ## What this snapshot leaves out
 
@@ -25,7 +25,7 @@ The decisions, incidents and post-freeze changes are in [DECISIONS.md](DECISIONS
 
 The author directed and reviewed the work. AI coding agents (Anthropic's Claude, used through Claude Code) wrote most of the code, tests and documentation, and the commits below carry `Co-Authored-By` lines. Separate, isolated AI agents wrote the evaluation letters, as described in [evals/v3](../evals/v3/README.md) and [EVALUATION.md](EVALUATION.md).
 
-## Every development commit (107, oldest first)
+## Every development commit (108, oldest first)
 
 | Date | Commit | Summary |
 |---|---|---|
@@ -136,3 +136,4 @@ The author directed and reviewed the work. AI coding agents (Anthropic's Claude,
 | 2026-12-22 | `9ad6474` | docs: record the Devpost entry, the YouTube link and the verified push |
 | 2026-12-22 | `e1303f2` | docs: submitted to SLAY HACKS on Devpost |
 | 2026-12-23 | `55072d8` | docs: a clearer README with the video, screenshots and a map of the repository |
+| 2026-12-23 | `413a04c` | docs: a how-it-works picture that GitHub's diagram buttons can't cover |

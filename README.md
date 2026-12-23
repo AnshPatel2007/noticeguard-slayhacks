@@ -57,17 +57,7 @@ No account or install needed. Please use the built-in examples or a made-up lett
 
 **AI reads. Rules decide. You confirm.**
 
-```mermaid
-flowchart LR
-    photo["Photo"] --> ocr["AI reads:<br/>Tesseract OCR"]
-    pdf["PDF"] --> text["Letter text"]
-    paste["Pasted text"] --> text
-    ocr --> text
-    ocr -. "too unclear" .-> retake["Take it again,<br/>or paste the text"]
-    text --> rules["Rules decide:<br/>dates, steps, rights"]
-    rules --> confirm["You confirm:<br/>kind of letter, key date"]
-    confirm --> plan["Your plan"]
-```
+<img src="docs/images/how-it-works.png" alt="How it works, all in your browser. Your letter, as a photo, PDF or pasted text. AI reads: Tesseract OCR turns a photo into text. Rules decide: fixed, tested code finds dates, steps and rights. You confirm the kind of letter and the key date. Then you get your plan.">
 
 - **AI reads.** Tesseract, a trained text-recognition (OCR) model, runs in the browser and scores how sure it is of every word. Weak dates and phone numbers are marked "please check".
 - **Rules decide.** A TypeScript rules engine ([`web/src/engine`](web/src/engine)) finds the dates, works out what each one means, and matches steps and rights. No AI model makes those decisions.

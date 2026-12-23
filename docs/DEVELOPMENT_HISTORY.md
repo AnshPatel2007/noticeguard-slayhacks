@@ -2,7 +2,7 @@
 
 **NoticeGuard is a research prototype, for testing with made-up letters only.** It missed its safety target: 3 of 50 held-out letters had a harmful error ([results](../evals/v3/README.md#sealed-result-2026-12-22-held-out)). It was published for the SLAY HACKS 2026 submission as an exception to its own release gate, which it did not pass.
 
-NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-22. This public repository is a snapshot of that repository at commit `da07421`, exported on 2026-12-22. The private repository and its full history are kept unchanged.
+NoticeGuard was developed in a private repository from 2026-12-02 to 2026-12-22. This public repository is a snapshot of that repository at commit `9b54afb`, exported on 2026-12-22. The private repository and its full history are kept unchanged.
 
 ## What this snapshot leaves out
 
@@ -25,7 +25,7 @@ The decisions, incidents and post-freeze changes are in [DECISIONS.md](DECISIONS
 
 The author directed and reviewed the work. AI coding agents (Anthropic's Claude, used through Claude Code) wrote most of the code, tests and documentation, and the commits below carry `Co-Authored-By` lines. Separate, isolated AI agents wrote the evaluation letters, as described in [evals/v3](../evals/v3/README.md) and [EVALUATION.md](EVALUATION.md).
 
-## Every development commit (102, oldest first)
+## Every development commit (104, oldest first)
 
 | Date | Commit | Summary |
 |---|---|---|
@@ -131,3 +131,5 @@ The author directed and reviewed the work. AI coding agents (Anthropic's Claude,
 | 2026-12-22 | `652c702` | docs(web): post-freeze, wording only: say we may miss information |
 | 2026-12-22 | `8ba45d8` | evals(v3): record the second approved post-freeze wording change |
 | 2026-12-22 | `da07421` | docs: second wording-only redeploy recorded and verified |
+| 2026-12-22 | `8ec3ace` | docs: public snapshot pushed; checks passed; original app untouched |
+| 2026-12-22 | `9b54afb` | docs: disclose the photo-crop defect; correct the README and submission claims |

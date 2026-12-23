@@ -43,7 +43,7 @@ Most people who lose SNAP or Medicaid don't lose it because they stopped qualify
 1. **Reading.**
    - Photos are read by OCR (tesseract.js) running in the browser, PDFs by pdf.js, and pasted text as is.
    - The reading tools are served from this site, never a third-party CDN.
-   - Every word keeps its confidence and position, so a weak reading becomes "please check this", with a crop of your own photo.
+   - Every word keeps its confidence and position, so a weak reading becomes "please check this". The confirm screen is also meant to show a crop of your own photo, but the crop is currently in the wrong place ([known defect](#limitations)).
    - **Photo safeguards:**
      - A photo too unclear to trust gets a "take it again or paste the text" screen instead of a plan.
      - A date or phone number under a weakly read word is marked "please check".
@@ -144,6 +144,10 @@ The owner also photographed 10 letters on a laptop screen with an iPhone (32 pho
 - **Not reviewed by a lawyer or a benefits agency.** The rules were checked against the federal regulation text with AI assistance.
 - **Synthetic letters only,** written and labeled by AI agents. Real letters may be harder.
 - **No tests with people who receive these letters, or with navigators.** The confirmation results are simulated. The Spanish text was checked with AI assistance, not by a native speaker.
+- **Known defect: the photo crops on the confirm screen are in the wrong place.** We found this on 2026-12-22, after the engine freeze, while filming the demo.
+  - Each crop shows a part of the page above the right line, so it can be blank, cut off, or show a different line. On the one simulated photo we measured, the crops were about 52 pixels off. The shift grows toward the bottom of the page.
+  - Don't rely on the crop. Compare the date and phone number with the letter itself.
+  - It is a display error. It doesn't change the text the app reads, the plan, or the typed-text results above. It is not fixed, because the app is frozen for this submission.
 - **Photos:**
   - So far only simulated photos and photos of a laptop screen, all of development letters. No printed paper yet.
   - OCR can misread a digit with high confidence, so always check the key date against the letter on the confirm screen.
